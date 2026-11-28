@@ -6,28 +6,28 @@
    "sha256": "ce73fd2aea4585f65944db5914a12d27976c3c2c74e26e006a670f141d417b96"
   },
   "K": {
-   "latest": "20261128-0200_K_incr.tar.zst",
-   "sha256": "1b47b13445c3ddb6fcc605ccd01e2b780ae5a73b7047098ca7cb055cff26c191"
+   "latest": "20261129-0200_K_incr.tar.zst",
+   "sha256": "560bfc6533fa2fd8331281c060c44f94f3c51c564b801f1ad6e34b85058b3b51"
   },
   "M": {
-   "latest": "20261128-0200_M.tar.zst",
-   "sha256": "482682dc5d168f39af30d28d17aa61ef9adf0a0160df61caf46896de21d85213"
+   "latest": "20261129-0200_M.tar.zst",
+   "sha256": "49d8eddd16f7f6afea21dbf749af0b5fed4909d3c4ead30d78ec2beb50b5693d"
   },
   "N": {
    "latest": "20261122-0300_neo4j-tacit-v1.dump.zst.gpg",
    "sha256": "55ae0cda1fe5d5d12c0f0663dffaf7624f84931fcf2ad675e64c091d3f711184"
   },
   "P": {
-   "latest": "20261128-0200_P.tar.zst.gpg",
-   "sha256": "98edb8a0e96bef065b03bfa2e6cced183d2bb6afa3e6d3596484d5a54cbdf7b1"
+   "latest": "20261129-0200_P.tar.zst.gpg",
+   "sha256": "46d54c9eb12e67a56eb408bd8775392b98b95f5e3ae10e759190ac0928ba3a5f"
   },
   "S": {
-   "latest": "20261128-0200_S.tar.zst.gpg",
-   "sha256": "f6da7011b118d2ebc52766b788c716b3975f6c7c68adca7b74b7e5acec5e6404"
+   "latest": "20261129-0200_S.tar.zst.gpg",
+   "sha256": "0da0d4a9f559ef0114e08211322a5f2888f26828dc7dca622dac9160f8ab9f73"
   },
   "T": {
-   "latest": "20261128-0200_T.tar.zst.gpg",
-   "sha256": "9077ee33fc50f4fd2b178e9d50c0c09d640263ce628a53bba60fb28a57905ee0"
+   "latest": "20261129-0200_T.tar.zst.gpg",
+   "sha256": "ba239be471ceaaefcde3eb91f064a10134fc1dbf7b2b9dc352a6f487b5b3b65e"
   },
   "U": {
    "latest": "20261124-0200_U.tar.zst.gpg",
@@ -37,9 +37,9 @@
  "by": "DESKTOP-OCT2024",
  "distro": "Ubuntu",
  "heads": {
-  "jrtokai-phase12": "main@a4157e0848e9",
-  "jrtokai-phase12-agy": "agy@95b76e536fb6",
-  "jrtokai-phase12-bkb": "bkb@ee990fea8a82",
+  "jrtokai-phase12": "main@1b95059afcad",
+  "jrtokai-phase12-agy": "agy@f9178a516e68",
+  "jrtokai-phase12-bkb": "bkb@dfbb7682f20e",
   "jrtokai-phase12-bkb-a263": "bkb-a263@31eba4a906e0",
   "jrtokai-phase12-bkb-llmsel": "bkb-llmsel@cc6f2a0f2dc5",
   "jrtokai-phase12-bkb-r263a": "bkb-r263a@4fce667e821f",
@@ -48,9 +48,9 @@
   "jrtokai-phase12-bkb-r355": "bkb-r355@21dd26b6b87c",
   "jrtokai-phase12-bkb-w1": "bkb-w1@9e49fcc93718",
   "jrtokai-phase12-ckb": "ckb@622b7a035fb0",
-  "jrtokai-phase12-coord": "coord@a4157e0848e9",
+  "jrtokai-phase12-coord": "coord@1b95059afcad",
   "jrtokai-phase12-coord-readwrap": "coord-readwrap@a785e9c905d5",
-  "jrtokai-phase12-dkb": "dkb@70fbf935775a",
+  "jrtokai-phase12-dkb": "dkb@9de95d9f961c",
   "jrtokai-phase12-dkb-a7": "dkb-coordtool-a8@8cc6fe954739",
   "jrtokai-phase12-dkb-b9": "dkb-coordtool-b9@f38faf914100",
   "jrtokai-phase12-dkb-c7": "@8bdef3096d25",
@@ -62,12 +62,12 @@
   "jrtokai-phase12-dkb-r351x": "dkb-r351x@734fa64c564d",
   "jrtokai-phase12-dkb-r364": "dkb-r364@09cce0701e9c",
   "jrtokai-phase12-dkb-r365": "dkb-r365@f2c801504015",
-  "jrtokai-phase12-dkb-r366": "dkb-r366@c516b38d3518",
+  "jrtokai-phase12-dkb-r366": "dkb-r366@a75851d6dde2",
   "jrtokai-phase12-dkb-reh": "dkb-reh@ad3820b2b317",
   "jrtokai-phase12-dkb-rehb": "dkb-rehb@ad3820b2b317",
   "jrtokai-phase12-dkb-rs5": "dkb-rs5@ade088e9fbaf",
   "jrtokai-phase12-dkbcmp": "dkbcmp@98a5b605f688",
-  "jrtokai-phase12-fed": "fed@d75737fe2c05",
+  "jrtokai-phase12-fed": "fed@7fe54904c8c0",
   "jrtokai-phase12-fed-btn": "fed-btn@18dbb14ecaa4",
   "jrtokai-phase12-fed-combo284": "fed-combo284@7b2348232061",
   "jrtokai-phase12-fed-dc": "fed-dc@711caf68c2c0",
@@ -82,10 +82,10 @@
   "jrtokai-phase12-fed-tree284": "fed-tree284@975e537cf4f6",
   "jrtokai-phase12-fed-tree286": "fed-tree286@4efca327159f",
   "jrtokai-phase12-pla": "pla@5ef1d6617e79",
-  "jrtokai-phase12-rev": "rev@a74086c6bac5",
+  "jrtokai-phase12-rev": "rev@baac9d083f75",
   "jrtokai-phase12-rkb": "rkb@d637c27f2394",
-  "jrtokai-phase12-tkb": "tkb@e52b42d59c37",
-  "jrtokai-phase12-tkb-p2": "tkb-p2@6861aa3f69b7"
+  "jrtokai-phase12-tkb": "tkb@4f5e32a3617a",
+  "jrtokai-phase12-tkb-p2": "tkb-p2@8571fbe46a04"
  },
- "updated": "2026-11-28 02:07"
+ "updated": "2026-11-29 02:07"
 }

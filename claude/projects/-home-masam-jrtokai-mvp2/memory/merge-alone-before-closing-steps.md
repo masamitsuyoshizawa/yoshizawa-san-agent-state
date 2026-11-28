@@ -31,3 +31,5 @@ metadata:
 **How to apply(足し)**: dgr も、取り込みは `git merge --no-edit main` を単独の呼び出しで回し、出力の「CONFLICT」か `git diff --name-only --diff-filter=U` を見てから、次の呼び出しに進む。コミットの前に `git grep -l '^<<<<<<< '` が 0 であることも照らす。
 
 足し(2026-11-20・dcr): 道具の直しをコミットする前に取り込みを回し、索引が競合した。直しは未ステージのまま取り込みのコミットに混ざらなかった(git commit はステージした物だけを入れる)が、危うい。取り込みの前に、直しをコミットするか、未コミットが 0 であることを確かめる。
+
+**再発(2026-11-28・coord・bab51d4):** 取り込みの短い繰り返し(INDEX は ours・ほかは resolve_status2)の case に LOCKS.md を入れ忘れ、resolve_status2 が AssertionError で落ちたのに `git add docs/` と `git commit --no-edit` が進み、LOCKS の競合の印 3 行が main に入った。すぐ消して入れ直した(LOCKS は resolve_locks.py か手で 2 行とも残す)。**直し:** 取り込みの後、コミットの前に `grep -rl '^<<<<<<< ' docs/ scripts/ config/` が空である事を、&& でつないで確かめてからコミットする。case は INDEX・LOCKS・その他の 3 つを毎回書く。
