@@ -16,3 +16,5 @@ metadata:
 [空の Neo4j でドライバが stderr に非 JSON の警告](neo4j-driver-unknown-label-warning-on-stderr.md)(最初の 1 回だけ JSON 行のログが壊れる)
 
 2026-11-21 にも同じ形で再び起きた(P2 の試験の基の側・81/82 → 回し直して 101/101・info 20261121-2356)。そのとき P2 の rep に「原因は調べていない」と書き、自分の前の 2 回の報告(rep 20261103-0103 §7・rep 20261107-0146)を見落とした。**空の DB の 1 回目の JSON の例外を報告する前に、この覚えと前の rep を引く**。db.py の通知の穴は 11-21 時点で開いたまま(正本の最初の書き込みの前に直す・計画と承認の後)。
+
+**2026-11-29 に原因を確かめて直した(tkb・決367・rev 20261128-1322 §3-1)**: 中身は GQL 状態 01N52(類 UNRECOGNIZED・「性質 `id` がまだ無い」)の通知で、ロガー `neo4j.notifications` が WARNING で出し、ハンドラが無いので最後の手段の出力として標準エラーに 1 行ずつ出る。出どころの 1 つは共有の export_graph_apoc.graph_digest(自分のドライバを作る)なので、session の設定(`notifications_disabled_classifications=[UNRECOGNIZED]`)だけでは止まらない。暗黙知の db.py は、その類だけを落とすロガーの絞りを足した。記録の引数は `NotificationPrinter` で、通知は `.notification` に在る(`record.args[0].classification` を見ても空振りする)。照らし方 = 空の DB を立て直して同じ流れを 1 回回し、JSON でない行を数える(2 回目は 0 になるので、必ず空の DB の 1 回目で見る)。

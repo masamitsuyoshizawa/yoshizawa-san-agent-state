@@ -23,3 +23,4 @@ metadata:
 
 (索引から移した説明・2026-11-07)
 - [手元データの D: 退避](local-backup-setup.md) — 決221・kb_backup.sh(S/P/M/T/K・gpg・N に暗黙知 DB を gpg で 11-01)・/mnt/d/jrtokai-phase12-backup/v2
+- **11-29 に照らした今の退避の先は F:**(`~/.kb_backup.conf` の KB_BACKUP_DEST=/mnt/f/jrtokai-phase12-backup/v2・/mnt/d には v2 が無い)。K の組は本体と各 worktree の knowledge_kb_v8/data(台本 34 行)= private/r367 も入る。
