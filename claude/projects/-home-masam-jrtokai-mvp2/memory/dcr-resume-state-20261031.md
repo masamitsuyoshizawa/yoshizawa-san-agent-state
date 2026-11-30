@@ -66,4 +66,6 @@ metadata:
 - 2026-11-27 09:xx: 決227 の顧客のデモの画面(demo_review.py・伏せ 8764・誤読 8765・各 4 問)はデモの後に coord が止めて解放した。写しは data/private/demo_review/ に残す(start で開き直せる)。送りの止め(資格情報・利用者の許し)は続く。
 - 2026-11-28 19:45: 82d7 の全文(第 2 版)と画像は送り済み・画面 C(2 回)・D(案 B)・F(基準値)は答え済みで、8732〜8734 は止めて解放。基準値は criteria.py(a0bb7e5・118 冊・kgb_input_criteria)を kgb がデモの DB に入れた。rep 1944 で直しの案 A(also_type)・B(TESTS)・C(段に予定・検討)を諮っている。次: 承認を待って、事例報告の残り 5 本を決223 の形式の本から全文で読む(1 本 3 回)。備考の原文を合成の試しに写さない(作り物で書く)。
 - 2026-11-29 18:55: 6 本を第 3 版で読み(2.66 USD)、代表の確かめ(multi_20261128-2041)も答え済み。kgb_input_case_mentions(x_review)を 1633c7f で作り直して kgb に渡した。eef4 は第 1 版のデモから外す(欄の層が無い)。配っている画面は無い。rep 1853 で修正版の案 5 つ。次は coord の指示待ち(デモ 12-02・締め 12-01)。
+- 2026-11-30 12:10: デモの例 3 つは data/private/meeting/20261202_demo_examples_dcr.md(kgb の照らし 第 4 回で見込みに合う)。決242 の頁の塗りつぶしの位置は page_masks.py(af9ef61)で 136 冊・data/derived/page_masks/<sha16>/masks.json・kgb が 8741 で使い始めた(仮・人の確かめは修正版・押印は塗れない)。次は coord の指示待ち(デモ 12-02)。
+- 2026-11-30 19:47: 決245・決246 の dcr の分は済み。作業標準 PDF 8 を書き出し直し・説明書 5(export_manual_basic.py・OCR の層・x_pi_unchecked・LLM の経路の外)・事例報告の別の版 2 は _duplicates.json に記録して外した・eef4 の欄の層は case_extract unreviewed(未確認)で kgb に渡した。Bedrock は AIP(決244・llm_vision.aip_arn)。次は coord の指示待ち(デモ 12-02・締め 12-01 18:00)。
 

@@ -81,3 +81,6 @@
 - [写しは一時の置き場の App で](screenshot-with-temp-store-not-real-app.md) — 配りの make_app で開き、本当の答えの置き場に見た記録を 21 行足した・消さず番号を記す(2026-11-24・dgr)
 - [ui.js を直したら node --check](ui-js-check-syntax-after-edit.md) — 行の途中の // で行の残りが消え、画面が動かず selftest が時間切れ(2026-11-27・dgr)
 - [区分を問う画面は定義と例を出す](define-judged-categories-on-screen.md) — 画面 C で確からしさと段の定義が無く利用者が判断できなかった・数えは全部通っていた(2026-11-28・dcr・8732)
+- [AWS の EC2 と EBS に CmBillingGroup タグ](aws-demo-tags-cmbillinggroup.md) — CmBillingGroup=sat-jrtokai を必ず付ける・記録は data/private/aws_deploy/resources.md(2026-11-30・決243)
+- [Bedrock は AIP で呼ぶ(決244)](bedrock-aip-for-vision-call.md) — vision_call.py の bedrock-sonnet-5 は次に使う時に直す・ARN は data/private/aws_deploy/aip.txt だけ(2026-11-30)
+- [クラウドのデモの状態(決243・決244)](cloud-demo-dec243-state.md) — 専用 VPC の EC2・CloudFront・WAF・AIP・置き場は data/private/aws_deploy/・既定 VPC の別チームの VPCE を避けた・載せ替えの手順(2026-11-30)

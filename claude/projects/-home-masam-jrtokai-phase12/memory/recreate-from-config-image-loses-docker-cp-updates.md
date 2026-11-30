@@ -19,3 +19,5 @@ EC2 の容器を作り直す(recreate)時は、作り直す前に、容器と像
 
 (索引から移した説明・2026-11-20)
 - [容器の作り直しで docker cp の更新が消える](recreate-from-config-image-loses-docker-cp-updates.md) — 10-28 に shirei が 9-25 の版に戻り 3 週間気づかず(利用者の指摘 11-19)・作り直す前後にプログラムの指紋を照らす
+
+追記(2026-11-30・決369 追補 14): **作り直しの台本(docker inspect から env と口と volume を写す形)は網の別名を写さない**。compose で作った容器は別名(例 kg_api)で引かれているので、作り直した後に `docker network disconnect` → `docker network connect --alias <別名>` で付け直し、引く側の容器から getent で確かめる(v1 の kg_api で約 2〜3 分、別名が抜けた)。
