@@ -48,7 +48,7 @@
 - [合成の見本は実の長さの押し出しを見ない](synthetic-sample-misses-real-length-layout.md) — 8732 で案の中身が見えず判断できなかった・選びに中身を出し実の回で道具で照らす(2026-11-15・dcr)
 - [正本に在るかは台帳の書き出しで](check-canonical-state-before-writing.md) — Document の節点で数える・pipeline_state には図面も入る・135 と書き 126 と正された(2026-11-16 info 1357・2026-11-17 rep 2220)
 - [顧客のヒヤリングの回答(2026-11-17)](customer-hearing-answers-20261117.md) — 22 項目・同じ線番は同じ電線・手書きの改訂が最新・写真や波形の値も対象・事故の例は故障報告書と結ばれていない・押印の社名も伏せる・新幹線の空調も対象・機器と記号の一覧は図面の集の最後の項目・決140 で本文の社名も伏せる、新幹線の空調を対象に入れる(2026-11-17)
-- [試験の出力を絞る時は終了の値を見る](check-exit-code-when-filtering-test-output.md) — grep に通すと試験が落ちても && の先へ進む・selftest 9/10 のままコミットした件(2026-11-17・acc)
+- [試験の出力を絞る時は終了の値を見る](check-exit-code-when-filtering-test-output.md) — grep に通すと試験が落ちても && の先へ進む・selftest 9/10 のままコミットした件(2026-11-17・acc)・dgr も試験の行を ; で切り 8/9 のままコミットした(2026-12-04・f1e67e36)
 - [正本の字を AI に読ませる回の止め](canonical-llm-hold-until-company-names-masked.md) — 決157 で解けた・設定の確かめも済み(docs/09・2026-11-19)・QA の評価の実の回は acc の画面での計画の承認の後
 - [連絡文の Python を引用符なしの heredoc で流さない](comms-script-not-unquoted-heredoc.md) — 本文の逆引用符がシェルに解かれ置き場の字が抜けた(2026-11-18・dgr・info 2359)・値はスクリプトの中で求める
 - [社名の伏せ(決140〜決149)](company-name-mask-dec140-149.md) — 本文も伏せる・正本も伏せて答えで戻す・止め(決142)と解く条件 3 つ・表は第 1 版 9 社・7 本の入れ替え(2026-11-18)
@@ -62,9 +62,9 @@
 - [階層の契約 v0.7 の欄の名](hierarchy-contract-v07-field-names.md) — block・marker_raw・parent_basis・depth(文書 = 0)・acc の期待の第 2 版で同じ名を使う(2026-11-20・kgb)
 - [事例報告は文章の全体から広く読む(決175)](case-reports-whole-text-extraction-dec175.md) — 欄だけでは類似の検索が効かない(利用者)・原因の候補と対策を根拠つきで・LLM は抜き出しだけ・事故事例の側の在り処は info 20261120-1929・未計測の見込みとして書く(2026-11-20)
 - [正誤を問う物は問いと選びに字で出す](show-judged-item-in-question-text.md) — 機械の読みが資料の下の欄だけに在り利用者が見落とした・配る前に問う物の字の在り処を数える(2026-11-20・dcr・8732・決176)
-- [ai-hub を入れた(決178)](ai-hub-enabled-dec178.md) — rev・agy の窓への自動の知らせ・2026-11-21 13:01 から本番・req を出す手順(木をそろえる → 載る req を見る → INBOX)・re: は直前の便だけ・指摘 4 点の直しを諮っている
+- [ai-hub を入れた(決178)](ai-hub-enabled-dec178.md) — rev・agy の窓への自動の知らせ・2026-11-21 13:01 から本番・req を出す手順(木をそろえる → 載る req を見る → INBOX)・re: は直前の便だけ・指摘 4 点の直しを諮っている・rev の rep を 11 時間取り込まなかった件(区切りごとに rev と agy の木を見る・2026-12-02)
 - [印が問う物に重なる数え(決180)・備考の読み戻し(決183)と S5 の再開(決181)](dec180-181-cover-and-s5-reopen.md) — rui.cover_report・roundtrip_report・review_ui 0.9.4・8754 は 155→0/183 と通し 192/192・8753 も重なる・S5 は閉じずに備考 7 から組み直し(主は束線)・計画は dgr の画面で(2026-11-21)
-- [画面は「出ている数」だけで配らせない](review-screen-approve-only-with-function-checks.md) — 印が隠さない・保存の通し(「分からない」+ 備考)・切り抜きに対象が入る、を実の回で確かめてから案内(2026-11-21・決180・決183・1 日で不備 4 つ)
+- [画面は「出ている数」だけで配らせない](review-screen-approve-only-with-function-checks.md) — 印が隠さない・保存の通し(「分からない」+ 備考)・切り抜きに対象が入る、を実の回で確かめてから案内(2026-11-21・決180・決183・1 日で不備 4 つ)・問いが指す印が画面に 0 の頁で利用者が戸惑った(2026-12-01・決254)
 - [作り直しの前に前の回の備考を全部読む](read-notes-before-rebuilding-review-round.md) — 数と並びだけで直し同じ指摘を 2 度受けた・切り抜きの数えが字の層の位置だけから出ていた・伏せてから読み rep に読んだ数(2026-11-21・dcr・8732)
 - [直しは語の境で当てる](fix-matching-word-boundary.md) — reading_fix の照らしは部分一致・正しい字が誤りの字を含む直しが長い語の中に当たり約 270 か所を壊すところだった・足す前に数える(2026-11-21・dcr)
 - [新しい欄の期待の凍結の前は、その欄の数を書かない](frozen-v1-not-frozen-for-new-fields.md) — 第 1 版で凍結済みの本でも、階層の期待の第 2 版の前に rep 0228 に数を書いた・kgb は git の外に置いた・欄ごとに期待の版を問う(2026-11-22・dcr)
@@ -84,3 +84,10 @@
 - [AWS の EC2 と EBS に CmBillingGroup タグ](aws-demo-tags-cmbillinggroup.md) — CmBillingGroup=sat-jrtokai を必ず付ける・記録は data/private/aws_deploy/resources.md(2026-11-30・決243)
 - [Bedrock は AIP で呼ぶ(決244)](bedrock-aip-for-vision-call.md) — vision_call.py の bedrock-sonnet-5 は次に使う時に直す・ARN は data/private/aws_deploy/aip.txt だけ(2026-11-30)
 - [クラウドのデモの状態(決243・決244)](cloud-demo-dec243-state.md) — 専用 VPC の EC2・CloudFront・WAF・AIP・置き場は data/private/aws_deploy/・既定 VPC の別チームの VPCE を避けた・載せ替えの手順(2026-11-30)
+- [rep の cc の頼みは coord が直接知らせる](relay-cc-requests-in-reps.md) — acc の not_held の頼みを kgb が 1 日読まなかった・「始めます」の後は枝のコミットで確かめる(2026-12-02)
+- [区切りの後に承認済みの作りを再開する](resume-approved-work-after-cutoff.md) — 締めの後に始める作りを 1 日止め、cc の rep の頼みも読み落とした(2026-12-01〜02・kgb)
+- [acc に宛てる dec に dgr の読みの中身を混ぜない](separate-acc-decs-from-dgr-reading-content.md) — 決267 で向きの決まりと測りを 1 本にし、acc が dgr の便の名と方法を画面に出した・dec は宛先の組で分ける(2026-12-02)
+- [acc の評価は kgb の作業ツリーで走る](acc-eval-runs-in-kgb-worktree.md) — 未コミットの直しが回の api_impl に入った・走っている間は指紋のファイルを直さない・pgrep で見てから(2026-12-02・kgb)
+- [線を問う画面と議論では読んだ線の名も出す](show-read-net-names-when-discussing-lines.md) — 利用者の指示(2026-12-03・Q1 の終わり)・線の役や結びを問う時は名を出す・線番の正誤を問う時は R8 のまま・連絡文には書かない
+- [コミットの知らせは結果を見てから](notify-after-commit-result.md) — 並べて送り、漏れの検査で止まった rep を知らせた(2026-12-03・dgr・rep 1611)・ハッシュを確かめてから送る
+- [顧客への確認事項の台帳(決295)](customer-question-ledger.md) — 元の資料の問題の恐れは data/private/customer_questions/ に 1 件ずつ・画像つき・連絡文は件の番号だけ・後でまとめて顧客へ(2026-12-03)

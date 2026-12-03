@@ -15,3 +15,5 @@ metadata:
 **How to apply:** 終了の値で止めたい検査を、パイプで短くして && でつなぐ前に、`set -o pipefail;` を付ける。関連: [[no-exit-in-bash-guards]]・[[grep-hardcoding-before-running-copied-tools]]
 
 **再発(2026-11-14・dgr)**: pipefail は付けたが、検査とコミットを `;` でつないだので、検査が一致 2 でもコミットへ進んだ(rep 1420 の要約の 1 文)。`;` は終了の値を見ない。検査の後は必ず `&&` でつなぐか、検査を別の呼び出しにして結果を見てから進む。取り込みの前なら、直した中身でコミットを置き換えた(dgr の外に出ていないことを `git branch -a --contains` で確かめてから)。
+
+**足し(2026-12-04・kgb):** `scripts/audit_qa.py run` は、受けた Q1 の当たりが在るので終了の値が 0 でない。pipefail のまま `audit ... | grep ... && git add` とつなぐと、grep が当たっても && の先(git add)が走らず、コミットが空になる(2 度)。audit は && の鎖に入れず、別の行で見る。

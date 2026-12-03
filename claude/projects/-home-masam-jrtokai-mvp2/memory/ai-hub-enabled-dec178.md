@@ -24,3 +24,5 @@ metadata:
 - 設定を変えた時は、`ai-hub stop watcher` → `ai-hub watch-only`(窓の起こし直しは要らなかった)。
 - 往復 3 回か 1 日 30 回で止まった時は、利用者に諮ってから `ai-hub reset`。
 - AGENTS.md の境界は文書の指示で、道具による止めではない([[review-ui-common-parts]] の agy_check.py の隔離とは別の口)。
+
+**追補(2026-12-02):** rev の rep(11:00・手繰りの口の審査)を、見張りが coord に知らせたのに 11 時間取り込まなかった。coord の窓への知らせは、作業中だと埋もれる。**現状を確かめる時と区切りごとに、rev と agy の木の `git status --short` で、新しい rep が無いかを見る。**

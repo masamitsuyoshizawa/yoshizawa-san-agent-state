@@ -18,3 +18,6 @@ metadata:
 - 期待の作り方(案・acc の画面で諮る): 利用者の答え(原本の図を見て、acc の記入票で)と、acc の独立の読み(凍結済みの期待の第 1 版の位置と名を、問う所を選ぶ手掛かりにだけ使う)。dgr の確定の出力は、材料にしない。利用者が、まとめの数を見ている事は、不確かの欄に記す。
 - 2a8c の確認の後の出力は、1-6 の知らせまで読まない(P11・変わらない)。
 - 関連: [[acc-do-not-read-dcr-hierarchy-counts-before-v2-freeze]]・[[acc-yardstick-phase0]]
+
+
+- 2026-12-02 10:2x: 決267(coord の dec・to に acc を含み dgr の決まりも入っていた)の acc の行を grep した時、dgr の rep の便の名 1 つと方法の要約 1 行が画面に出た(値と数なし)。coord は原因を coord の側とし、これから acc 宛ての dec に dgr の中身を入れない。記録は決267 の status の acc の注記。**coord の dec も、宛先に dgr を含む物は、acc の行を、dgr の名を含む行を除いて読む**(grep -v '_dgr_to_\|dgr' の形で)。

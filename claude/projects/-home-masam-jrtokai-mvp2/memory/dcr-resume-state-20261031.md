@@ -68,4 +68,6 @@ metadata:
 - 2026-11-29 18:55: 6 本を第 3 版で読み(2.66 USD)、代表の確かめ(multi_20261128-2041)も答え済み。kgb_input_case_mentions(x_review)を 1633c7f で作り直して kgb に渡した。eef4 は第 1 版のデモから外す(欄の層が無い)。配っている画面は無い。rep 1853 で修正版の案 5 つ。次は coord の指示待ち(デモ 12-02・締め 12-01)。
 - 2026-11-30 12:10: デモの例 3 つは data/private/meeting/20261202_demo_examples_dcr.md(kgb の照らし 第 4 回で見込みに合う)。決242 の頁の塗りつぶしの位置は page_masks.py(af9ef61)で 136 冊・data/derived/page_masks/<sha16>/masks.json・kgb が 8741 で使い始めた(仮・人の確かめは修正版・押印は塗れない)。次は coord の指示待ち(デモ 12-02)。
 - 2026-11-30 19:47: 決245・決246 の dcr の分は済み。作業標準 PDF 8 を書き出し直し・説明書 5(export_manual_basic.py・OCR の層・x_pi_unchecked・LLM の経路の外)・事例報告の別の版 2 は _duplicates.json に記録して外した・eef4 の欄の層は case_extract unreviewed(未確認)で kgb に渡した。Bedrock は AIP(決244・llm_vision.aip_arn)。次は coord の指示待ち(デモ 12-02・締め 12-01 18:00)。
+- 2026-12-01: 決251 で第 1 版の締めを前倒し(kgb が締めの束を作る)。デモの DB と 8741 には kgb の知らせまで触れない。デモの例の問い 9 個は data/private/meeting/demo_examples.json(kgb が 9 個とも選びに出した)。残りは修正版: 辺の種類の足し・5 本の画像・未確認の言及の確かめ・基準値の周期と数の無い基準・説明書の誤読の直しと個人情報の目視・頁の塗りつぶしの人の確かめ・作業標準 PDF 2 本の改訂の違い。
+- 2026-12-02 14:50: 決257・決258・決273 の頁の画像の Office の描き直しは全部済み(office_pdf.py・104 本・PowerPoint 8・Word 74・Word+印 11・LO 書体 1・規程 10 は前のまま)。page_masks を採った PDF で作り直し、kgb に prerender を頼んだ。Office の処理は外から止めない(許されない・coord の取り決め)・残れば全体を止めて知らせる。規程 10 本の頁の数え直しは修正版で諮る(rep 1448 §3)。
 
