@@ -70,4 +70,6 @@ metadata:
 - 2026-11-30 19:47: 決245・決246 の dcr の分は済み。作業標準 PDF 8 を書き出し直し・説明書 5(export_manual_basic.py・OCR の層・x_pi_unchecked・LLM の経路の外)・事例報告の別の版 2 は _duplicates.json に記録して外した・eef4 の欄の層は case_extract unreviewed(未確認)で kgb に渡した。Bedrock は AIP(決244・llm_vision.aip_arn)。次は coord の指示待ち(デモ 12-02・締め 12-01 18:00)。
 - 2026-12-01: 決251 で第 1 版の締めを前倒し(kgb が締めの束を作る)。デモの DB と 8741 には kgb の知らせまで触れない。デモの例の問い 9 個は data/private/meeting/demo_examples.json(kgb が 9 個とも選びに出した)。残りは修正版: 辺の種類の足し・5 本の画像・未確認の言及の確かめ・基準値の周期と数の無い基準・説明書の誤読の直しと個人情報の目視・頁の塗りつぶしの人の確かめ・作業標準 PDF 2 本の改訂の違い。
 - 2026-12-02 14:50: 決257・決258・決273 の頁の画像の Office の描き直しは全部済み(office_pdf.py・104 本・PowerPoint 8・Word 74・Word+印 11・LO 書体 1・規程 10 は前のまま)。page_masks を採った PDF で作り直し、kgb に prerender を頼んだ。Office の処理は外から止めない(許されない・coord の取り決め)・残れば全体を止めて知らせる。規程 10 本の頁の数え直しは修正版で諮る(rep 1448 §3)。
+- 2026-12-05 00:45: 修正版(決333・決334・目標 12-14 ごろにデモ)。C(規程 10 本の画像の頁の対応表・regulation_image_map.py・page_masks に x_image_page_map)は済み・代表の見比べは kgb の画面の後。次は A(Criterion の対象の語を表と文から決定論・数の無い基準 qualitative・周期・取れない値だけ LLM)→ B(報告 × 種類のまとめの画面 3 回・辺の種類・5 本の画像)。指示文・新しい基準の種類・画面は、できた時に rep で示し coord が 1 つずつ諮る。
+- 2026-12-05 00:47: 修正版 A の案は rep 0046(criteria.py run_v2 → kgb_input_criteria_v2・言い回しの表 criteria_qualitative_v1・指示文 criteria_target_v1)で諮っている。C は kgb が描き方を作った(298f604f・kb_demo_v2.load_image_map と image_page)→ 次は C の代表の見比べ(10 問)→ B のまとめの画面。
 

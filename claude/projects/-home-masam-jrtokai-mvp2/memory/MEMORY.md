@@ -91,3 +91,4 @@
 - [線を問う画面と議論では読んだ線の名も出す](show-read-net-names-when-discussing-lines.md) — 利用者の指示(2026-12-03・Q1 の終わり)・線の役や結びを問う時は名を出す・線番の正誤を問う時は R8 のまま・連絡文には書かない
 - [コミットの知らせは結果を見てから](notify-after-commit-result.md) — 並べて送り、漏れの検査で止まった rep を知らせた(2026-12-03・dgr・rep 1611)・ハッシュを確かめてから送る
 - [顧客への確認事項の台帳(決295)](customer-question-ledger.md) — 元の資料の問題の恐れは data/private/customer_questions/ に 1 件ずつ・画像つき・連絡文は件の番号だけ・後でまとめて顧客へ(2026-12-03)
+- [2 枚目を含む結びの割合も書かない(決332)](no-ratios-of-links-including-2a8c.md) — 止めの割合 0.99 などを rep 2246 に書き kgb が指摘・形だけに改めた(611f6af5)・前の rep の確定の割合 約 8 割も同じ類(2026-12-04・dgr)
