@@ -23,3 +23,4 @@ metadata:
 - **coord 宛の便に cc で受領の注記を足すのは、coord が閉じた後にする**(2026-09-26 に fed rep 1730・1831 の status 行で dkb の注記と coord の閉じが 2 度競合。coord の依頼・急がない)。cc の受領は会話で伝え、注記は main を取り込んで coord の閉じを見てから。
 
 [[close-own-req-when-answered]](自分発の便は応答が来たら閉じる — こちらは別の話)[[session-comms-worktree]]
+- **まとめて閉じる台本(glob で `*_coord_to_bkb_*` などを拾う形)は、ファイル名でなく `to:` の行を読んで、宛先が自分 1 人の便だけを閉じる。** 2026-12-08 に bkb が、fed → coord・bkb の rep 0004 と coord → bkb・fed の dec 0012 を、どちらも glob の台本で closed にし、すぐに open へ戻した(ファイル名の `_to_bkb_` を含む形だけでは 2 人宛を見分けられない)。

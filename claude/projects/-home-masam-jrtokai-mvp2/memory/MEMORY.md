@@ -25,7 +25,7 @@
 - [渡した物の出所を書き直す前に _prev へ](backup-before-overwriting-handoff-sources.md) — derived_from が指す出力は先に写す・rg5_regions.json を書き直し rep 0006 の版の出所が失われた件(2026-11-02・dgr・決40・info 0049)
 - [漏れの検査の diff は照らした行の数も見る](leak-check-diff-zero-lines.md) — diff HEAD^1 は base が main で 0 行・それでも「一致 0」と出る・決43 の記録を訂正した件(2026-11-04・coord)
 - [連絡文の時刻は date をそのまま使う](comms-time-from-date-not-rounded.md) — 決43・決44 で先の時刻を書き dgr に指摘された・Python の中で now() を取り同じ値を使う(2026-11-04・coord)
-- [合成の試験は実の呼び出しと同じ型で](selftest-types-match-real-call.md) — selftest は Counter・実は dict で、実の書き出しの 1 枚目で KeyError(2026-11-04・dgr)・書く前にメモリの上で実のデータを回す
+- [合成の試験は実の呼び出しと同じ型で](selftest-types-match-real-call.md) — selftest は Counter・実は dict で、実の書き出しの 1 枚目で KeyError(2026-11-04・dgr)・書く前にメモリの上で実のデータを回す・読みの箱は小数で、整数だけの試しが通りタイルの切り出しで止まった(2026-12-07・dgr)
 - [JIS E 4017 の本文の在り処](jis-e4017-reference.md) — kikakurui.com で読める・機器囲い線は鎖線・黒丸は接続(系列 2)・線番の読み替えは ○(2026-11-04)
 - [図面解析の再設計(決48〜決71)](drawing-redesign-phase0.md) — 第 0 段は済み・G1 は決51・第 1 段の計画と G2〜G4 は決52・1-3 は rep 2234・M1 は rep 0028 で済み・1-5 の人の確認に入る(info 0032・2026-11-06)・§6 の 3 件は決62・物差し 第 18 版の承認は決63(M2 まで固めた)・U5 の戻りの欠けは決64 で 2a8c の前に直す・U1 の字の割れを選べない漏れは決66 で直した(1068232)・U2 の割れは決68 で直した・物差しは決67 で第 19 版・決69 で 1-5 を段ごとの確認と決定論の組み直しに改めた(f12fc は今の答えで確定・2a8c から)・S1 の押して足すの欠け 5 点は決71 で dgr に直しを頼み、24aab33 で直して 2a8c を配り直した(rep 2334)・S1 は close し、S2 記号の一覧を 8753 で配った(rep 0029・2026-11-10)
 - [道具のコミットの前にも漏れの検査](leak-check-before-tool-commit.md) — 区切りのコメントの字とハイフンの連なりが原本の 8 字に当たり coord が取り込みを止めた(2026-11-05・dgr)
@@ -92,7 +92,8 @@
 - [コミットの知らせは結果を見てから](notify-after-commit-result.md) — 並べて送り、漏れの検査で止まった rep を知らせた(2026-12-03・dgr・rep 1611)・ハッシュを確かめてから送る
 - [顧客への確認事項の台帳(決295)](customer-question-ledger.md) — 元の資料の問題の恐れは data/private/customer_questions/ に 1 件ずつ・画像つき・連絡文は件の番号だけ・後でまとめて顧客へ(2026-12-03)
 - [2 枚目を含む結びの割合も書かない(決332)](no-ratios-of-links-including-2a8c.md) — 止めの割合 0.99 などを rep 2246 に書き kgb が指摘・形だけに改めた(611f6af5)・前の rep の確定の割合 約 8 割も同じ類(2026-12-04・dgr)
-- [図面集の 10 頁の機器の期待(決338・決340)](drawing-book-10-pages-expectation-dec338.md) — 先に凍結・D1〜D7・タイル 1 頁 6 枚・冊と頁・dgr の伏せた画像の info 待ち・点検は Codex の代わり(決339)
+- [図面集の 10 頁の機器の期待(決338・決340)](drawing-book-10-pages-expectation-dec338.md) — D1〜D7・候補(字の層・文字認識・AI 3 回)→ 迷う型の代表 → 案 A で第 1 版を凍結(12-07・17 の機器・sha 9930d37a)・次は dgr の読みで照らす
 - [全部を書かせる問い・単純な問いの多数は作らない(決346・決350)](no-free-text-full-entry-questions.md) — 選ぶ形か候補を直す形・人には迷う型の代表だけ・答えを決まりと AI のスキルに変えて自動で当てる・回の前に問いの数と目的を照らす(2026-12-05 利用者の指示)
 - [全部を記述させる問いを作らない(決346)](no-full-free-text-questions-dec346.md) — 選択式か候補を出して違う所だけを直す形・利用者の指示・候補が作れなければ台帳へ(2026-12-05)
 - [人の確かめは迷う型の代表だけ(決350・決346)](human-checks-ambiguous-only-dec350.md) — 単純な問いを多数答えさせない・答えを決まりと AI のスキルにして残りに当てる・白紙の欄を作らない・作る前に問いの数と目的を rep に(2026-12-05)
+- [使い回す止めは新しい資料で落とす物を数える](check-carried-over-rules-fit-new-source.md) — 決299 を図面集にも当て機器の大半が落ちた・第 0 段 0/17(2026-12-07・dgr・rep 1920)
