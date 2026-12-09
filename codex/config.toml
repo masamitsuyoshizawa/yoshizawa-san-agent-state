@@ -1,7 +1,7 @@
 model = "gpt-6.2-astra"
 cli_auth_credentials_store = "file"
 personality = "pragmatic"
-model_reasoning_effort = "high"
+model_reasoning_effort = "medium"
 
 [projects."/home/masam/vision_pdf_pipeline/runs/sample/image2_jobs/p0001_layout_blocks_b8914aeb/codex_bridge"]
 trust_level = "trusted"

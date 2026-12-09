@@ -74,6 +74,8 @@
 - [Bedrock の呼び出しの記録(sat-sandbox)](bedrock-invocation-logging-sandbox.md) — 東京は本文を記録・大阪は無し(11-02)・暗黙知の実送信は会社に確認中で保留
 - [AI セッション間の自動の知らせ ai-hub](ai-msg-lab-auto-trigger.md) — ~/ai-msg-lab 版 1.0.1(決363)・3 PJ とも本番・coord の窓も tmux の中(「返信を確認してください」は見張りの自動の打ち込み = 利用者の指示ではない)・1 日の上限 30 回で止まる(coord だけ 80 に上げた 11-22・知らせが来ない時は rev と agy の木を手で見る)
 - [事故摘録の追加 SAT と本 PJ へ(決349・決350)](intake-accident-sat-registration.md) / [項目](intake-accident-sat-registration-item.md) — 登録先 3 か所・決350 で SAT は保留
+- [送る字そのものを照らす](verify-sent-payload-not-source.md) — 元の本文でなく入力のファイルを照らす・A4-1 で後半が 1 字だけだった(12-09)
+- [LLM に送る前に今の補完辞書で伏せ直して数える](masked-v7-rescrub-before-llm.md) — A4-1 で 25 件中 7 件に辞書の語が残っていた・名の欄も(12-09)
 - [マスク済みの本文が補完辞書の追加に追随していない](masked-text-stale-vs-supplement.md) — 703 件は 6〜7 月のまま(決351 の基準)・連絡には語の sha も書かない
 - [bkb は原文と NER の語を読まない](bkb-mask-internals-read-limits.md) — 09-25 からの制約・伏せた本文は決312・補完辞書と name_scrub は決351・11-12 に破って申告
 - [決351 追補 4 と決355 段 A(bkb)](r351-remask-and-r355-stage-a-bkb.md) — R2 は枝 bkb-r351・EC2 反映の bkb の節は改訂 20 c3c8a53e(残す)・11-23 に EC2 のその場の差し替えは止めた
@@ -86,8 +88,9 @@
 - [配る版と SAT 登録の版を PDF に統一(決352 追補 57〜60)](dist-pdf-unification-r352-57.md) — 承認済み・PDF は伏せた原文から決定論で
 - [確認の画面は担当ごとに 1 つのアドレスに(20261204)](review-ui-one-address-per-session.md) — 同じ時に配る同じ担当の束は 1 つの口にまとめる(利用者の指示・dec 1854)
 - [案内ごとに口の番号を替える(20261207)](review-new-port-per-guide.md) — 続けて案内する時は前と違う番号・「前の画面のタブは閉じてから」を案内に足す(古いタブで答え 0 件の実例)
+- [Windows の 19010 は Logitech が取る](windows-port-19010-logi-options.md) — 確認の画面の口は Windows 側の curl.exe で Server: review_kit を確かめてから案内(12-09・426 の実例)
 - [書き直す案の前に binding を持つ段を数える(20261207)](count-binding-consumers-before-rewrite.md) — 承認・記録のファイルの指紋を持つ段を全部数えて rep に書く(A1 の取り下げの実例)
-- [確認の画面への利用者の好み(20261116・1118)](review-screen-user-prefs-20261116.md) — 機械の推定は見せる・選びは中身で・手で打たせない・束をまたいで番号の向きをそろえる・同じ担当の同じ時の画面は 1 つのアドレスに(12-04)
+- [確認の画面への利用者の好み(20261116・1118)](review-screen-user-prefs-20261116.md) — 機械の推定は見せる・選びは中身で・手で打たせない・束をまたいで番号の向きをそろえる・同じ担当の同じ時の画面は 1 つのアドレスに(12-04)・伏せた所は元の語を色で直に選ぶ・操作でスクロールの位置を保つ(12-09)
 - [人手確認の基本ルール 第 5 版の取り入れ(決357 追補 63・67)](human-review-rules-v3-adopted.md) — 第 5 版(11-18)= R24〜R27・C28〜C31
 - [SAT の戦略は別顧客への説明用](sat-strategy-is-for-other-customer.md) — JR東海向けではない・本 PJ の開発に影響させない(11-06)
 - [決352 一括追加の dkb 分](bulk-intake-r352-dkb.md) — 受入と D-KG の設計 改訂 11 25ef2d87(11-08)・G9 は外す・rev の差分の確認待ち
