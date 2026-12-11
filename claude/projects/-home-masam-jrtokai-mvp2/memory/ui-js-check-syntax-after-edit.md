@@ -15,3 +15,5 @@ metadata:
 - ui.js に注記を足す時は、行の終わりに置くか、`/* */` を使う。
 - ui.js を直したら、selftest の前に `node --check scripts/review_ui/ui.js` を回す。
 - 関連: [[no-ui-edits-while-serving]]
+
+再発(2026-12-11・dgr・Python): agy_check.py の codex の呼び方の並びの行で、置き換えの new_str の途中に「# …」のコメントを差し込み、元の行の続きの 5 つの指定(--ignore-user-config・--ignore-rules・--skip-git-repo-check・--ephemeral・-s read-only)がコメントに呑まれた(0634e94a → 2c63b64f)。構文は正しいので試しは通り、coord が acc の点検の止まりから見つけた。並びの行を置き換える時は、コメントを別の行に置く。試しは「足した物が在る」だけでなく「前から在る大事な指定が残っている」も照らす。

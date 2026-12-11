@@ -23,3 +23,5 @@ metadata:
 - プロンプトの指紋(先方の試験の値・b69b3a4a1): RESPOND_PROMPT_DECOMPOSE e3843e3c・QA_COMPOSE_PROMPT 1da0d1ad・分解 914a67f5。
 
 **Why:** 利用者の依頼(12-06)。**How to apply:** 先方の置き場には書かない・事故の本文と場所と人と組織の名は連絡と仕様に書かない・プロンプトは使う前に利用者の承認。関連 [[agent-env-repo-kickoff]] [[r370-fed-l1-u-a3]]
+
+- 2026-12-11 20:10 S5 の像 jrtokai-v9-kg-api:s5-9553eeb1c(ID 9dbf934bfd3f3081…・本体 main 9553eeb1c)を v2 の EC2 で作った(台本 deploy/r371/build_s5_image.sh・今の像の上に字を重ねる・FROM は名で)。**次に v2 の EC2 に触れる時の宿題(coord 12-11)**: dkb の D7(dkb-d7 11584f89e・書き出しの道具に点と POINT の索引)の後に、v2 の DB の graph_digest が前後で同じ事を読むだけで照らす段取りを入れる(どの実装の graph_digest かを書く)。次 = 合成の一時の KG と問いの字と目録 → 送る前に rep。

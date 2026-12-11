@@ -15,7 +15,7 @@
 - [acc の review サーバーは dcr と共用](acc-review-server-shared-with-dcr.md) — /judge の形・配るパスを変えるときは先に dcr へ・8732〜8734 は dcr 用・acc は 8731 と 8735 から上(2026-10-31)
 - [acc の図面 3 枚の凍結と残り](acc-2a8c-freeze-resume.md) — 3 枚とも凍結済み(b08e は 2026-11-04・info 0145)・T1 は独立を外した・A1 の外れは調べ済み(検出の側)・残りは自己点検の直しを諮る・f12fc の B4(C 層は決48 0-8 で済み)
 - [acc の物差しと旧方式の基準線](acc-yardstick-phase0.md) — 第 19 版 §11・venv で回す・M1 は第 17 版(rep 0028・正本)・決67 で第 19 版・決69 で 2a8c と b08e は段ごとの工程・第 20 版を作ると決めた(rep 1751・止めと中の照らし・端の名は出力の側・種類を足しただけの版の違いを許す・決92 の数え方)・**f12fc の M2 は第 19 版で測り終えた(rep 1506・2026-11-13)**・連絡文は区分の母数だけ
-- [取り込みは merge を単独で回す](merge-alone-before-closing-steps.md) — 競合で && の先が飛び、; の先のコミットが取り込みのコミットになった件(2026-11-01・coord・6dd946c)・merge を tail に通して && でつなぎ、競合のまま取り込みのコミットになった件(2026-11-13・kgb・e3da77f → 1223585)・dgr も ; でつないで競合の印を残した(2026-11-19・36d7cf4 → feac5ae)・dgr が索引の競合のまま rep のコミットに進み、取り込みのコミットになった(2026-12-05・2e2b38bf)
+- [取り込みは merge を単独で回す](merge-alone-before-closing-steps.md) — 競合で && の先が飛び、; の先のコミットが取り込みのコミットになった件(2026-11-01・coord・6dd946c)・merge を tail に通して && でつなぎ、競合のまま取り込みのコミットになった件(2026-11-13・kgb・e3da77f → 1223585)・dgr も ; でつないで競合の印を残した(2026-11-19・36d7cf4 → feac5ae)・dcr が merge の失敗を見ずに LOCKS を書いてコミットした(2026-12-11・41d0150a → 6c60487a)・dgr が索引の競合のまま rep のコミットに進み、取り込みのコミットになった(2026-12-05・2e2b38bf)
 - [dcr の再開の状態(2026-11-24 15:41)](dcr-resume-state-20261031.md) — 事例報告の全文の読みと画像の試行(決214・決216)・画面 A と B は数え済みで coord 待ち・次はプロンプト 2 本と言い回しの表を諮る・kgb の鍵・立て直し方
 - [デモの試作と公開物の状態](kb-demo-prototype-state.md) — 8741 は決174 で止めて解放(2026-11-20)・全部のデータのデモを API の上に作り直す(時期の案は階層の段 4・段 5 の後・計画を諮ってから)・前の試作は kb_demo.py・説明とスライドの URL(決42)
 - [協力の担当との打ち合わせ資料](meeting-material-doc.md) — Claude Docs の URL・5 章のヒヤリング A〜I・別紙(資料名との対応)は未作成・デモには触れない(2026-11-02)・スライドは data/private/meeting/(PoC はこれからの見せ方・2026-11-04)・第 4 版は 4 枚で文書を強めた(2026-11-10)・開発の状況の 4 枚(2026-11-18・進み具合と数を書いた)
@@ -31,7 +31,7 @@
 - [道具のコミットの前にも漏れの検査](leak-check-before-tool-commit.md) — 区切りのコメントの字とハイフンの連なりが原本の 8 字に当たり coord が取り込みを止めた(2026-11-05・dgr)
 - [漏れの検査はコメントの見出しにも当たる](leak-check-banner-false-positive.md) — 漢字 + ハイフン 7 字が 8 字の類に当たった・字を出さずに分類し、直してから取り込む(2026-11-05・dgr)・ありふれた文末(〜のとおりである。)も当たる(2026-11-09・coord・決70)・〜ようにする。も当たった(2026-11-12・kgb)・〜っていなかった。も当たった(2026-11-16・kgb)
 - [searched の未検索の数はプロファイルと照らす](searched-count-vs-profile.md) — 決54 で rep 1402 の未検索 14 とプロファイルの 7 の差を見落とし、決55 §3 の 2 で 7 鍵を dgr に求めた(2026-11-05・coord)
-- [送りの最中は道具の置き場を書き換えない](no-tool-edits-while-runs-record-version.md) — 回ごとの記録がその時点のファイルの sha と未コミットを書く・写しで試してすぐコミット・送りの道具は次の図の前に(2026-11-05・dgr)・確かめの画面も、部品が問いごとに ui.js を読み直し、未コミットの版が配られていた(2026-11-22・coord が画面の中の字と main の版を照らす)
+- [送りの最中は道具の置き場を書き換えない](no-tool-edits-while-runs-record-version.md) — 回ごとの記録がその時点のファイルの sha と未コミットを書く・写しで試してすぐコミット・送りの道具は次の図の前に(2026-11-05・dgr)・確かめの画面も、部品が問いごとに ui.js を読み直し、未コミットの版が配られていた(2026-11-22・coord が画面の中の字と main の版を照らす)・裏の測りの間に kb_api.py を直した(2026-12-11・kgb・A4)
 - [報告の採った回の数は runs_used から](report-counts-from-runs-used.md) — status の数は「通った回のある項目」・出力は「最初の使える回」・rep 1532 で claude 5 と書き出力は 6 と codex 1(2026-11-05・dgr)
 - [真偽の照らしは空で真にならないように](truth-check-vacuous-all.md) — 無い鍵で all() が 0 件のまま真になり coord に知らせた・照らす物が 1 件以上あることも出す(2026-11-08・dgr・rep 2250 §5)
 - [acc の QA の評価と監査の計画](acc-qa-eval-audit-plan.md) — 決78 の acc の行・判定は決定論 → LLM → 人の抜き取り(QA だけ §3 の 1 の例外)・期待は種類ごとに少数・Q5 は acc 案で利用者が確かめる・設計 第 0 版と rep 1555(2026-11-12)
@@ -79,7 +79,7 @@
 - [pkill の型がシェル自身に当たる](pkill-pattern-matches-own-shell.md) — 配りの止めの後の LOCKS とコミットが走らなかった(終了 144)・ポートの番号で止める(2026-11-24・dgr)
 - [重なり 0 の為に文と印を食い違わせない](overlap-zero-must-not-break-text-mark-agreement.md) — 第 5 回を止めた・26 問とも文が言う印が図に無い・印の言い方は描いた物から作る・新しい形は見本と agy(2026-11-24・dgr)
 - [写しは一時の置き場の App で](screenshot-with-temp-store-not-real-app.md) — 配りの make_app で開き、本当の答えの置き場に見た記録を 21 行足した・消さず番号を記す(2026-11-24・dgr)
-- [ui.js を直したら node --check](ui-js-check-syntax-after-edit.md) — 行の途中の // で行の残りが消え、画面が動かず selftest が時間切れ(2026-11-27・dgr)
+- [ui.js を直したら node --check](ui-js-check-syntax-after-edit.md) — 行の途中の // で行の残りが消え、画面が動かず selftest が時間切れ(2026-11-27・dgr)・Python の並びの行の途中の # で 5 つの指定が消えた(2026-12-11・dgr・agy_check)
 - [区分を問う画面は定義と例を出す](define-judged-categories-on-screen.md) — 画面 C で確からしさと段の定義が無く利用者が判断できなかった・数えは全部通っていた(2026-11-28・dcr・8732)
 - [AWS の EC2 と EBS に CmBillingGroup タグ](aws-demo-tags-cmbillinggroup.md) — CmBillingGroup=sat-jrtokai を必ず付ける・記録は data/private/aws_deploy/resources.md(2026-11-30・決243)
 - [Bedrock は AIP で呼ぶ(決244)](bedrock-aip-for-vision-call.md) — vision_call.py の bedrock-sonnet-5 は次に使う時に直す・ARN は data/private/aws_deploy/aip.txt だけ(2026-11-30)
@@ -97,3 +97,9 @@
 - [全部を記述させる問いを作らない(決346)](no-full-free-text-questions-dec346.md) — 選択式か候補を出して違う所だけを直す形・利用者の指示・候補が作れなければ台帳へ(2026-12-05)
 - [人の確かめは迷う型の代表だけ(決350・決346)](human-checks-ambiguous-only-dec350.md) — 単純な問いを多数答えさせない・答えを決まりと AI のスキルにして残りに当てる・白紙の欄を作らない・作る前に問いの数と目的を rep に(2026-12-05)
 - [使い回す止めは新しい資料で落とす物を数える](check-carried-over-rules-fit-new-source.md) — 決299 を図面集にも当て機器の大半が落ちた・第 0 段 0/17(2026-12-07・dgr・rep 1920)
+- [原本の欄は白リストの欄だけを出す](print-only-whitelisted-fields-from-originals.md) — 正規表現の modified が last_modified_by に当たり、伏せの前の人の名を端末に出した(2026-12-11・dcr)・値を出す前に欄の名を照らす
+- [待ち合いを coord がつなぐ](bridge-handoffs-between-sessions.md) — acc は kgb の締めを待ち kgb は出さず、修正版の評価が半日止まった・rep 0818 の諮り忘れ(2026-12-11・決398)
+- [agy は砂箱でも web の検索をする](agy-web-search-in-sandbox.md) — 合成で検索 13 回・名の字を問いに入れた・実の頁を agy に送るのを止めた・送る前に合成で道具の名を見る(2026-12-11・dgr・rep 1617)
+- [クラウドの載せ替えは店の数と指紋を照らす](cloud-redeploy-check-store-counts.md) — 店のボリュームが古いまま残り事例報告が出なかった(2026-12-12・c0482d75)
+- [デモを変えたら変更履歴の欄に追記](demo-changelog-append-every-change.md) — 利用者の指示(2026-12-12)・載せる前に欄を確かめる
+- [デモを変えたら変更履歴に足す](demo-changelog-every-change.md) — scripts/demo/CHANGELOG.json・毎回・利用者の言葉で・社内の言葉は書かない(2026-12-12)

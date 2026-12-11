@@ -38,3 +38,33 @@ metadata:
 **rev 1631 合格・利用者が最終の 14 を承認(12-05 16:3x・dec 1642)**: 段取り (2) = 採点器を main へ早送り済み(main d320e8672・score_tool 9ff928ab926573f0・門 950068c32588d2b9・rep 1644)。次 = rkb の値の取り直し → coord の承認の印の dec → rkb の台帳の改め → 合図 → dkb が 1 度だけ(読み 56・予想・分母・採点 56 まで・数え)。回す前に LOCKS と予告(束 B・B の正本の読み)・AIP の env を source。
 
 **最終の 14 の結果(12-05 17:09・rep 1709・決364 追補 266)**: 1 度だけ回した = §15-7 の 4 行目「見込みが無い」(害)。比べられる 7・差 −2(S1 2 対 下地 4)・高 0・共通 4(S1 2・S0 2)・主 (b) 11 で S1 1・S0 1・害 1。LLM 84(読み 56・採点 28)・台帳 279/400。記録は r364/t3_dkb(tally f2da133bf58e8173)と r364/t3_dkb_reads。**最終の 14 はもう独立の評価に使わない**。
+
+**類推の試しの取り置き(決364 追補 270・12-11・rep 1247)**: 道具 reason_dkb/r364_analogy_holdouts_dkb.py・置き場 r364/analogy_holdouts_dkb/(目録 cb2edbdcc7b3efe8)。P-dev 15(c69f3807)・**P-lock 60(e93411ff・封印・dkb だけ・rkb に渡さない)**・P-harm 30(6b253315)。段 1 の群は outside 以外の 67 群を除いた・母集団 99(外れ・類例なし)。P-dev と P-harm は要れば代表の ID を私的に rkb へ。
+
+**取り置き版 2(追補 271・12-11 13:08・rep 1308)**: 版 1 は使わない。道具 reason_dkb/r364_analogy_holdouts_r2_dkb.py・置き場 r364/analogy_holdouts_dkb_r2/(目録 c26d3b0c381fb569)= P-dev 13(I' 6・II' 7・4e82d46d)・**P-lock 60(9ce7f3a5・封印)**・P-harm 30(70e96ba7)・rkb に渡すのは P-dev_for_rkb.jsonl(unit・字・層だけ・97e16497)。概念の当て = accident_kb_v7/scripts/cause_concepts.py の derive(B の Equipment の名の全部で)。**採点器の段 a1 は rkb の門 v6 の口が決まってから実装**。
+
+**段 a1 の口と候補の形(rkb・会話 12-11 13:2x・未コミット)**: 門 v6 = add a1_manifest(P-dev_for_rkb.jsonl の sha16)・枠 scoring・段 a1・役割 dev・manifest_path・単位 score:〈unit16〉|〈鍵16〉(A1_SCORE_UNIT_RE)・stage_cap a1 65。候補 = rkb の a1_candidates.jsonl(1 行目 目録 r364-a1-candidates/1・行 = unit・arrangement〔C2・P1・P2・P3〕・top5〔rank・text・layer〕・seq・reply_sha16)・**C1 は dkb が作る**(下地 9be9072e)・本物の照らし = rkb の r2 の rebuild を回し直して同じ bytes・鍵は段 t3 と同じ(正解と候補の字の sha16)・layer は判定器に渡さない。**rkb の門 v6 の版と rebuild の関数の名と道が来てから実装**。
+
+**採点器の段 a1(12-11 13:37・rep 1337・rev 待ち)**: 枝 dkb-r364a1 0b8bdbe50・**score_tool 63220f92af4b13f2**(段 a1 の印は score_tool を台帳から引き継ぐ = dec に change: score_tool 9ff928ab -> 63220f92 が要る)。口 a1-score・a1-tally(承認 → 指示の文 → score_tool 自己照らし → P-dev 対応 → rkb の r2_analogy.rebuild_text で回し直し → 判定器 → 正解 → 仕事 C1〜P3 → t3_links を段 a1 で → 呼ぶ)。試験 a1 15/15・t3 69/69・T2 62/62(rkb d9251f8d6 の門 v6)。rkb へ引き金の信号 trigger_signals_for_rkb.jsonl(053894be)。main へは rkb の門 v6 と一緒に。
+
+**rev 1343 の直し(12-11 14:02・rep 1402)**: 段 a1 の score_tool は **2e3ba671f5bcbcfe(dkb-r364a1 635ae14a8)**・63220f92 は使わない。confirm は照らしたバイト列を返し、採点と数えはその列だけを解く(道を読み直さない)。試験 a1 18/18。dec の行は change: score_tool 9ff928ab -> 2e3ba671(rkb に知らせた)。
+
+**段 1a の採点(12-11 16:23・rep 1623)**: 判定器 51 回(上限 65)・台帳 369/400・残り 31。P-dev 13 で当たり C2 3・P1 2・P2 3・**P3 4**(correct C2 1・P3 1)・C1 は保留 11 で比べに使えない。C2 との対 = P3 は hit で改善 2・劣化 1 / correct で 1・1。選びの数え方(hit か correct か)は coord の決め待ち。記録 r364/a1_dkb(tally acdf1fd9)。
+
+**本試しへ(12-11・利用者の決め = 案 3・P-lock 60・対照 C2・P-harm 30)**: rkb が計画。dkb の案(req 1625)= P-lock の入力は計画の承認の後に dkb が作り sha16 だけ dec へ・生成は rkb の r2_analogy を dkb が回す(rkb は数だけ)・並び C2 と P3・主の軸 hit で改善 − 劣化 ≥ +9 かつ片側 McNemar p<0.05・Harm-1 = 0・回数 生成 60・採点 120 まで(台帳の残り 31 = 上限の引き上げが要る)。**P-lock は計画の承認まで開かない**。
+
+**本試しの計画 段1b(rkb 改訂 1 eb06931a)**: 段は a1 のまま目録を change。dkb の直し = 突き合わせを今の目録の問いの指紋で絞る(unit_heads)・層 H の Harm-1(枝 dkb-r364a1 1d018c498・score_tool 2ad82b1e077a73e8・a1 22/22・変異 4/4・rep 1631)。承認の後に dkb が P-lock の入力を作り P-dev との重なり 0 を数で出す。rev と main は門 v7 と一緒の見込み。
+
+**段 1b 計画 改訂 3(d251ca2b)の 4 点(12-11 16:46・rep 1646)**: 採点器 bcd51c01b・score_tool 3afd570eb5a7a223(枝 dkb-r364a1・main 未)= 承認の印の a1b_plan で段 1b・頭の plans [p2,p3]・行 C2/P2/P3・採点 C2/P3・欠けの倒し(P3 外れ・C2 当たり・H 悪化)・McNemar 片側・Halluc-out は判じない。**P-harm の固め a1b_harm df8ded194bbd36ae**(r364/a1b_dkb/P-harm_fixed.jsonl・n 30・h 1・比べられる 1)。指令 a1b-harm。試験 32/32・変異 7/7。
+
+**rev 1749 の採点器の側(12-11 18:57・rep 1857)**: f5e46d804・score_tool bff0f1a096fdc7d9(枝 dkb-r364a1)= score_a1b(予備で 1 度・closed = close_unretried・failed・unreserved)・a1b_links(台帳と 1 対 1・枠の尽きは今も尽きている時だけ)・Halluc-out = A.halluc_out で線に。試験 a1b 45/45(門の写し)・変異 9/9。**門 v7 f3f9fbfc は判定器の予備を READER_UNKNOWN で拒む(589 行・元の枠を見ない)= rkb に直しを頼んだ**。試験の門は R364_REASON_DIR を rkb の版に(rkb の試験の模を import すると試験が走り終わるので写す)。
+
+**段 1b の入力(12-11 19:28・coord 案 A = 入力を作るのは「開く」でない)**: r364/a1b_dkb/P-lock_for_rkb.jsonl sha16 12f124e0319c4610(61 行 = I' 3・II' 57・H 1・P-dev と重なり 0)・対応の表 P-lock_map.jsonl 969581b5(採点器の --pdev)・道具 reason_dkb/r364_a1b_plock_input_dkb.py。**承認の印の dec の後まで生成も採点もしない**。採点は a1-score に --a1-manifest その道・--pdev その対応の表・--harm P-harm_fixed。
+
+**段 1b の結果(12-11 19:52・rep 1952・追補 279)= 不合格**: P-lock 60 で改善 10・劣化 3・純増 +7(線 +9)・p 0.046・Harm-1 0・Halluc-out 0。当たり P3 21・C2 14(correct 5・2)・Tag-II' に寄る。生成 122 + 予備 1(形の外れ 1 は 2 度目の run で回復)・並べ直し same 23a20224・採点 122・台帳 614/625。置き場 r364/a1b_dkb(analogy・score)。線は回した後に替えない = 確定。
+
+**段 2(追補 281・rkb 計画 改訂 1 623c4b51)**: 残り 319 群 = 当たり 191・外れ 128(I' 17・II' 111)・**外れで類例なし 26**(段 1 の P-lock の母集団)= 計画の発火 115〜180 に届かない → 母集団は利用者の決め待ち(rkb 推し = 外れ 128 全部)。取り分けと封じは決めの後・段 T の写しは rev の後(信号 7 つを足す: n_strong・n_questions・uncertainty の数・1 位と 2 位の差・上位 5 の点の和・系統の数・B の p の最大)。採点のトークンの記録を足した(dkb-r364a1 7cf9e7505・score_tool 4b8e8a68602602d0)。段 1b の生成 usage = 入力 63,425・出力 61,339(123 回)。
+
+**段 2 の決め(12-11 夜・利用者 (c))**: 段 2 の測りは全件追加の後。今は rkb の段 T(LLM 0)だけ = dkb は rev の後に段 T の写しを作る。新しい取り置きは全件追加が B に入った後(段 T の当たりの写しの群は除く)。
+
+**段 T の写し(12-11 20:05・rep 2005)**: a1b_dkb/trigger_design_for_rkb.jsonl sha16 72ce2378bfc76fe6(163 行 = dev 13・lock 60・harm 30・hit_extra 60・種 r364-stepT-hit-extra-v1)・対応の表 trigger_design_map.jsonl c742bf8a。信号は plrh_b0 から・段 1a の 43 行を再現(n_candidates = 応答の候補の数・p の和は 6 桁で丸め)。道具 reason_dkb/r364_stepT_design_copy_dkb.py。**全件追加の後の取り置きはこの 163 群を除く**。
