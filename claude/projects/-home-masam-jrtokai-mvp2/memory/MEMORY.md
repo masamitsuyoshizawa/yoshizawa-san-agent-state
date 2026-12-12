@@ -103,3 +103,4 @@
 - [クラウドの載せ替えは店の数と指紋を照らす](cloud-redeploy-check-store-counts.md) — 店のボリュームが古いまま残り事例報告が出なかった(2026-12-12・c0482d75)
 - [デモを変えたら変更履歴の欄に追記](demo-changelog-append-every-change.md) — 利用者の指示(2026-12-12)・載せる前に欄を確かめる
 - [デモを変えたら変更履歴に足す](demo-changelog-every-change.md) — scripts/demo/CHANGELOG.json・毎回・利用者の言葉で・社内の言葉は書かない(2026-12-12)
+- [図面集の機器: agy の戻りで再開(決410)](drawbook-device-agy-resume-20261214.md) — 12-14 夜に agy の残り 175 枚を送り、票をそろえて代表の問い・戻ったら coord に一言・前回は再開を忘れた
