@@ -17,3 +17,4 @@
 - [直す図と確かめる図を分ける](holdout-check-during-tuning.md) — 1 つの図で直し続けると合わせ込む。確かめる図の数を主な数にし、決定論の照らしを途中の物差しにする(段 5・決167)
 - [角括弧は別の駅の管轄の印](bracket-means-other-station.md) — 連動表の次の頁の脚注に書かれる。信号機かてこかの判別には使わない(段 11・利用者の訂正)
 - [読みはサブスクリプションで](reads-on-subscription.md) — Bedrock を避け、AI の読みは補助のエージェントか coord 自身で行う。独立性の低下は甘受(決254・2026-12-11)
+- [Codex の権限と代役 coordx](codex-permissions-coordx.md) — Codex は coord の管理を除き Claude Code と同じ権限。coord は区切りごとに COORD_STATE.md を書き直す(決255)

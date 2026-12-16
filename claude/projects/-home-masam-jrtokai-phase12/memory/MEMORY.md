@@ -89,7 +89,6 @@
 - [配る版と SAT 登録の版を PDF に統一(決352 追補 57〜60)](dist-pdf-unification-r352-57.md) — 承認済み・PDF は伏せた原文から決定論で
 - [確認の画面は担当ごとに 1 つのアドレスに(20261204)](review-ui-one-address-per-session.md) — 同じ時に配る同じ担当の束は 1 つの口にまとめる(利用者の指示・dec 1854)
 - [案内ごとに口の番号を替える(20261207)](review-new-port-per-guide.md) — 続けて案内する時は前と違う番号・「前の画面のタブは閉じてから」を案内に足す(古いタブで答え 0 件の実例)
-- [19035 は見せる用に立てたまま](review-19035-kept-for-demo.md) — 12-11〜・時々閉じる時をリマインド・閉じるのは利用者の指示の後
 - [Windows の 19010 は Logitech が取る](windows-port-19010-logi-options.md) — 確認の画面の口は Windows 側の curl.exe で Server: review_kit を確かめてから案内(12-09・426 の実例)
 - [減らす案の前に安全の門を照らす(20261211)](check-safety-gate-before-reduce-proposal.md) — 機械で閉じる範囲を広げる案は、安全の型の human_seen の門を先に照らす(案 1 の S1 の訂正)
 - [書き直す案の前に binding を持つ段を数える(20261207)](count-binding-consumers-before-rewrite.md) — 承認・記録のファイルの指紋を持つ段を全部数えて rep に書く(A1 の取り下げの実例)
@@ -124,6 +123,7 @@
 - [v1 と v2 の並行の提供(決368・11-30)](r368-v1-v2-parallel.md) — 今の EC2 = v1(1.0・凍結)・v2 = 同じアカウント(4458)に新しい EC2・今の CloudFront に /v2・MCP-UNI2 は v2 の段 1 の受入の後に v2 へ・v1 の EC2 の中身には触れない
 - [顧客の仕様書ドラフト(決367・11-27)](customer-spec-r367.md) — 報告はこれを意識・実装は柔軟・暗黙知は軽め・検証 ① 95%(上位 5)・② 拡張で下がらない・③ 1 件ずつの投入が手薄
 - [決370 P1・P2 の 700 件(dkb)](r370-p1p2-700-dkb.md) — v1 = v2: P2 299/566・P1 系統 82.5%・概念 67.6%・現象 84.7%・v1 のコードは像の 237 ファイルを git の歴史と fed の写しで組む・P3 の比べの相手・P2 の判定器 R5(正答(5) 36.6/38.0%)
+- [pla(Codex)は実データを読める(12-14)](pla-codex-real-data-allowed.md) — 伏せた後の物だけ・LLM なしの分析の台本・推論 KB の実証は pla が直に(決364 追補 284・AGENTS.md §B 2-1)
 - [事故 ID は ACCR + 8 桁の通番(12-11)](accident-id-accr-8digit-serial.md) — 700 件も含め発生日の古い順・全件の stage1 の後に 1 度・v2 は旧 ID と両方・ACCRYYYYMMDD-nnnn は廃止
 - [名伏せは今の版で固定・全件の取り込みを最優先(12-11)](masking-frozen-full-intake-first.md) — 名伏せの直しは準備だけ・反映は別の時・A4 を回し直さない(決370 追補 315)
 - [決370 全件追加と P1・P2 の比較(群 T・R・L・A・P・U・V)](r370-full-intake-p1p2.md) — 12-03 利用者の優先の指示・7,000 件の LLM はサブスクリプションの claude -p・漏れと入れ直しは容認
@@ -133,6 +133,8 @@
 - [決371 到達@5 の再現の下調べ(dkb)](r371-reach-at5-dkb.md) — agent-env の受け取り物だけでは 234/324 を再計算できない・要る物 6 つ(走りの記録・gold_v3・重複の群・index 484・ラベルの関数・対応表)・12-06
 - [決370 場所の台帳の commit(dkb)](r370-place-ledger-commit-dkb.md) — 追補 276・12-11 に B の正本へ書いた = B は ega 415a98794dbbd1e2・bkb-gd-5 93bed96253a4c04b・語彙 DB の型 2 つと略称は別の段
 ## 教訓(題名だけ・詳細は各ファイル)
+- [番号と digest は git log と出力から写す](hash-from-git-log-only.md) — 12-13 にコミット番号 2 度・D-KG の digest 1 度の取り違え
 - [教訓の索引](lessons-index.md) — 125 件の題名と道(検証・照合の規律・試験・否定例・対照・主張と報告・識別子・連絡箱・諮り方・門・閾値・仕組みの読み・環境・道具の罠)。新しい教訓は、その索引の該当の分類の行に足す
 - [決370 C の施設の層の dkb の分](r370-c-facility-dkb.md) — 接地の写しの比べ S0 済み(3 つ合う)・S1〜S3 は ckb の実装の後・D7 = export_graph_apoc に点と POINT の索引(設計の承認の後)
 - [決370 全件追加の dkb の状態(12-12 区切り)](r370-full-intake-dkb-state.md) — a4_prepared の束の承認の演習 4 回目まで済み・次は TWIN_CANDIDATE の印と A5/P1P2 の通し・写しの容器は残してある
+- [見張りは必ず終わる形に](watcher-must-terminate.md) — 上限の時間・pgrep -f の自分への当たりを除く(12-14 に 2 つが 2 日半回った)

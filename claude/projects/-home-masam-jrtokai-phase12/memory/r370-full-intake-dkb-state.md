@@ -15,8 +15,14 @@ metadata:
 - ID(決367 追補 265 = 案 A): 内部の id は acc:NNNN のまま・新しい件は acc:0701〜・accr_id を加法。評価は acc:NNNN。
 - 演習の写し(20 件入り)の容器 neo4j-rehearse-b / -dkg を残している(接続 private rehearse_conn_20261211-2124.json)= A5 の残りと P1・P2 の通しに使う。
 
+**12-13 04:39 追記**: TWIN_CANDIDATE の段を作った = mark_twin_candidates_dkb.py(枝 dkb dc8cd7c5b・sha16 e4b823f22b95b6ca = dc8cd7c5b の版)・試験 7/7・写しで 1 本・冪等・rev 待ち(rep 0439)。neo4j のドライバは /home/masam/jrtokai-phase12/venv/bin/python にだけ在る。coord の決め(12-13): P1・P2 は写しの全件後と正本の全件後の 2 度・1 度は 12-03 で約 13 分・全件後は 30 分〜2 時間(推定・rep d561d5276)。bkb の積荷の道具ができたら束ごとに工程を止まる所まで回す。
+
+**12-14 09:30 追記**: 写し neo4j-r370-copy-b/-dkg(18707/18708)・C 18709・語彙 18710・作業の記録 private r370/copy_run_20261213/work.json・工程の状態は /tmp/rehearse_ks93i9cr(再起動で消える)。b001 は写しに入った(acc:0701〜0720)・P2 = 正答(5) 213/566(rep 20261213-2115)。14 束は span 済み・書き込みの段を 1 本の直列で 12-14 09:2x に開始(run_a4_parallel_dkb.py --stage write・約 25 時間)。並べは rev 2143 要是正(工程の全体の錠)で止めた。coord の決め: 書き込みの後に prepared_payload.py(main 5e86e4b5d)だけ一時ツリーへ写し前後の sha を記録して 20261207 の 5 束を回す・P1・P2 の rep に版の表。正本は写しの全件の P1・P2 の後に案 B(載せ替え)を利用者に諮る(rep 20261213-2137)。
+
+**12-15 00:27 追記(決370 追補 345)**: b001〜b004 は写しで閉じた(b004 は前の方式の回し手・end.json 全長 5ecb5f51…547c が例外)。b005 は書き込み 499 済み・事前の測り済み(4 鍵は rep 20261215-0012)。**常駐の制御 r370_autorun_dkb.py(dkb c0b7ca247・私有 copy_run_20261213/autorun_bin/ の写しで pid 2573869)が b005 の end → b006〜b014・bL01 を自動で回している**。計画 autorun_plan_20261215.json(c9a7fd1d826433fe)。見張り = 同じ置き場の autorun_state.json・autorun_log.jsonl。止め = STOP_AUTORUN。回し手は ../jrtokai-phase12-dkb-b004end(5d23217d2)・工程は一時ツリーに bkb 5fd0aff4e の版。LOCKS は全期間 open(済んだら解いて rep)。b015〜b018・bL02(20261207)はこの後に別の判断。
+
 次の一手:
-1. G4 の後回し(deferred_to_close の G4 = twins_proposal の sha)から TWIN_CANDIDATE の印を張る段(dkb・加法・LLM 0)。
+1. (済み 12-13)TWIN_CANDIDATE の段。
 2. 残した写しで A5 の残り(概念の写し・頻度)と P1・P2 の通し(問いは 566・612 固定・知識だけ増やす・判定器は Bedrock Sonnet + AIP)。
 3. 締めで「採る」の適用の段(今は DECISION_NOT_SUPPORTED)。
 4. 本番の A4 の束が止まる所まで済んだら、bkb と最初の実の回を組む。

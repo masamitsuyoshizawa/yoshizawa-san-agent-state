@@ -104,3 +104,5 @@
 - [デモを変えたら変更履歴の欄に追記](demo-changelog-append-every-change.md) — 利用者の指示(2026-12-12)・載せる前に欄を確かめる
 - [デモを変えたら変更履歴に足す](demo-changelog-every-change.md) — scripts/demo/CHANGELOG.json・毎回・利用者の言葉で・社内の言葉は書かない(2026-12-12)
 - [図面集の機器: agy の戻りで再開(決410)](drawbook-device-agy-resume-20261214.md) — 12-14 夜に agy の残り 175 枚を送り、票をそろえて代表の問い・戻ったら coord に一言・前回は再開を忘れた
+- [coord の代役 coordx と Codex の権限(決413)](coordx-standin-update-coord-state.md) — 区切りごとに docs/COORD_STATE.md を書き直す・agy は対象外(2026-12-14)
+- [coord の代役は coordx(決413)](coordx-codex-proxy-dec413.md) — Codex なのでメッセージは届かない・知らせは連絡文で(2026-12-14)
