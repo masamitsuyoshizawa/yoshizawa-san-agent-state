@@ -1,6 +1,6 @@
 ---
 name: local-backup-setup
-description: 手元データの D: 退避(決221・2026-10-09): kb_backup.sh の組 S/P/M/T/K・置き場 /mnt/d/jrtokai-phase12-backup/v2・タスクスケジューラ kb_backup_daily 02:00・passphrase は ~/.kb_backup_pass(読まない)
+description: 手元データの退避(今の先は F:・K は 12-25 に全体を取り直し・gpg で暗号化)(決221・2026-10-09): kb_backup.sh の組 S/P/M/T/K・置き場 /mnt/d/jrtokai-phase12-backup/v2・タスクスケジューラ kb_backup_daily 02:00・passphrase は ~/.kb_backup_pass(読まない)
 metadata:
   type: project
 ---
@@ -24,3 +24,9 @@ metadata:
 (索引から移した説明・2026-11-07)
 - [手元データの D: 退避](local-backup-setup.md) — 決221・kb_backup.sh(S/P/M/T/K・gpg・N に暗黙知 DB を gpg で 11-01)・/mnt/d/jrtokai-phase12-backup/v2
 - **11-29 に照らした今の退避の先は F:**(`~/.kb_backup.conf` の KB_BACKUP_DEST=/mnt/f/jrtokai-phase12-backup/v2・/mnt/d には v2 が無い)。K の組は本体と各 worktree の knowledge_kb_v8/data(台本 34 行)= private/r367 も入る。
+- **2026-12-25 に coord が見つけた: K の組(knowledge_kb_v8/data・約 149 GB)は 12-17 02:21 が最後の成功**(目録 latest.txt = 20261217-0200_K_incr)。12-18 は書く途中で終わり(.part)、12-20〜24 は U の後・12-19・22・25 は S や P の途中で、FAIL の行も無く終わっている。訳は、動いているファイルを読んで失敗し、関数の中の失敗が trap に出ない事と見る(推定)。N(Neo4j)は 12-25 04:25 まで成功。
+
+- **12-25 13:59 に K の全体を取り直して合格**(20261225-1259_K_full.tar.zst.gpg・87 GB・1,288,904 項目・復号と一覧まで通した。元のファイルとの突き合わせは月 1 回の restore-test)。台本も直した(main): 消えたファイルで黙って止まらない・組を別々に回す・K も gpg・F: の読み書きはまとめて(9p は小さく書くと 5 MB/s・メモリが細切れだと ENOMEM で落ちるので同じ所から読み直す)・`status`(組ごとの最後の日・古ければ rc 1)・`finish K <ファイル>`(読み戻しだけ落ちた物を書き直さず仕上げる)・試験 test_kb_backup.sh 21 件。
+
+**Why:** 夜の仕事の結果は 1 だったが、誰も見ていなかった(K は 12-18〜24 の 7 日間、控えが無かった)。
+**How to apply:** 控えを当てにする前に `~/bin/kb_backup.sh status` を見る。古い控えは消さない(利用者の決め・追補 578 = prune を手で打たない)。12-17 より前の K は暗号化なし。

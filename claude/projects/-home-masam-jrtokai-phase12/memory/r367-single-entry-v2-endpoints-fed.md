@@ -38,3 +38,8 @@ metadata:
 - 2026-12-01 **暗黙知の欄(決367 追補 73・74)**: 計画 `docs/計画_決367_暗黙知の欄_口と旗とfederate_fed_20261201.md`(bb522b77)承認・D-a 元の行に layer を付けない・D-b synthesis.answer に入れない・D-c 鍵 = B の事故 ID と D の概念 ID(今の診断の答えには概念 ID が無い = 当面空)・D-d v2 の像だけに read_api を写す・D-e 別名は ACCR の時。実装 = 枝 fed-r367tacit 6155ef2bf(tacit_layer.py・tacit_router.py・federate_router は旗 1 の時だけ型の名を子の型へ結び直す・試験 31 = 本体を git archive した基準と字で比べる)。dkb の診断の口の 1 行に合わせた test_dkg_tree の置き換え = 枝 fed-r367dkgtest e4072ac58(**dkb-tacit と同時に本体へ**・本体だけでは 2 件落ちる)。口の一覧は改訂 6(ddd444ef)。P6 採点の画面は rev の後に別の計画。手元の kg_api の試験は /home/masam/jrtokai-phase12/venv/bin/python3 で回す。
 - 2026-12-01 18:36 欄 tacit の読み手を tkb の共通の読み手 `tacit_source.get_source()`(本体 6cecb613)だけを呼ぶ形に = fed-r367tacit 1a3827333(試験 35)。read_api と tacit_source は置き場から `import` で 1 つの部品として読む。段 3 の像に写すのは read_api.py・tacit_source.py・config/types.json(kb_conn は app.py の探す道で通る見込み・推定)。dkb・bkb とまとめて rev 待ち。
 - 2026-12-01 20:17 欄 tacit の 3 版(dkb 5ee01c2ab・fed 1a3827333・254297eff・rev 1952 合格)を fed が同時に本体へ = **本体 a5329b5e6**(一時の枝 r367-tacit-int・kg_api の試験 52 を取り込む前と比べた・rc≠0 の 6 は本体でも同じ)。旗は 0・v1 に入れていない。
+
+
+## 索引の行の元の文(2026-12-18 に索引を短くした時に移した)
+
+- [決367 1 件ずつの投入と v2 の口(fed)](r367-single-entry-v2-endpoints-fed.md) — 設計の案 改訂 2 c3e9b9d7 は rev 1321 で要是正(適用後の検査中に B の口に出る・選びが届かない・本人 ID)→ 改訂 5 7ee95c84 = rev 0829 条件付き合格(試験の環境で実装を始めてよい)→ 実装の計画 改訂 1 b7255bcf(bkb・dkb と分担が合った・決めてほしい 6 点で coord 待ち)・公開は乙(写しで済ませ正本へ 1 トランザクション → D → kg_api の起こし直し)・人の承認は G3_BUNDLE の 1 回・G6/G8 は見送りの札・移行の間も acc:NNNN・日付 = 発生の日・dkg_tree の門は ACCR を止められない

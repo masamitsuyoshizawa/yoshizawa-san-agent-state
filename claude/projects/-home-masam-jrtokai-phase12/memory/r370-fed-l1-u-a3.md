@@ -60,3 +60,8 @@ metadata:
 - 2026-12-09 18:07 **門の残り 45 事故の A4 を仕掛けた**(追補 270)= 枝 fed-llmsub-g45(作業の木 ../jrtokai-phase12-fed-g45・例外 fd5b09aed・課題 a42g_* fb112b999 = rev 合格)・台本 scratchpad/run_g45.sh を setsid で起こした = A4-2 の ALL_DONE を待って fed-llm を g45 へ早送り → stage1 → category・置き場 r370/a4/a4_2_add45/run/<段>(A4-2 の run の下に置くと A4-2 の台本が category で拾って止まる)・記録 r370/a4/a4_2_add45/driver.log。**回している木の tasks.json と config.json は途中で書かない**(件ごとと束ごとに読む)。A4-2 は 17:08 に 745 件・29.7 秒/件。
 
 - **2026-12-12 03:1x の状態(/clear の前)**: A4-2 は 2 本で回る(02:39 に切り替え・回す木 fed-llm = f31a42a33・回し手 = 私有 r370/a4/a4_2/tools/run_a42_par.sh(git の写し knowledge_kb_v8/scripts/llmsub/drivers/)・親は setsid で /init の子 = Claude の会話に結び付かない・親の flock 錠 tools/par.lock・働き手ごとの一時の置き場 /tmp/llmsub-fed-w1・-w2・上限は --quota-exit で 1 本へ(tools/one_worker と .solo)・入力の門の飛ばしは束の gate_skipped.jsonl・解除は a1_batch.py <束> gate-release --unit)。速さ 1 時間に約 228 件・見込み 約 52 時間(12-14 朝)・記録 a4_2/driver.log(2 本の前の分は driver_par_20261211.log)。45 事故の待ち run_g45.sh(WANT=f31a42a33・ff は $WANT へ)は A4-2 の ALL_DONE を待つ(記録 a4_2_add45/driver.log)。run_r2.sh(伏せ直しの回し直し)は止めたまま。**見張り方**: grep -E '^(HALT|LIMIT|ALL_DONE|PAR_END|W[12]_PAUSED)' a4_2/driver.log・pgrep -f run_a42_par.sh・束ごとの run_ledger の done の数。HALT の時は coord へ rep(上限なら 1 本で再開)。main d8d5bcee2 に a1_batch と回し手が入っている。
+
+
+## 索引の行の元の文(2026-12-18 に索引を短くした時に移した)
+
+- [決370 の fed の持ち分(L1 包み・A1 の束・v2.0 の手順・確認の道具)](r370-fed-l1-u-a3.md) — A1 は束ごとに台帳を固定(b003〜b014・bL01・bulk-20261207 の 5 束済み)・v2.0 の手順 改訂 9(実機の前まで止める)・確認の道具に**サービスの時の門**(main 897940c6e・purpose service・seen_cols・見た印・read の承認と保留)・A4 の回し手の広げは待ち

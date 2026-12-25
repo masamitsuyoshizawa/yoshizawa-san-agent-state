@@ -45,3 +45,8 @@ metadata:
 - [AI セッション間の自動トリガー試作](ai-msg-lab-auto-trigger.md) — ~/ai-msg-lab・V1〜V4 合格・往復の上限を人を挟まない往復で数えるよう直した(c2d946b)・ドライラン再開 11-11 17:49・統合は利用者の判断待ち
 
 **1 日の上限で coord への知らせが止まった(2026-11-22 01:22)・版 1.0.1(決363 追補 7・8)**: 見張りは同じ窓へ 24 時間に 30 回までしか打たない。昨夜は rev・agy の返事が多く、coord への 30 回に達して止まった(利用者に「rev と agy の結果を確認して」と言われるまで 20 分気づかなかった)。利用者の承認で、`ai-hub reset /home/masam/jrtokai-phase12`(古い NEEDS_HUMAN は名を変えて残る)と、道具に宛先ごとの上限 `watcher.daily_cap_by_target` を足した(lab cdea762・単体 118・変異 43/43)。phase12 の `.ai-hub.json` は `{"enabled": true, "tmux_agents": ["external", "coord"], "watcher": {"daily_cap_by_target": {"coord": 80}}}`。見張りの起こし直しは、見張りの過程に INT → 同じ窓へ `tmux send-keys -t =<ID>:watcher '<lab>/bin/ai-msg-watcher --project <本体>' Enter`(ほかの窓に触れない)。**How to apply:** 長い夜のやり取りでは、`ai-hub status` の「人の判断待ち」と `ai-hub log` の「上限 N 回に達した」を時々見る。知らせが来ない時は、rev・agy の木を手で見る。
+
+
+## 索引の行の元の文(2026-12-18 に索引を短くした時に移した)
+
+- [AI セッション間の自動の知らせ ai-hub](ai-msg-lab-auto-trigger.md) — ~/ai-msg-lab 版 1.0.1(決363)・3 PJ とも本番・coord の窓も tmux の中(「返信を確認してください」は見張りの自動の打ち込み = 利用者の指示ではない)・1 日の上限 30 回で止まる(coord だけ 80 に上げた 11-22・知らせが来ない時は rev と agy の木を手で見る)

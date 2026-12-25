@@ -17,3 +17,8 @@ metadata:
 - 決368 追補 11: **段 1 合格**。v2 の大きさは利用者の決め(追補 8)で t3.xlarge・120 GB で始める(4 CPU・16 GB = 今の機械と合う)。fed の直した見積り 21〜27 GiB は段 3 の前に型を上げる時の目安。LLM の口と admin は段 2 の比べの道具で回す時に回数と費用を諮る。
 - 2026-11-30 22:24〜23:24 **段 2 の fed の分**(設計 `docs/設計_決368_段2_v2の口の結び直しとv2の道_fed_20261130.md` 改訂 3 sha16 6925c01b022bca14・台本 deploy/r368/ の 6 つ・coord が全部打った = 追補 15〜17)。v2 の kg_api と MCP-UNI2 は自分の inspect から作り直して口だけ v2 の番地へ(**compose から作り直さない** = compose の側に AIP など 20 余りの設定が無い)・nginx は include /etc/nginx/r368/*.conf + v2.conf(/v2/ → kg_api・秘密の頭の照らしは v1 の mcp の vhost と同じ形)・v1 の名の古い vhost 2 つ(dify・mcp)を外して lo の仮の番地を外した・**今その番地は本物の v1 へ出る**・~/mcp は mcp.env を直し 6 つを退けた・v2 の nginx の今の設定は ~/r368/nginx_keep_20261130/(coord・sha16 b75f0d8171ad27f9)= **作り直さない**。v2 のディスクは v1 の写しなので、止まっている容器 29・compose の .env の類・前の作業の置き場に v1 の番地が残る(送り先の参照だけが危ない)。
 - 比べの道具 `docs/eval/api_compare.py`(LLM の行・判定の段・上限・--from-dir)と束 3 つ。LLM なし 30 = 容器の中からも CloudFront の /v2 からも全部同じ(揺れる欄 neo4j_latency_ms・loaded_at を足した)。CloudFront の鍵は手元の ~/.config/jrtokai-mcp/kg_api.key(案 A・写さない)。**LLM の比べ(追補 18・利用者承認 L0 と L1)= 134 要求・約 6.6 USD**・L1 層化 30 問(07-28 と同じ ID)の判定 1 票 = v1 correct 21・partial 9 / v2 20・10・同じ 29・入れ替わり 1 = 段 3 の後の差を読む基準の揺れ(生成と判定の揺れを含む)。生成は bedrock-opus-5・判定は v2 の既定 bedrock-sonnet-4-6・キャッシュは v1 と v2 で共有に見えた(推定)。
+
+
+## 索引の行の元の文(2026-12-18 に索引を短くした時に移した)
+
+- [決368 v1・v2 並行提供(fed)](r368-v1v2-parallel-fed.md) — 今の EC2 = v1 凍結・新しい EC2 = v2・段 0 の凍結の記録 57c8aad1(237 ファイル・口 38)・段 1 合格(v2 は v1 と同じ・読み 30 は温まると同じ)・v2 は t3.xlarge 120 GB で開始・見積り 21〜27 GiB は段 3 の前の目安(11-30)

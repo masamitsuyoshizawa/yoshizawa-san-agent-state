@@ -84,3 +84,69 @@ MEMORY.md が読み込みの上限に近づいたので 2026-11-07 に移した�
 - [事故摘録ベクトル類似検索(決312〜325)](accident-vector-similar-item.md) — EC2 反映済み(t321)・決325 で表示は現状維持・正規化は今は変えない
 - [新担当者向け 全体説明の資料(20261105)](agent-newcomer-briefing-deck-20261105.md) — SMテンプレ pptx 10 枚・build_deck.py
 - [一括追加の社内現状説明の資料(20261110)](bulk-intake-status-deck-20261110.md) — SMテンプレ pptx 17 枚・build_deck.py・docs/資料_事故摘録の一括追加_現状説明_20261110
+
+## 2026-12-24 に MEMORY.md から移した項目(行は元のまま)
+
+- [Raw diagram API](raw-diagram-api.md) — 図表RAW(グラフ化前JSON)をNeo4j RawDiagramに格納しkg_api /v1/rawで提供
+- [V9 API/スキーマ統一](v9-api-schema-unification.md) — API I/F凍結・プロパティ日本語正準統一(加法)・Streamlit薄クライアントUI・凍結IF検証環境
+- [A/B/C統合API](abc-unified-api.md) — v1凍結IFに加法でA(文書RAG)/B(事故ベイズ)/C(図表)追加・kg_api単独集約・現EC2相乗り+EBS拡張でデプロイ実行完了
+- [評価器スコープ較正](judge-scope-calibration.md) — judge KG_SCOPEはグラフ追加に遅れがち。追加毎に3箇所較正しないと正答が誤判定されCに誤分類
+- [Difyデモ EC2](dify-demo-ec2.md) — Dify CE 1.16.1 を EC2 構築・ask/federate-lite デモ稼働・DSL 正本 deploy/dify/dsl
+- [出典ページ規約](page-label-convention.md) — 印字pNN/PDF通しpNN規約・page_map決定論生成・EC2データはホスト側roマウント3ディレクトリ
+- [LOO700 新基準値(判定器v2)](loo700-baseline-judge-v2.md) — 新基準 jv2_20261026 c+p 297/566(決311・+3 は揺らぎ由来)
+- [辞書展開の連鎖置換](dict-expand-chain-replacement.md) — 展開が壊れた文字列を41問で生成・v2で是正・弱条件一律除外は撤回(真因は辞書でなく展開側)
+- [派生辺の追随漏れ](derived-edge-drift.md) — 支持辺は08-25生成のまま空原因修復に追随せず116組欠落・再生成/手順書/質問の安全区分の印は案A実装済(safety_mark
+- [audit_fed は fed ツリーに書く](audit-fed-writes-fed-tree.md) — dkb から回すと fed の git 管理の監査報告を上書きする
+- [V3 語彙 DB の W1〜W4](v3-vocab-db-w1-w4-done.md) — 正本 neo4j-vocab-v3(10190)に v3.0 投入済み・束の digest 2e763fba
+- [保存の順で D-KB の応答が変わる](storage-order-changes-dkb-responses.md) — 同じ graph_digest でも戻した DB で 70/646 が変わる
+- [facets 個体 entry の混入(EC2 まで反映済み)](facets-instance-entry-issue.md) — 決134〜149: 札 = 採用札(iii)・辞書 338ea0b1
+- [接続設定の作り直しで C が欠けた](env-rebuild-missing-c-masks-as-data-drift.md) / [C の接地は黙って失敗する](c-grounding-silent-failure.md) — 4 DB を揃えて繋がりを確かめてから比べる
+- [C の 30 秒の試し直しが ON/OFF の照らしを壊す](c-cooldown-race-breaks-on-off-pair-checks.md) — C に届かない kg_api では 30 秒ごとに 1 回だけ unreachable(11-20)
+- [C の演習で app は正本を読む](c-rehearsal-app-reads-canonical.md) — app.py は KG_INTERLOCKING_URI
+- [代替 PC 環境(20261009)](env-replacement-pc-20261009.md) — 手元 Neo4j は EC2 の写し・区切りごとに push・compose の一部は動かない
+- [X13 の範囲分け(決229)](x13-profile-split.md) — profile c は C の道具だけ・profile all は coord が週 1 回(日曜 03:30
+- [参考記事: 判断特化型 GraphRAG(Jev)](ref-judgment-graphrag-jev-article.md) — Qiita 2026-10-08・0〜1 の判断モデルで登録と 3 ホップ探索
+- [語彙の別名の B:N は出現数](vocab-alias-source-b-is-count.md) — Alias.source の B:N は事故 ID でない・支持事故は本文一致の推定しか無い
+- [2 台の PC の切替(handoff)](pc-handoff-mechanism.md) — 元 PC DESKTOP-OCT2024 へ移行完了 2026-10-13・Docker Desktop・F:
+- [4 DB の Excel 書き出し](kb-excel-export.md) — export_kb_excel.py・説明/一覧/ラベル別/関係型別・件数照合 OK・出力は git 外
+- [次フェーズ構想 A/B(決259〜334)](next-phase-challenges-ab.md) — A 中案 = API 先行・W1 完了(10-31)・正本の最初の登録は案 Y・W2 は移行の後に計画し直し
+- [V7 デモ画面の迂回と NER の原文送信](v7-demo-ui-bypass-and-ner-raw.md) — 決260 で画面を無効化(19ec4847・否定例 4/4)・NER の原文送信は例外
+- [図表解析の動的フレームワーク 新タスク](diagram-dynfw-phase0-kickoff.md) — 別リポジトリ ~/diagram-dynfw-phase0
+- [顧客提出 Neo4j dump 一式(20261022)](neo4j-dumps-delivery-20261022.md) — B/C/D/語彙の dump・手順書・復元試験 4/4
+- [機序の文のリスト表記(残課題)](mechanism-text-list-repr-pending.md) — 決292 はプラグインで是正・dkb 案 A(出どころで「 > 」へ)は別件で保留
+- [B の Document.text と masked の差は正常](b-document-text-differs-from-masked-by-design.md) — 09-25 の承認済み地名是正
+- [外部エージェント環境の分析リポジトリ](agent-env-repo-kickoff.md) — ~/jrtokai-agent-env(決326・2026-10-28)・写し + 目録・分析セッション 1 つ
+- [Hyper-V 予約で手元 Neo4j の公開が消える](windows-hyperv-port-exclusion-blocks-docker-publish.md) — 再起動後に 9658〜10257 が予約される
+- [Community でも READ セッションは書けない・READ 包み実装](neo4j-read-mode-enforced-on-community.md) — 決334 合格(a785e9c90)・EC2 未反映
+- [jrtokai-mvp2 立ち上げ(車両 図表・文章)](jrtokai-mvp2-kickoff.md) — ~/jrtokai-mvp2 + ~/jrtokai-mvp2-coord・車両専用(10-29)
+- [言及の事実は辺に置く(決336)](mention-facts-belong-on-edges.md) — ON CREATE の外の SET は「誰の事実か」を問う
+- [決365 試験環境と v2 の fed の持ち分](r365-test-env-fed.md) — 段 1 の比べの一覧の案(api_validate.py に足す)・事故 ID を使う所の数え(壊れる形の照らし 4 か所)・実装は段 0 の後
+- [tkb 第 0 巡の状態](tkb-round0-design-state.md) — 決337 暗黙知の tkb・TG3 は 15 会話とも閉じた(12-03)・TG4 送り済み・回 B は作り直しの 13 回 21 問を配る用意・点検済みの見せ方 eae46d5574ec3e86・待ち = 会社の確認と U9・経過は個別のファイル
+- [AWS アカウント移行(20261031)](aws-account-migration-20261031.md) — 決348 の新アカウント(3833)の複製 2 台と付いていた物は 11-30 に全部消した(決368 追補 2)・新アカウントは LLM の承認が滞り使わない・LLM は今のアカウント(4458)
+- [決350 デモの見本と処理役(bkb)](intake-demo-r350-bkb.md) — 段 2 済み・R350I-3 是正(91e46605b)・G8 で止まる事故 4 件
+- [Bedrock の呼び出しの記録(sat-sandbox)](bedrock-invocation-logging-sandbox.md) — 東京は本文を記録・大阪は無し(11-02)・暗黙知の実送信は会社に確認中で保留
+- [事故摘録の追加 SAT と本 PJ へ(決349・決350)](intake-accident-sat-registration.md) / [項目](intake-accident-sat-registration-item.md) — 登録先 3 か所・決350 で SAT は保留
+- [決351 追補 4 と決355 段 A(bkb)](r351-remask-and-r355-stage-a-bkb.md) — R2 は枝 bkb-r351・EC2 反映の bkb の節は改訂 20 c3c8a53e(残す)・11-23 に EC2 のその場の差し替えは止めた
+- [決352 一括追加の工程の設計(bkb)](bulk-intake-r352-bkb.md) — 設計 改訂 12 76008707・受入の台 7 回は全例合格(11-11)・資格の門は待ち
+- [新しい事故摘録の一括(20261106)](new-accident-batch-20261106.md) — zip 6,340 件(ほぼ Excel)・incoming/20261106・登録済みと重なり 0
+- [一括追加の窓口の設計 fed(決352)](bulk-intake-window-design-fed.md) — 改訂 14 61bc6c34(11-13 に revert で確認画面の作り直しに吸収)・親 bundle/子 batch・口 9 本
+- [人の確認画面の作り直し fed(20261112〜13)](review-screen-redesign-fed.md) — review_kit・改訂 15・語の説明は本体に(f16446118・11-24)・選びの ref の位置は未照らし
+- [SAT の API の確かめ(20261113〜16)](sat-api-sandbox-check-fed.md) — テスト環境の道は /v1・架空の文書で登録の試し済み・Excel は既定で字が切れる
+- [配る版と SAT 登録の版を PDF に統一(決352 追補 57〜60)](dist-pdf-unification-r352-57.md) — 承認済み・PDF は伏せた原文から決定論で
+- [決352 一括追加の dkb 分](bulk-intake-r352-dkb.md) — 受入と D-KG の設計 改訂 11 25ef2d87(11-08)・G9 は外す・rev の差分の確認待ち
+- [抽出の取りこぼしの計測(20261112)](stage1-coverage-audit-20261112.md) — 率 B 中央 0.29%・本当の取りこぼしは 4 件
+- [B の欄ごとの伏せ漏れ(決351 追補 2)](b-property-name-leak-r351-20261112.md) — 案 P 461 か所・73 事故・/doc が extraction_json を返す
+- [再構築 段 A の dkb 分(決355)](rebuild-stageA-dkb-20261113.md) — 主因は類例の原因の引き出し・天井 79%・95% は届かない見込み
+- [外部エージェントに渡す束の設計(決361・bkb)](loo-external-agent-pack-bkb.md) — 案 c(補完辞書の全語で当て直す)・決めてもらう点 5 つ・承認待ち(11-16)
+- [決351 見本を確認の道具の束に(dkb)](r351-review-kit-set-dkb.md) — 決357 追補 10〜12・利用者が答えた(11-16)・serve は dkb
+- [決351 第 1 弾の正本への反映(済み 11-19)](r351-round1-apply-commit-gate.md) — 手元の B 332bf9d5431dd505・EC2 のその場の入れ替えは 11-23 に止めた(追補 334)・段の道具の枝と改訂 24 は残す・次は試験環境で
+- [決351 残りの所の問い(bkb・20261119)](r351-residual-places-questions-bkb.md) — 改訂 2・10 問 + 11 問・11-20 に利用者が 21 問とも答え済み
+- [決364 推論 KB の段 0(bkb の B の側)](reasoning-kb-r364-stage0-bkb.md) — 版 2(11-22・rep 1519)= 699 事故・材料 388・dkb との重なり 295 事故で進む条件に届く系統 0(coord が諮る)
+- [LOO 自己強化ループ(決361・計画の段)](loo-self-reinforcing-loop-r361.md) — 計画 改訂 0 ddd10fe1・D1〜D7 未決
+- [開発の現状の資料(20261122)](dev-status-deck-20261122.md) — 「開発の現状と、今の API との差」表紙 + 7 枚・担当 5 つの表から・台本 build_deck_20261122.py・11-25 に「事故摘録の開発の現状」6 枚版(docs/資料_事故摘録_開発現状_20261125)
+- [rkb 段 1 の設計の状態](rkb-stage1-design-state.md) — 決364 推論 KB の rkb・段 1b は不合格で確定(純増 +7 < +9)・段 T の引き金 v2 は門に届かず・全件追加の後にやり直す(12-11)→ 決370 R1 へ(12-18・[[r370-p2-r1-rkb]])・経過は個別のファイルの末尾 / [req は会話でも知らせる](req-needs-chat-ping.md)
+- [決364 推論 KB 段 0 の dkb の数え](r364-stage0-dkb.md) — 系統の表・対応の表・D1〜D6・届く系統は 0・測定済みの 0 は 213(未測定を 0 に数えていた)・3 系統で段 1(11-22)
+- [決364 T2 の採点(dkb)](r364-t2-scoring-dkb.md) — 道具 dkb-r364t2 0c6bb8703・判定器は変えず門を通す・分母は t2_dkb_r179・12-01 に採点済み = G2 は §15-7 の 4 行目「見込みが無い」(差 −2)
+- [決366 独立の 2 指標の bkb の検討(11-27)](r366-two-metrics-bkb.md) — 指標 1 は代わりの物差しで系統 @5 80.8%(偶然 43.1%)・札の数は「その他」で膨らんでいた(390→132・11-27 に訂正して諮り直し)・(B)(C) は答えまで止める
+- [決365 試験環境と v2 の計画](test-env-r365-plan.md) — 2026-11-23 承認・段 0〜6・**11-30 に決368 で置き換え**(試験の環境 = 新アカウントの複製は消した → v2 は今のアカウントの新しい EC2・/v2 の道)
+- [決366 の独立の 2 指標(fed の検討)](r366-two-metrics-fed.md) — MCP は B の事例も候補の原因の名も出さない(高)・diagnose に外す欄なし・LOO の問は札から組んだ文・95% は片側の正確二項の下限(11-27)

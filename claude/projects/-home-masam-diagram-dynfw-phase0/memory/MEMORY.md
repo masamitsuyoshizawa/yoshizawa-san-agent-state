@@ -18,3 +18,5 @@
 - [角括弧は別の駅の管轄の印](bracket-means-other-station.md) — 連動表の次の頁の脚注に書かれる。信号機かてこかの判別には使わない(段 11・利用者の訂正)
 - [読みはサブスクリプションで](reads-on-subscription.md) — Bedrock を避け、AI の読みは補助のエージェントか coord 自身で行う。独立性の低下は甘受(決254・2026-12-11)
 - [Codex の権限と代役 coordx](codex-permissions-coordx.md) — Codex は coord の管理を除き Claude Code と同じ権限。coord は区切りごとに COORD_STATE.md を書き直す(決255)
+- [Codex のトークン枯渇(12-18〜約 2 日)](codex-tokens-out-20261218.md) — 動作確認のほかは Codex に頼まない。rev は補助のエージェント、説明の点検は Claude の別モデルで代える
+- [作業場の箱はその都度書き直す](hub-coord-status.md) — お尋ねを出す・答えを受ける・段が変わる時に coord_status.py で「全体の様子」の文とお尋ねを更新する(利用者の指示 2026-12-22)

@@ -103,6 +103,19 @@
 - [クラウドの載せ替えは店の数と指紋を照らす](cloud-redeploy-check-store-counts.md) — 店のボリュームが古いまま残り事例報告が出なかった(2026-12-12・c0482d75)
 - [デモを変えたら変更履歴の欄に追記](demo-changelog-append-every-change.md) — 利用者の指示(2026-12-12)・載せる前に欄を確かめる
 - [デモを変えたら変更履歴に足す](demo-changelog-every-change.md) — scripts/demo/CHANGELOG.json・毎回・利用者の言葉で・社内の言葉は書かない(2026-12-12)
-- [図面集の機器: agy の戻りで再開(決410)](drawbook-device-agy-resume-20261214.md) — 12-14 夜に agy の残り 175 枚を送り、票をそろえて代表の問い・戻ったら coord に一言・前回は再開を忘れた
+- [図面集の機器: agy の戻りで再開(決410)](drawbook-device-agy-resume-20261214.md) — 12-14 夜に agy の残り 175 枚を送り、票をそろえて代表の問い・戻ったら coord に一言・前回は再開を忘れた・**決414 で図面は保留(12-18 も継続)・解く dec まで送らない**・再開の後の受入では書き起こした字に directive_scan を当てる(決461 の H2)・そのままの字と空白と改行を詰めた字の両方に
 - [coord の代役 coordx と Codex の権限(決413)](coordx-standin-update-coord-state.md) — 区切りごとに docs/COORD_STATE.md を書き直す・agy は対象外(2026-12-14)
 - [coord の代役は coordx(決413)](coordx-codex-proxy-dec413.md) — Codex なのでメッセージは届かない・知らせは連絡文で(2026-12-14)
+- [coordx の代役の記録(12-14〜12-18)](coordx-standin-20261214-18-record.md) — 決414〜434・東京 v2.8.1・手元 8741〜8747・次は 43 行の再採点
+- [表の版を替えたら照らす側を探す](vocab-change-breaks-pinned-index-check.md) — 決435 で横断検索の目録の照らしが辞書の版を決め打ちし、AI に聞くが止まった・主な経路を通してから載せる(2026-12-18)
+- [8747 の通しの「AI に聞く」は開発の測り](demo-walkthrough-ai-runs-need-dec-cap.md) — 決449 の 2・dec に回の数と上限・実費を rep に・顧客と利用者が使う時だけ OPS-35 の外(2026-12-20)
+- [dcr の Bedrock の読みは回ごとの承認と上限(決449)](dcr-bedrock-reads-need-per-run-cap-dec449.md) — case_whole・case_extract・criteria・verify2 は従量課金・送る前に rep で見込み → dec の上限・開発はサブスクリプションの枠が基本(2026-12-20)
+- [手元 8747 の立て直し方(kgb)](kgb-8747-restart-procedure.md) — 起動の命令と環境は data/private/kgb/tools/demo8747/・KB_STAFF_USERS=staff・セッションを立て直すと止まる事がある(2026-12-22)
+- [手元の AWS の認証は切れる](aws-credentials-expire-user-refreshes.md) — 更新は利用者だけ・Bedrock の回の前に更新の日時を見る・部品は bedrock_deps を足す(2026-12-22・kgb)
+- [先に送る作業は「次フェーズで実施予定」](next-phase-wording-not-january.md) — 「1 月」「年明け」「次期」と書かない・残る作業は 3 つに分ける(2026-12-22 利用者の指示)
+- [受入では AI に渡す前に指示に見える字を探す(決461)](scan-directives-before-ai-on-intake.md) — directive_scan.py files・0 の時だけ当たり無し(1 = 読めない・3 = 当たり・4 = 両方)・fadb6b98 より後の版で回す(2026-12-22)
+- [正確さの抜き取りの落とし穴(決459)](accuracy-sampling-dec459-lessons.md) — 枠が字の終わりに届かない・字体が中国語・時間は見込みの約 1.8 倍・新しい形の問いは先に 1 問で測る(2026-12-22・acc)
+- [人の判定は human_v2.json で数える](acc-human-verdicts-use-latest-version.md) — human.json は決382 の前の古い版・一致 18/24 と誤って報告書に載る寸前だった(2026-12-23・acc)
+- [手元 8749(デモ v4.0)の立て直しと落とし穴](kgb-8749-v4-console.md) — サブスクリプションの経路だけ・直したら立て直す・写しを目で見る・CSP で待ちは関数で書く(2026-12-24)
+- [SSM の手順書は docker run に標準入力を食われる](ssm-script-stdin-eaten-by-docker-run.md) — 終了 0 のまま途中で終わる・</dev/null と終わりの印の行(2026-12-24・coord・東京の v4.0 は /v4/ で v3.9 と並ぶ・決468)
+- [デモの ID の使い分け(決469)](demo-accounts-dec469.md) — 社内は stockmark・jrtokai は先方の管理者用・customer01〜09・東京の compose は demo474・同時の検索は決476 で 9 人まで測り済み(2026-12-25)
