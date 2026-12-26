@@ -10,24 +10,24 @@
    "sha256": "f09c3bc62a3b3ab55e13f04bc0fc5429ed0824ae53332f2833d499304ab2923a"
   },
   "M": {
-   "latest": "20261226-0200_M.tar.zst",
-   "sha256": "27effd785158317128bbde88357597ac6c77a6d13dd2b17923794873a2b5307a"
+   "latest": "20261227-0200_M.tar.zst",
+   "sha256": "f3b1043d17ad0eefc6ed823381986fb494c7deae5eba3801b3e996875f1af4f2"
   },
   "N": {
-   "latest": "20261226-0145_neo4j-accident-b8410.dump.zst",
-   "sha256": "25293deb953dbd1ac2f13dadb95ae7edb106bbb007795a8eefa3d5f0be72c14a"
+   "latest": "20261226-2216_neo4j-accident-b8410.dump.zst",
+   "sha256": "839dedc03a47035a4fd533d74c26d1002fbc11d46403c7c63cd9a1890415ec35"
   },
   "P": {
-   "latest": "20261226-0200_P.tar.zst.gpg",
-   "sha256": "72836e51939300d8c703abd80dfb28ac16f486c5632ba2512cb26cd9bb021416"
+   "latest": "20261227-0200_P.tar.zst.gpg",
+   "sha256": "8204b10d0832fb86b8db78cbd3cbf55b67c9bd53beade708bd006b0a28b889b9"
   },
   "S": {
-   "latest": "20261226-0200_S.tar.zst.gpg",
-   "sha256": "480a4c3855a20b37cc58fb080a2db0d5d53c796fab0ba0e8d8b00be4626949e3"
+   "latest": "20261227-0200_S.tar.zst.gpg",
+   "sha256": "84202bdfa0e786cb1a3a51722a02a4d22e76a1c6325d8b2b521384692f47d156"
   },
   "T": {
-   "latest": "20261226-0200_T.tar.zst.gpg",
-   "sha256": "7adcc69fca774e6b672a1165040673269077a31713f2c31d0fe9fb7a26138ff5"
+   "latest": "20261227-0200_T.tar.zst.gpg",
+   "sha256": "ecced9aa90a182e76379922f9653e4ab92587e356602a1e2523e35f96348c4f3"
   },
   "U": {
    "latest": "20261226-0200_U.tar.zst.gpg",
@@ -37,26 +37,27 @@
  "by": "DESKTOP-OCT2024",
  "distro": "Ubuntu",
  "heads": {
-  "jrtokai-phase12": "main@ff81da6dcc0c",
+  "jrtokai-phase12": "main@b64fd627e68a",
   "jrtokai-phase12-agent": "agent-r371@a8cdaa2109f2",
   "jrtokai-phase12-agy": "agy@e981631ebb56",
-  "jrtokai-phase12-bkb": "bkb@ef571f747f31",
+  "jrtokai-phase12-bkb": "bkb@4ae73d7f724e",
   "jrtokai-phase12-bkb-r455": "bkb-r455@74a01762b844",
-  "jrtokai-phase12-ckb": "ckb@6baad57c69d1",
-  "jrtokai-phase12-coord": "coord@ff81da6dcc0c",
+  "jrtokai-phase12-ckb": "ckb@c63e0ee08c4a",
+  "jrtokai-phase12-coord": "coord@b64fd627e68a",
   "jrtokai-phase12-coordx": "coordx@8f46cdd92c27",
-  "jrtokai-phase12-dkb": "dkb@701692d4214e",
-  "jrtokai-phase12-fed": "fed@dda7ddba5480",
+  "jrtokai-phase12-dkb": "dkb@d2a8eec62294",
+  "jrtokai-phase12-dkb-r630": "dkb-r642-main@7bbdcecf37a7",
+  "jrtokai-phase12-fed": "fed@6c843deb056e",
   "jrtokai-phase12-fed-aa": "fed-aa@fe8cd842f921",
   "jrtokai-phase12-fed-llm": "fed-llmsub@a12aa9ea02bf",
   "jrtokai-phase12-pla": "pla@6595a99aff8f",
   "jrtokai-phase12-r370-c1": "@651504d0cc4b",
-  "jrtokai-phase12-rev": "rev@02044fdb5235",
-  "jrtokai-phase12-rkb": "rkb@8af9f7ab2112",
-  "jrtokai-phase12-tkb": "tkb@aac259b52599",
+  "jrtokai-phase12-rev": "rev@b518dfb5e111",
+  "jrtokai-phase12-rkb": "rkb@2ddb8c1f02a5",
+  "jrtokai-phase12-tkb": "tkb@23ea52c2b157",
   "jrtokai-phase12-tkb-hole": "tkb-r571hole@c6453e94fd3a",
   "jrtokai-phase12-tkb-zip": "tkb-r555zip@b1c319f360bb",
-  "jrtokai-phase12-uix": "uix@704f06998a9b"
+  "jrtokai-phase12-uix": "uix@2922bf3b1d67"
  },
- "updated": "2026-12-26 02:07"
+ "updated": "2026-12-27 02:05"
 }

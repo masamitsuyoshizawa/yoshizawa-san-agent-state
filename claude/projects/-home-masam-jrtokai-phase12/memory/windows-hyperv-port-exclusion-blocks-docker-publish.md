@@ -15,3 +15,5 @@ metadata:
 
 (索引から移した説明・2026-11-07)
 - [Hyper-V 予約で手元 Neo4j の公開が消える](windows-hyperv-port-exclusion-blocks-docker-publish.md) — 再起動後に 9658〜10257 が Windows に予約され docker
+
+追記 2026-12-27: 使い捨ての台も同じ訳で起きない事が在る。空いている口を WSL の中で選ぶ部品(tmp_neo4j.py の `_free_port` など)は、Windows の予約を見ないので、約 3% で `docker run` が失敗し(rc 125・ports are not available)、「Created」のままの台が残る。**たまに落ちる DB の試験は、まず `docker ps -a` で Created の台の口を予約の範囲と照らす。** 直しは、口を替えて起こし直す形(bkb に頼み済み)。
