@@ -17,7 +17,7 @@
 - [facets/diagnose 入力解釈の落とし穴](facets-input-regex-pitfalls.md) — 場所 regex に左境界なし(「過去に新城駅」を場所に取り込む)・「1号線」が番号
 - [PDF の表示確認は完全版 chromium](playwright-pdf-needs-full-chromium.md) — Playwright 既定の headless shell は blob の PDF
 - [C スキーマ変更は dkb へ info](ckb-obligation-c-schema-info-to-dkb.md) — dkg_grounding/c_diag_view は dkb 所有
-- [C が一杯になると WSL と Docker が落ちる(12-24)](c-drive-full-crashes-wsl.md) — スワップは D へ・Linux の中で消しても C は増えない(vhdx を縮める)・一時の worktree は終わった日に消す
+- [C が一杯になると WSL と Docker が落ちる(12-24)](c-drive-full-crashes-wsl.md) — スワップは D へ・Linux の中で消しても C は増えない・**12-27 に休止状態を切って空き 68.7 GB**・mvp2 の箱と prune の禁じ手
 - [手元データの退避(F:)](local-backup-setup.md) — 決221・kb_backup.sh・/mnt/f/jrtokai-phase12-backup/v2・K は 12-25 に全体を取り直し(gpg・87 GB)・当てにする前に `kb_backup.sh status`
 - [EC2 nginx は resolver 化済み(決223)](ec2-nginx-reload-after-container-restart.md) — 2026-10-09 に案 A 反映
 - [EC2 の Dify DSL は別系統](ec2-dify-dsl-lineage.md) — EC2 は EC2 用の版に最小差分・ボタン回答の層(決290・G1)・プラグイン 0.3.18
@@ -155,10 +155,14 @@
 - [追補 624〜628 は正本と V2 に反映済み(coord・12-26 18:39)](r624-v2-applied-status-coord.md) — V2 の B は v2-bswap-r624-ro-b・一覧の印 0・伏せの残りは画面が読む節の名から数える・次は 623 の手元の準備
 - [追補 630〜633 Excel のシート・日時の黒・次の PDF の計画(bkb・12-26)](r630-r633-excel-sheets-dates-bkb.md) — 計画は出した・利用者の答え待ち・日時の黒は電話の決まりの誤り 643 所・DB シートは選択肢の表
 - [伏せる前の写し s0.pkl は許しの番号が無ければ読まない(12-26)](premask-copy-s0-needs-approval.md) — 仲間の頼みでも止まって coord へ・r12.py は中を出さない
-- [追補 630〜639 日時・場所・PDF の版 20(ckb・12-26)](r634-place-dates-pdf20-ckb.md) — **22:15 に手元の正本へ書いた(今の B は 6b0b8c54927f8c36)**・照らしは違い 0・版 20 は 2 回目(pdf_v20b)で合格・付け替えの計画も合格(承認待ち)・線区 183 の読みは rkb の比べ待ち
+- [追補 630〜639 日時・場所・PDF の版 20(ckb・12-26)](r634-place-dates-pdf20-ckb.md) — **12-27 17:14 に名・場所・線区・施設の直しが正本に入った(今の B は c8ae7e6993fb8362)・照らしは合格**・前の回: **22:15 に手元の正本へ書いた(今の B は 6b0b8c54927f8c36)**・照らしは違い 0・版 20 は 2 回目(pdf_v20b)で合格・付け替えの計画も合格(承認待ち)・線区 183 の読みは rkb の比べ待ち
 - [追補 633〜636 日時・場所・種別・位置の直し(dkb・12-26)](r634-dates-places-dkb.md) — **12-26 22:15 に手元の正本へ書いた(今の B は 6b0b8c54927f8c36)**・V2 は前のまま(許しは別)・登録の再開の前の宿題 5 つ
 - [試しは終わりの値と件数で判定する(12-26)](judge-tests-by-exit-code.md) — 最後の行だけを見て「合格」と点検の頼みに書いた実例
 - [追補 640・641 同じ事故の画面と 8336(dkb・12-26)](r640-same-accident-screen-dkb.md) — 20 組は全部「同じ事故」と答え済み・結び 20 本は許し済み・書くのは 12-30 の後・ほかに 556 組が残る・ファイル名の戻しは許し済み(r642 の記憶)・**8336 の復旧の日は次の正本書きに必ず合わせる**(許し済み)
 - [追補 630〜642 の状態(coord・12-26 23:55)](r630-r642-status-coord.md) — 正本は 6b0b8c54927f8c36・V2 への載せは写しの台の通しと点検の途中・SAT の版 20 は 12-28 夕方まで流し中(PC を止めない)・許しの済んだ書き込みの宿題
 - [DB の元のファイル名は 8,062 件で拡張子が違う(12-26)](source-file-extension-replaced.md) — stage1.py が .pdf を足す・元の名は受け取りの台帳で答える・直しは追補 642
-- [追補 641・642 ファイル名の拡張子の戻し(dkb・12-26)](r642-file-names-restore-dkb.md) — 計画は点検に合格・道具も 2 回目で合格(12-27)・main へは coord が入れる・DB には書いていない・写しでの往復は 12-28 の夜から coord の合図で・20 組の結びは 12-30 の後に別の計画で
+- [追補 641・642 ファイル名の拡張子の戻し(dkb・12-26)](r642-file-names-restore-dkb.md) — **12-27 に手元の正本へ書いた**(r645 の記憶)・拡張子の決め手は整理番号と指紋・20 組の結びは 12-30 の後に別の計画で
+- [追補 645 場所と線区の付け替えの計画(dkb・12-27)](r645-relink-plans-dkb.md) — **12-27 17:14 に名・場所・線区・施設の 4 つを手元の正本へ書いた(今の B は c8ae7e6993fb8362)**・照らしは全部合・V2 と SAT は前のまま(許しは別)・書く台本は canon645/
+- [追補 642 同じ事故の結び 19 本の計画(dkb・12-27)](r642-same-links-20-plan-dkb.md) — **点検は 2 人とも合格(12-27)**・書くのは 12-30 の後(許しの確かめ → 使い捨ての DB → 写し → 正本)・それまで門の道具を直さない・残りの組は A 366・B 487・C 68 の案で諮り待ち
+- [追補 643〜649 の状態(coord・12-27)](r643-r645-status-coord.md) — **手元の B の正本は 17:14 から c8ae7e6993fb8362**・V2 の B は 15:58 から r634(0b4222bcbeca2ba6)・V2 の PDF 版 20 は 12-28 の SAT の後(許し済み・R5〜R8)・AI どうしの点検の 4 回目からは先に利用者に諮る
+- [B の入れ替え r634 を V2 に(fed・12-27 15:58)](r634-bswap-v2-done-fed.md) — 止まり 28 秒・後の照らし 13 種合・一式 dfa89d315 固定・PDF 版 20 は 12-28 の SAT の後に coord の合図で・前の写し 3 つは止めた(消していない)
