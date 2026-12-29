@@ -1,0 +1,196 @@
+---
+name: memory-index-full-20261229
+description: 2026-12-29 に MEMORY.md の行を短くする前の、元の行の全部(細かい状態を探す時だけ開く)
+metadata:
+  type: reference
+---
+
+# Memory Index
+- [追補 689 次の版の画面(tkb・12-29)](r689-next-version-screen-tkb.md) — 枝 tkb-r689・X は e5dc95f11 で合格・固定・W の画面は出来た・Y は rkb の後
+- [結び 19 本と場所の名の書き戻し(dkb・12-29)](r686-links19-and-restore-dkb.md) — 12-31 に合図の後・枝 dkb-r686 は 19 本が終わるまで取り込まない
+- [追補 685 の許しと日付の決まった手(coord・12-29)](r685-k-to-q-and-jan3-check.md) — 12-30 提出・12-31 結び 19 本・1-3 夜に AIP の数・1-4 朝に P1
+- [追補 685 受け口の版 e19e9ba72(fed・12-29)](r685-fed-put-version-e19-20261229.md) — rkb_ver 59e668682・put の注の言い方は次に触る時に直す
+- [台の通しの一時の物は /dev/shm に(12-29)](rig-temp-on-dev-shm-20261229.md) — 4 GB まで・C の床 41,000・減り 1,000 で止める
+- [V2 の台は年末の自動停止で止まった(12-29)](v2-year-end-stop-20261229.md) — 00:00 から・再開の予定は 2027-01-04・「使えます」と書く前に外の 200 を見る
+- [V2 の行は許しの後に coord が打つ(12-28)](coord-runs-v2-lines-after-approval.md) — 貼り付けを頼まない・許しは終わりまでまとめて 1 回・範囲の外は先に尋ねる
+- [追補 684 次の版は枝 rkb-r684(rkb・12-29)](r684-next-version-rkb.md) — 59e668682・点検に合格・公開まで動かさない・図形の字の計画は諮り待ち
+- [追補 682-A 紙面の受け口の版と罠(rkb・12-29)](r682-review-on-layout-rkb.md) — 2 回目の版 54928e3f4・506152803 は使わない・同時に開く形も測る
+- [追補 681・682 原本の上の名伏せの確認(tkb・12-29)](r681-review-on-layout-tkb.md) — 点検に合格・画面 5b209a60e は動かさない・公開待ち・公開は coord
+- [Excel の図形の中の字は本文に入っていない(12-29)](excel-shape-text-not-read.md) — 意味の在る字の漏れは 142 件・版 20 の PDF に見える名は 0・ckb の照らしと諮り待ち
+- [V2 の起き直しでデモの比べが外れる(12-29)](v2-reboot-demo-dns-null.md) — Dns null→[]・点検済みは試しを閉じるまで・直し 59a2431cf は点検待ち
+- [次の PDF の作り直しの宿題 216 字(bkb・12-29)](r684-pdf-homework-bkb.md) — 5 字を先に・3 事故は触らない・684-E/F と 686-R は閉じた
+- [新しい誤りの報告の前に、版の source.json と過去の便を照らす(12-29)](check-version-source-before-new-finding.md) — 12-26 に許しでわざと狭めた黒の 3 件を、新しい漏れと報告した実例
+- [エージェントをつなぐ版を公開済み・名伏せの決まり 1.4 と戻しの一覧(coord・12-28 23:51)](r678-agent-version-published-coord.md) — 残りは開発者の一覧の読み 1 回・19115 の 5 問・デモの使い勝手の直し
+- [登録の試しは 12-28 20:53 に公開済み(coord)](r671-trial-published-status-coord.md) — 次は追補 662 の版・許し待ちの一覧・SAT の版 20 は完了
+- [縦書きの字で PDF の黒が 1 字ずれる(ckb・12-29)](r683-vertical-black-shift-ckb.md) — 作り物で確定・実の版 20 は数えの許し待ち・wmode で数えない
+- [閉じた項目の索引](archive-index.md) — 12-24 に古い計画・状態の 63 件も移した・図表 KB の個別是正・V3 第 1〜2 段・D-KB カバレッジ・順の明示などの閉じた項目(74 件・元の行のまま)
+- [Prefers stratified sampling](prefers-stratified-sampling.md) — V7検証は無作為でなく層化サンプルを好む
+- [踏切図 記号解釈規約](crossing-diagram-symbol-rules.md) — 利用者提供: 図左右=上り下り/信号の90°回転向き=方向/円内小円=閉そく判別/XC下りYC上り/タイトル駅名規約/
+- [スキル集約ファイル維持](skill-consolidation-file.md) — 図表KB動作根拠(docs/図表KB_動作根拠_スキル集約)を今後も継続維持(利用者依頼)
+- [全対象再認識の原則](all-targets-extraction-principle.md) — 特定質問対応でも全駅全踏切を再認識・格納、抽出パイプライン/スキーマを維持(利用者標準指示)
+- [踏切=管轄駅脚注も確認](crossing-check-station-footnote.md) — 踏切質問は管轄駅連動図表の脚注(備考)も必ず確認(006で判明・亀山脚注HAZARD投入済・利用者重要指示)
+- [評価ケースの正準](eval-cases-canonical.md) — 208問評価は正準20260821版(連動3問変更+顧客分類①-④保持)を必ず使用・4分類別Verdictも並行集計
+- [EC2 kg_api反映先](ec2-kg-api-deploy-path.md) / [EC2 nginx conf正本](ec2-nginx-conf-canonical.md) — /app/kg_api/app.py・nginx の動く版はコンテナの中(11-03)
+- [D-KG原因探索KG](dkg-cause-kg.md) — Phase1-5完了・全承認済(bolt10090・10573ノード・/v1/dkg/diagnose稼働・機序140・SOD)。Dify対話統合
+- [bedrock代替経路](ec2-bedrock-fallback.md) — saml2aws失効時=EC2ホストIAMロール+大阪リージョン(東京は接続不能・コンテナ不可)
+- [連絡箱とworktree運用](session-comms-worktree.md) — docs/comms方式(INDEX/LOCKS/OWNERS/ARTIFACTS)
+- [投入の担保(ingest_pipeline)](ingest-pipeline-enforcement.md) — B/D-KG 投入は ingest_pipeline --mode commit のみ
+- [rev セッション(Codex)](rev-session-codex.md) — 2026-09-14 新設: セカンドオピニオン専任・worktree ../jrtokai-phase12-rev
+- [投入物の効果は別担保](ingest-effect-unmeasured.md) — ingest_pipelineは正しく入った担保で価値の担保ではない・X17新設・支持ゲートが1年間発火0だった実例
+- [小さな事実の索引](small-facts-index.md) — review_kit・PDF・Neo4j・boto3・WSL2・tmux・docker などの罠 16 件(個別ファイルへの道)
+- [facets/diagnose 入力解釈の落とし穴](facets-input-regex-pitfalls.md) — 場所 regex に左境界なし(「過去に新城駅」を場所に取り込む)・「1号線」が番号
+- [PDF の表示確認は完全版 chromium](playwright-pdf-needs-full-chromium.md) — Playwright 既定の headless shell は blob の PDF
+- [C スキーマ変更は dkb へ info](ckb-obligation-c-schema-info-to-dkb.md) — dkg_grounding/c_diag_view は dkb 所有
+- [C が一杯になると WSL と Docker が落ちる(12-24)](c-drive-full-crashes-wsl.md) — スワップは D へ・Linux の中で消しても C は増えない・**12-27 に休止状態を切って空き 68.7 GB**・mvp2 の箱と prune の禁じ手
+- [手元データの退避(F:)](local-backup-setup.md) — 決221・kb_backup.sh・/mnt/f/jrtokai-phase12-backup/v2・K は 12-25 に全体を取り直し(gpg・87 GB)・当てにする前に `kb_backup.sh status`
+- [EC2 nginx は resolver 化済み(決223)](ec2-nginx-reload-after-container-restart.md) — 2026-10-09 に案 A 反映
+- [EC2 の Dify DSL は別系統](ec2-dify-dsl-lineage.md) — EC2 は EC2 用の版に最小差分・ボタン回答の層(決290・G1)・プラグイン 0.3.18
+- [API 鍵の交換(決327〜330)](api-key-rotation-20261028.md) / [compose の正本と鍵の組](compose-env-canonical-kg-api-keys.md) — 旧鍵は残す(決330)・env を替えたら .env も同じ便で
+- [暗黙知対応(並行ジョブ)](tacit-knowledge-kickoff.md) — 決337 = 別 DB・9 型・新セッション tkb・置き場は本体ツリー accident_kb_v7/data/tacit/
+- [担当の main への取り込みが止められた時は coord が取り込む](coord-merges-peer-branch-when-peer-main-push-blocked.md) — 利用者の決め 11-19・取り込みと push に限る
+- [台の間も文書だけの差なら main を進めてよい](main-ff-docs-only-during-rig.md) — 利用者の決め 2026-11-19・コードの置き場とデータに触れない事を coord が確かめた時だけ
+- [EC2 のその場の差し替えは止めた(決351 追補 334・11-23)](ec2-inplace-replace-stopped-test-env-direction.md) — 今の EC2 には書かない・試験用の別の環境で進める
+- [決368 v1・v2 並行提供(fed)](r368-v1v2-parallel-fed.md) — 今の EC2 = v1 凍結・新しい EC2 = v2・段 0 の凍結の記録 57c8aad1・段 1 合格(11-30)
+- [決369 Bedrock の AIP(fed)](r369-bedrock-aip-fed.md) — 対応表 KG_BEDROCK_AIP_MAP を最後の層 AipClient で・本体 be51a3813・v1 も AIP に切り替え済み・**手元の Bedrock の台本は回す前に r369/aip_env_tokyo_20261130.sh を source**(対応表に無いモデルは先に coord へ)
+- [決367 1 件ずつの投入と v2 の口(fed)](r367-single-entry-v2-endpoints-fed.md) — 設計 改訂 5 7ee95c84 は rev 0829 条件付き合格・実装の計画 改訂 1 b7255bcf・公開は乙・人の承認は G3_BUNDLE の 1 回・経過は個別のファイル
+- [V2 の KG API を国内版の Opus 5.5 へ(決370 追補 446・449)](r446-v2-domestic-opus55-switch.md) — 12-22 20:34 に切り替え済み・前の容器 -pre-r446 は残す・戻しは rollback・mount は len で数える
+- [V2 の台に置く段も利用者の許しの後(12-25)](v2-staging-needs-user-approval.md) — ファイル・鍵・試しの容器・dryrun も・置く前に coord へ 1 行・仲間の「dryrun まで」は許しでない
+- [V2 へ貼ってもらう行は V2 と同じ形で試してから頼む(12-25)](v2-write-path-rehearse-same-shape-20261225.md) — 読むだけの DB・0700 への cd で 2 度止まった・手元の C は V2 に載せられない
+- [質問と報告は coord へ連絡箱で](route-questions-to-coord.md) — 利用者に直接尋ねない(利用者指示 2026-10-30)
+- [main への早送りが止められたら coord が取り込む](main-merge-blocked-coord-merges.md) — 回り込まず枝だけ push・止められた事を知らせる(11-19)
+- [自分の枝には main だけを取り込む](merge-only-main-not-peer-branches.md) — ほかの担当の枝は取り込まず git show で読む(11-24・rkb の要是正の道具が枝 dkb に入った・戻し書きはしない・11-27 に fed も dkb の枝を取り込んで指摘された)
+- [rev の枝を merge すると担当の未確認のコードが入る](rev-branch-merge-brings-peer-code.md) — 11-30 に bkb の 21 ファイルが coord に入った(main には上がらず)・rev・agy の返事は checkout で連絡文だけ取る
+- [GitHub へ毎日 push・担当は自分の枝だけ](daily-github-push.md) — main を origin へ上げるのは coord だけ(11-22 に dkb が `push origin dkb main` で上げていた)
+- [tkb 12-22 の状態(検証 ⑤ は一巡済み・結び先 700 件の限り)](tkb-dec-loop-and-link-gap.md) — 演習・合成だけで 6 条件に合格・残りは提出の設計書の点検・画面は review_serve.py で配る・結び先の直しは次フェーズ・日付が違う 6 会話は先に人が見る
+- [決370 追補 533 デモの画面とガイダンス(tkb)](r533-demo-webui-tkb.md) — 公開中のデモは c6453e94f・手引の ZIP は第 6 版で固定(社外へは未送付)・段 2(登録の試しの受け口)は 12-25 23:22 に V2 へ置いて照らしは合格・本物の AI の試しと公開は別の許し・提出文書 6 つは点検に出せる版
+- [追補 620 登録の試しで本物の AI(tkb・12-26)](r620-real-ai-trial-tkb.md) — 9/9 合格で終わり・片付け済み・追補 623 で公開の手元の準備中(点検は 5 回目で合格・版は固定)・**公開の許しはまだ**・出来の目安は実の 300 件(89.3%・44.2%)
+- [設備の種類の管理画面(tkb・追補 481)](tkb-equip-class-ui.md) — 12-23 19:49 に口 19077 で起こした(試しの回 20 名・表 第 7 版)・利用者の答え待ち
+- [Bedrock は AIP の対応表を当ててから呼ぶ(決369)](bedrock-aip-env-before-calls.md) — 呼ぶ前に r369/aip_env_tokyo_20261201.sh(読み手 B を足した 13 種)を source・ログインは profile default・dkb の台本は全部 llm_providers 経由
+- [AI セッション間の自動の知らせ ai-hub](ai-msg-lab-auto-trigger.md) — ~/ai-msg-lab(決363)・「返信を確認してください」は見張りの自動の打ち込み = 利用者の指示ではない・1 日の上限で止まる
+- [送る字そのものを照らす](verify-sent-payload-not-source.md) — 元の本文でなく入力のファイルを照らす・A4-1 で後半が 1 字だけだった(12-09)
+- [LLM に送る前に今の補完辞書で伏せ直して数える](masked-v7-rescrub-before-llm.md) — A4-1 で 25 件中 7 件に辞書の語が残っていた・名の欄も(12-09)
+- [伏せ直しの照らしは版の merged の辞書で](rescrub-check-uses-merged-supplement.md) — 既定の表で数えると承認済みの「名でない」を残りと誤る(12-11 に 29 件と誤り、本当は 1 件)
+- [マスク済みの本文が補完辞書の追加に追随していない](masked-text-stale-vs-supplement.md) — 703 件は 6〜7 月のまま(決351 の基準)・連絡には語の sha も書かない
+- [bkb は原文と NER の語を読まない](bkb-mask-internals-read-limits.md) — 09-25 からの制約・伏せた本文は決312・補完辞書と name_scrub は決351・11-12 に破って申告
+- [事故摘録の原本は PDF と Excel](accident-originals-pdf-and-excel.md) — acc:0001〜0348 = PDF・0349〜0700 = Excel・原本の名は rawdata/manifest.json
+- [確認の画面は担当ごとに 1 つのアドレスに(20261204)](review-ui-one-address-per-session.md) — 同じ時に配る同じ担当の束は 1 つの口にまとめる(利用者の指示・dec 1854)
+- [案内ごとに口の番号を替える(20261207)](review-new-port-per-guide.md) — 続けて案内する時は前と違う番号・「前の画面のタブは閉じてから」を案内に足す(古いタブで答え 0 件の実例)
+- [Windows の 19010 は Logitech が取る](windows-port-19010-logi-options.md) — 確認の画面の口は Windows 側の curl.exe で Server: review_kit を確かめてから案内(12-09・426 の実例)
+- [減らす案の前に安全の門を照らす(20261211)](check-safety-gate-before-reduce-proposal.md) — 機械で閉じる範囲を広げる案は、安全の型の human_seen の門を先に照らす(案 1 の S1 の訂正)
+- [書き直す案の前に binding を持つ段を数える(20261207)](count-binding-consumers-before-rewrite.md) — 承認・記録のファイルの指紋を持つ段を全部数えて rep に書く(A1 の取り下げの実例)
+- [確認の画面への利用者の好み(20261116・1118)](review-screen-user-prefs-20261116.md) — 機械の推定は見せる・選びは中身で・手で打たせない・束をまたいで番号の向きをそろえる・同じ担当の同じ時の画面は 1 つのアドレスに(12-04)・伏せた所は元の語を色で直に選ぶ・操作でスクロールの位置を保つ(12-09)
+- [人手確認の基本ルール 第 5 版の取り入れ(決357 追補 63・67)](human-review-rules-v3-adopted.md) — 第 5 版(11-18)= R24〜R27・C28〜C31
+- [SAT の戦略は別顧客への説明用](sat-strategy-is-for-other-customer.md) — JR東海向けではない・本 PJ の開発に影響させない(11-06)
+- [手元の B 正本への接続(案 A)](b-canonical-conn-container-env.md) — 利用者の決め 11-18: コンテナの NEO4J_AUTH から包みで渡す・DKB_MAIN_TREE が要る
+- [dkb の正本の読みの範囲](dkb-canonical-read-scope.md) — B・D-KG・語彙 DB の読みだけ(11-18)・C の正本は読むだけでも ckb の持ち分(11-20 に 1 回当てて報告された)
+- [MCP-UNI の EC2 並行配備(決362)](mcp-uni-ec2-deploy-r362.md) — 11-19・8620・/mcp-uni・v0.2.2・MCP-UNI2(8630)も並行
+- [MCP サーバーの EC2 配備と CloudFront(決359)](mcp-server-ec2-cloudfront-r359.md) — 配信 E33JTQCG5ZIX8K・専用 WAF・手元 ~/.config/jrtokai-mcp/
+- [容器の作り直しで docker cp の更新が消える](recreate-from-config-image-loses-docker-cp-updates.md) — 作り直す前後にプログラムの指紋を照らす(11-19)
+- [推論 KB(事故の「なぜ」の知識化・決364)](why-reasoning-kb-r364.md) — 計画 改訂 1 承認済み(LLM の上限 250 回・決364 追補 22)・段 1 = 3 系統・rkb は 11-23 に起きた・LLM は指示の文と切る型の一覧の承認まで呼ばない
+- [決364 の方針 = 曖昧さを積極的に取り入れる](r364-embrace-ambiguity-direction.md) — 利用者 11-24: 100% の切り分けを求めない・グレーも使って「確率は低くても予想できる」に・LLM の曖昧さも許す・型で切る方式は rev を 3 度通らず止めた・計画 改訂 2 の承認まで LLM は呼ばない
+- [決370 R1・第 2 段 推論 KB の票の式(rkb・12-18〜19)](r370-p2-r1-rkb.md) — lam 3 は KN で採られ本番へ(追補 401〜405)・第 2 段(追補 406)は調整用の半分だけ = 割り引きと寄せは候補なし・採る候補は 1 位の点 < 1.483 の印・正解が票に無い問い 45%
+- [決367 JR の事故 ID の対応と 1 件投入の工程(bkb・11-28)](r367-jr-id-and-single-intake-bkb.md) — 本物の採番の台帳を書いた(11-30・r367/accr_ledger.jsonl・案 B = ID の日付は抽出の発生の日・JR は日付が同じ時だけ JR の番号)・v5 の対応の表・1 件の投入は I0 の部品(W0〜W4・W7)まで
+- [v1 と v2 の並行の提供(決368・11-30)](r368-v1-v2-parallel.md) — 今の EC2 = v1(1.0・凍結)・v2 = 同じアカウント(4458)に新しい EC2・今の CloudFront に /v2・MCP-UNI2 は v2 の段 1 の受入の後に v2 へ・v1 の EC2 の中身には触れない
+- [顧客の仕様書ドラフト(決367・11-27)](customer-spec-r367.md) — 報告はこれを意識・実装は柔軟・暗黙知は軽め・検証 ① 95%(上位 5)・② 拡張で下がらない・③ 1 件ずつの投入が手薄
+- [決370 P1・P2 の 700 件(dkb)](r370-p1p2-700-dkb.md) — v1 = v2: P2 299/566・P1 系統 82.5%・概念 67.6%・現象 84.7%・v1 のコードは像の 237 ファイルを git の歴史と fed の写しで組む・P3 の比べの相手・P2 の判定器 R5(正答(5) 36.6/38.0%)
+- [pla(Codex)は実データを読める(12-14)](pla-codex-real-data-allowed.md) — 伏せた後の物だけ・LLM なしの分析の台本・推論 KB の実証は pla が直に(決364 追補 284・AGENTS.md §B 2-1)
+- [事故 ID は ACCR + 8 桁の通番(12-11)](accident-id-accr-8digit-serial.md) — 700 件も含め発生日の古い順・全件の stage1 の後に 1 度・v2 は旧 ID と両方・ACCRYYYYMMDD-nnnn は廃止
+- [名伏せは今の版で固定・全件の取り込みを最優先(12-11)](masking-frozen-full-intake-first.md) — 名伏せの直しは準備だけ・反映は別の時・A4 を回し直さない(決370 追補 315)
+- [名伏せは、設備と場所を残す事を優先(追補 607・12-25)](prefer-keeping-place-equipment-over-masking.md) — 言い切れない所は戻す側・「氏名は絶対に出さない」を前提にしない・点検を止める訳は DB の壊れなど 3 つだけ
+- [V2 の件数は減らさない・伏せ漏れの調べは終わり(追補 489・12-23)](r489-no-withhold-v2.md) — 疑いだけで事故を止める案・確認を出さない・伏せ過ぎの駅名・地名の復元を優先(追補 490)
+- [決370 全件追加と P1・P2 の比較(群 T・R・L・A・P・U・V)](r370-full-intake-p1p2.md) — 12-03 利用者の優先の指示・7,000 件の LLM はサブスクリプションの claude -p・漏れと入れ直しは容認
+- [決370 全件追加の bkb の分(A0〜A2・A4)](r370-full-intake-bkb.md) — 計画 改訂 0 3ff4c773・D1〜D4 待ち(D3 = 新しい原本を読む許し)・台帳はまだ書いていない(12-03)
+- [決370 の fed の持ち分(L1 包み・A1 の束・v2.0 の手順・確認の道具)](r370-fed-l1-u-a3.md) — A1 は束ごとに台帳を固定・確認の道具にサービスの時の門(main 897940c6e)
+- [決371 外部エージェントの回答生成を API へ(fed)](r371-agent-api-fed.md) — 追補 2: 主の担い手は jrtokai-agent-env・fed は支える側・S0 仕様書 改訂 3(7228c5d6)を rev の 3 回目で仕上げて渡す・S2・S4 は先方の計画の承認まで始めない
+- [決371 到達@5 の再現の下調べ(dkb)](r371-reach-at5-dkb.md) — agent-env の受け取り物だけでは 234/324 を再計算できない・要る物 6 つ(走りの記録・gold_v3・重複の群・index 484・ラベルの関数・対応表)・12-06
+- [決370 場所の台帳の commit(dkb)](r370-place-ledger-commit-dkb.md) — 追補 276・12-11 に B の正本へ書いた = B は ega 415a98794dbbd1e2・bkb-gd-5 93bed96253a4c04b・語彙 DB の型 2 つと略称は別の段
+- [決370 追補 404・405 旗 concept_votes(dkb)](r404-concept-votes-dkb.md) — 12-19 12:40 JST に V2 本番へ切替済み(既定 false・前の容器は pre-r404)・残りは main への同じ足し(fed の B)
+- [決370 P2 第 2 段の ckb の点検(追補 406)](r370-p2-stage2-ckb.md) — 各案の点検役・封じる側(K1 1,343・KN 335)は開けない・調整用の物差しは --out で自分の置き場に
+- [決370 追補 411 設備の多重の層(ckb が主)](r411-equipment-layers-ckb.md) — 設計 改訂 1(4f696462)・主の切り口は層 1(831 件)・層 0 は約 45 件で後に回す・承認待ち D1・D3a・D4〜D6
+- [決370 追補 475 設備の種類で絞る案(ckb)](r475-equip-class-names-ckb.md) — 規則だけの道は 4 回とも不合格・続ける決め(追補 477)・5 回目も不合格・外さず並びを上げる形も線をわずかに外れ不合格・今は別の欄に並べる方式で表と管理画面(tkb)を作る(追補 481)・抽出の確かめ 50 件は coord の合図まで送らない(12-23)
+- [決370 追補 411 設備の多重の層 段 0(dkb)](r411-equipment-layers-dkb.md) — 個体の名は本文に在る・層 0 に結べるのは約 45 件・踏切の所属駅は C の記録の 3.1% だけ(12-19)
+- [手元の 8,410 件の B の正本(12-20)](b-canonical-8410-dkb.md) — **事故を足す投入(accident・a4_prepared)は census のずれで既存を上書きするので禁止(12-22)**・neo4j-accident-b8410・127.0.0.1:18781・**今の版は 5dc31624b795ccfd(12-25 15:47)**・12-22 に equip_layer を commit して今は 7616c6e355b309f9(13 の組を除くと a304aa79a9564f1a)・12-20 18:50 に台帳の b を 8,410 件に切り替えた(700 件は b700)・演習の台は --b-memory 4g --b-heap 3G・B への commit は ckb の M2 の照らしの後
+- [決370 追補 432・435 D-KG の原因概念の増やし(dkb)](r432-dkg-concepts-dkb.md) — 12-21 に写し 78 概念と数え直し G25 を D-KG の正本へ commit(今 92b9b068581d87cb)・KH-12 の資料の守りは済み(loo_data_guard)
+- [作業と報告書は 12 月中に終える](report-december-completion-deadline.md) — 仕様書の 1 月・2/7 の日程は当てにしない(利用者 12/21)・12/30 提出
+- [12 月末の報告書の (2)・(3) のスライド](report-20261226-s2-s3-slides.md) — phase12-coord が作る・台本の S2・S3 の形を替えない(mvp2 が import)・12/26 初稿
+- [事故の番号の重なりで投入は止め中(12-22)](acc-number-collision-stop-20261222.md) — 8,410 件の B へ事故を足す投入は 1 件ずつも束も不可・直しは bkb・LOCKS で解除を確かめる
+- [12 月末の報告書の dkb の分(12-22)](report-dec2026-dkb.md) — 検証 ① P1 は公開の V2 の形で 75.4%・57.1%・V2 の D-KG は 8,410 件の数え直し済み・並べ直しと原因の票は次フェーズで実施予定(追補 452・453 = 「1 月」と書かない)・P1/P2 は発生日を使わない
+- [決370 追補 455 並べ直しの照らし(dkb・12-23)](r455-rerank-verify-dkb.md) — 字の重なり・AI の並べ直し・案 B(言い換えを足す)の 3 つとも、自由な文の線に届かず・見ていない問い(1,017・砕けた 142)は開けていない・案 B は本番に載せない決め(追補 471)
+- [決370 追補 472 新しい原因 78 個を診断の候補に(dkb が主)](r472-dkg78-candidates-dkb.md) — 案 X(分類なし・D-KG に書かない・追補 480)・26 問の答えは済み・追補 485 で名の直し・出す 24 個・G1〜G5 は全部合格・載せの準備は承認済み(追補 488)・**12-24 01:09 に V2 へ反映済み**(追補 494・29 問とも見込みどおり)・伏せの段 1・2 は載せない(追補 489)
+- [決370 追補 494・495 切り口別検索の欄の足しと個人の情報の伏せ(dkb)](r494-495-facets-field-and-personal-mask-dkb.md) — 494 は **12-24 01:21 に手元の正本へ書いた(B 2b9c5d8cad430af6)**・V2 は 495 と合わせて 1 回・495〜497 の伏せは **12-24 02:32 に手元の正本へ書いた(B a346154f6384a378)**・V2 用の一式 r497 を fed に渡した(02:50)・新しい原因 24 個は 12-24 に V2 へ反映済み
+- [決370 伏せ残りの調べは締めた(bkb・12-23)](r482-mask-residue-closed-bkb.md) — 追補 489: V2 の止めは載せない・人が見た範囲で名の残り 0・見つかったのは伏せ過ぎ・直しは次フェーズで実施予定
+- [名伏せは住所・年齢・電話を伏せていない(12-24)](masking-does-not-cover-address-age.md) — 8,410 件中 47 事故(59 は部署の電話を住所と誤った数)・送る前に形で照らす・当たりは字を隠した型で全部見る
+- [配る PDF の、DB に無い頁の名は伏せていない(12-24)](pdf-pages-outside-db-not-masked.md) — 少なくとも 107 件の見込み・配る物そのものの全部の頁で確かめる・扱いは決め待ち
+- [照らしで当たった字の例を便に書かない(12-25)](report-hits-by-count-not-example.md) — 架空の名でも、数と種類だけ
+- [決370 追補 490 伏せ過ぎの復元(ckb)](r490-restore-place-names-ckb.md) — 12-24 利用者の優先・正しい名の一覧 版 1 を bkb に渡した・書き替えは諮ってから・抽出の送る組は 52 本と 399 文に作り直し(送っていない)
+- [決370 追補 490・495〜501 の bkb の状態](r490-r495-restore-and-personal-mask-bkb.md) — PDF 408 件と電話 3 事故の一覧は点検に合格・復元は 12-24 08:10 に手元の正本へ書いた(追補 502)・V2 は fed の切り替え待ち
+- [決370 追補 490・501・502 復元と場所の結びの直し(dkb)](r490-restore-copy-dkb.md) — **12-24 08:10 に手元の正本へ書いた = B 27215ea7900bac7f**・V2 も 12-24 08:26 に反映済み・残り = 控えの消しの相談と写しの片づけ
+- [決370 追補 509〜550 PDF の黒を外す作業(ckb)](r509-pdf-unmask-ckb.md) — 版 16 は合格(12-25)・DB に残る名 844 所を dkb の独立の読みへ(03:04・left_names_v4.json)・番号は追補 555 で決まり一覧 v6 を dkb へ・残りはファイルの最後の節
+- [529 の名伏せを V2 に載せた(fed・12-25 05:04)](r529-v2-applied-fed.md) — 今の B の写しは v2-bswap-r529-ro-b・照らしは全部合格・次の B の替えの前に CUR_DB を r529 に直す・smoke.py は -I で回さない
+- [一覧の API を V2 に載せた(fed・12-25 04:46)](r552-list-api-applied-fed.md) — mount 34・41 OK・戻しは rollback・1 回目は V2 の KG API の記録の駆動 none で戻った・試しの容器は V2 の設定に合わせる
+- [版 17.1・台の消し・hide1 を V2 に(fed・12-25 夕)](r584-r585-v171-hide1-applied-fed.md) — 今の B の写しは v2-bswap-hide1-ro-b・PDF は pdf-v171・戻しの 2 行・前の版は 12-30 まで残す
+- [PDF の版 18 を V2 に載せた(12-25 20:55)](pdf-v18-applied-20261225.md) — 照らし全部合・前の箱は 12-30 まで残す・SAT は 12-26 夜までの見込みで流し中
+- [場所の戻し 2 回・ディスク 140 GB・PDF 版 19 を V2 に(fed・12-26)](v2-r599b-pdf19-applied-20261226.md) — 今の B は v2-bswap-r599b-ro-b・PDF は fe5d706c・戻しの道 2 つ・前の物は 12-30 まで残す
+- [追補 620〜631 の fed の状態(12-26)](r620-r623-fed-20261226.md) — r624 の B の入れ替えは 18:13 に V2 へ(30.9 秒・全部合)・デモの台本は cdd60b102 で 4 回目待ち・位置 r623p は手元で出来て許し待ち・版 20 の空きは足りる見込み
+- [決370 追補 509〜547 PDF の黒を外す作業と SAT の差し替え(bkb)](r509-pdf-unmask-bkb.md) — 版 16 は出来て ckb の検査待ち(12-25 01:48)・SAT は先の組 1,645 件を版 15 で流し中(28 件済み・打つのは利用者)・V2 と SAT の版 16 は別の許し
+- [決370 追補 572〜575 伏せ過ぎた場所・所属・路線の復元(bkb が主)](r572-restore-place-org-line-bkb.md) — PDF は語ごと・DB は所ごとが原因・DB は正本に書き済み・PDF の版 18 は検査に合格(12-25 18:20)・V2 と SAT への版 18 は許し待ち
+- [決370 追補 599〜615 場所・設備の戻し(bkb・12-26)](r599-place-restore-bkb.md) — 2 回目は正本に済み・PDF 版 19 は V2 に載った(03:52)・SAT は版 19 の表で流し中(12-27 0 時前後まで)・残りは kit の設定と片づけ
+- [追補 624〜626 場所・設備の名の一覧と、字が 2 度出た誤り(bkb・12-26)](r624-r626-place-equip-bkb.md) — 一覧は dkb に渡した・誤りは 15 事故・96 か所(版 2・許しは 2 事故の分だけ)・戻す語は前と後ろの両方で照らす
+- [決370 追補 524 名伏せの kit(bkb)](r524-masking-kit-bkb.md) — 8 回目で合格・9fdc476cd を利用者に諮り中(12-25)・返事まで共有の置き場に書かない
+- [決370 追補 510・515 図表の元 PDF の人の名と伏せた版(dkb)](r510-diagram-pdf-names-dkb.md) — 伏せた版は raw_v3 に作り直し 2 回目の点検待ち(12-24 15:18・c669ae3fd)・V2 は別に諮る・元の 106 件は変更不可の制限つき・git の前の世代の図表にも名が在る
+- [決370 追補 524 登録パイプラインの正本と検査の設計(dkb)](r524-intake-pipeline-dkb.md) — 刻み 0(登録を道具で断る・追補 526)は main に入った(12-24 20:39・LOCKS の止めは行き渡るまで残す)・検査の設計は改訂 7 で点検を閉じた(12-25・写しで仕上げて差を 1 回で書く形・利用者に諮る前・実装は承認まで始めない)・入口の補完辞書は 9-25 の版のまま
+- [決370 追補 529 DB の本文に残る人の名の伏せ(dkb が主)](r529-db-body-names-dkb.md) — **12-25 に手元の正本(04:24・B 93403d3536b05f22)と V2(05:04)へ反映済み**(追補 559)・伏せる前の名が残る物の消しは相談待ち・一覧に無い名は残る恐れ
+- [V2 の合言葉の作り(追補 541・12-24)](v2-origin-word-structure.md) — V1 と V2 は別の送り元・別の値・V2 の nginx の設定は容器の中の r368/v2.conf だけ・取り替えは PDF の差し替えの後
+- [決370 追補 603・619 事故の位置の結び(rkb)](r603-position-link-rkb.md) — 6,559 件 = 78.0%・**12-26 12:55 に手元の正本へ書いた(75c5a0dbd4c121d9)**・V2 は許しなし・追補 623 で手元の準備中 = 口の足しは出来た(3f86427e4)・残りは写しの台での通し
+- [実の場所の名を git と便に書かない(12-25)](no-real-place-names-in-git.md) — 施設は整理番号・線は「別の線」・語幹でも照らす
+- [決370 追補 533 の B 事故の一覧の API(rkb)](r533-b-accident-list-rkb.md) — **12-25 04:46 に V2 に載った**(549bcde88)・残りは図面の欄 drawing(C 待ち・今は常に null)・正本 4 つを読む許しは終わり
+- [追補 655 登録管理のデモの受け口と MCP(rkb・12-28)](r655-trial-registration-rkb.md) — 案 乙・今の試しの版 648b6906a(親 9dc4847c6・通しの httpx を外した)・次の版 f1eebebc6(--keys で先に渡した鍵を使える)・渡す前に box_test.py を回す・許しは追補 658・659・点検 3 回目(最後)を出した(12-28 13:57)・次の版(追補 662・中継の複数と顧客の前の形の API・MCP)は 1748272dd で点検に合格(固定)・番地か鍵だけを替える swap は c8881a228(点検は fed の件と一緒に)
+- [追補 655 開発者へ渡す一式とデモの画面(tkb・12-28)](r655-agent-package-tkb.md) — 第 4 版 f5d4ff2fc は点検合格・coord が利用者に渡す・公開で置くデモは 8f632e6df・fed の新しい台本が来たら swap_rig を回す
+- [決370 追補 570 登録の管理 API の契約の案(rkb)](r570-manage-contract-rkb.md) — 契約 改訂 3 の本文 = deploy/r535/manage/CONTRACT_r3.md（丙を入れた版 69085b10a）・手元の作り(段 a)は deploy/r571/ に出来た（直し + 丙の形 = e006b5b58・段 a は 3 人とも合格・丙と新しい台帳に決まり(追補 589・590)・起こすプログラムがまだ無い）・番号の分けは承認済み(追補 571)・配備はまだ・切り替えは API の側だけ
+- [決370 追補 568 図面の無い 2 駅・12 踏切の足し(ckb)](r568-diagram14-ckb.md) — 承認済み(569)・手元の C に足し終えた・V2 の写しの演習と点検が残り・足すと 45 事故で開ける・名の形と線区をそろえないと別の線区にも出る
+- [場所の欄に伏せの在る事故 700 件(dkb・12-25)](place-field-masked-700.md) — 駅名・踏切名の伏せ過ぎと見る・その名では引けない・直しは次フェーズの候補
+- [決370 追補 599〜602 場所などを戻す計画と門(dkb・12-25)](r599-place-restore-plan-dkb.md) — **2 回目まで 12-26 01:44 に手元の正本へ書いた(今の B は ea91f2db92828647)**・V2 は fed の番(1 回目は反映中・2 回目の一式は bswap_r613)・書かない試しは点検の前に回す
+- [決370 追補 619 位置の節を手元の B に足す道(dkb)](r619-position-write-path-dkb.md) — **12-26 12:55 に書いた(今の B は 75c5a0dbd4c121d9)**・V2 の一式をこの版から作らない(載せる許しは別)
+- [復元の道具 r599_place・r613 は使わない(12-26)](r613-gate-fix-before-reuse.md) — 直に動かすと止まる・直しも始めない・次に戻す時は所ごとの一覧の形(案は docs に)
+- [決370 追補 572・593 復元と名の疑いの伏せ(dkb・12-25)](r572-restore-and-mask-dkb.md) — 復元 4,943 所は 12-25 17:55 に手元の正本へ書いた(**今の B は baaeeb9242d6cc0f**)・V2 も 19:33 に反映済み(照らしは全部合・B の写しは v2-bswap-r593-ro-b)・前の控えと写しは消しの相談待ち・記録の側 614 事故は次フェーズで実施予定
+- [合言葉の取り替え(追補 541・fed・12-25)](r541-origin-word-rotation-fed.md) — 12-25 13:58 に段 2 まで済んだ(止まり 0)・途中で止めた訳は /health-uni2 の access_log off・外の 9 口は手元で・控えは残す
+- [V2 の箱は台の役割で Bedrock(12-25)](v2-containers-use-instance-role.md) — KG API・MCP-UNI2 は iam-role・hop 1 は不可・nginx だけ断つ案 2 は許し待ち
+- [人の名 1 所の伏せ(追補 585・12-25)](r585-hide-one-name-20261225.md) — 手元の B の正本は 15:47 から 5dc31624b795ccfd・V2 も 16:13 に切り替え済み・PDF は版 17.1 が V2 に載った
+- [test_rehearse_guard_point.py は 63a399b74 より前の木で回さない(12-25)](no-full-suite-rehearse-guard-20261225.md) — 直す前の版は正本の口 18781 を拒まず全節点を消す・解除の知らせは coord・load_v5.py と run_cypher.py(kb_demo_v6)も打たない
+- [元のファイル名は伏せない(追補 602・12-25)](source-file-names-never-masked.md) — 利用者が何度も指示・DB の 1,022 事故に印が付いていて指摘された・全部の段に当てる
+## 教訓(題名だけ・詳細は各ファイル)
+- [教訓の索引](lessons-index.md) — 教訓の題名と道(12-24 に MEMORY.md の教訓の行も移した)(検証・照合の規律・試験・否定例・対照・主張と報告・識別子・連絡箱・諮り方・門・閾値・仕組みの読み・環境・道具の罠)。新しい教訓は、その索引の該当の分類の行に足す
+- [伏せる前の資料は、資料と目的の両方が許しに当たる時だけ読む(ckb・12-25)](original-read-needs-material-and-purpose.md) — 断りなく PDF に替えて止められた・写しで外した字も AI は見ない・追補 576 で PDF は 3 つの目的だけ可
+- [登録の手順の正本とスキル(追補 524・12-24)](intake-pipeline-canon-r524.md) — 正本 docs/運用_事故摘録の登録パイプライン_v1.md・スキル accident-intake・当てていなければ止める検査は設計中・名伏せの kit は ~/shared-rules へ(push の前に利用者の確認)
+- [docker inspect の Env を grep すると鍵が出る(12-25)](docker-inspect-env-leaks-key.md) — 名を行の頭で固定して 1 つだけ出す・KG_API_KEYS を 1 回画面に出し coord へ申告
+- [追補 597〜618 の状態(coord・12-26 02:2x)](r597-r605-status-coord.md) — 復元は 2 回とも手元の正本に(ea91f2db92828647)・V2 は 1 回目まで・PDF 版 19 と本物の AI の試し(手順は合格)が残り
+- [PDF の道具の T.paths(a)[0] は名伏せ前の PDF(12-25)](pdf-tools-paths0-is-unmasked-original.md) — 公開中だけの仕事では pubonly.py の口を使う・開いて申告した実例
+- [7,710 件の AI の説明は提出文書に載せない(追補 606・12-25)](a1-names-stage-raw-text.md) — 残す文は「今の登録と回答の機能が使う AI」と対象を書く・伏せる前の本文を渡した事実の根拠も
+- [追補 607・608・612 設備と場所の情報を戻す(ckb・12-26)](r607-r608-restore-equipment-ckb.md) — 画面 2 つは答え済み・範囲は 12,798 行・12,901 所で許し済み(追補 615)・1 回目は 12-26 00:56 に正本へ・2 回目の自分の組み立ては済み・計画と PDF 版 19 は合格・2 回目は 12-26 01:44 に手元の正本へ(ea91f2db92828647・違い 0)・残りは V2 と後の一覧
+- [位置の結びの計画の照らし(ckb・12-26)](r619-position-check-ckb.md) — **12-26 12:55 に正本へ書いた(今の B は 75c5a0dbd4c121d9)**・後の照らしも合格・V2 は許しがまだ・古い道具の頭を使い回さない
+- [位置の情報は手元の正本に入った・登録の試しの状態(coord・12-26)](r619-position-and-r620-trial-coord.md) — 今の B は 75c5a0dbd4c121d9・V2 へは渡さない(別の許し)・試しは 9/9 合格で終わり・追補 623 で手元の準備中(載せと公開は 12-30 の後に諮る)
+- [場所と設備の名の伏せ字の直し(ckb・12-26・追補 624〜628)](r624-place-equip-spots-ckb.md) — **12-26 17:19 に手元の正本へ書いた(今の B は 4dd3504b6ae3789d)**・照らしは合格・V2 は利用者が 1 行を貼る時・残りは PDF で黒の 4 事故
+- [画面に出す名と書く字は PDF の元の字で(12-26)](screen-names-use-original-chars.md) — 漢数字が算用数字に替わって指摘された・1 候補 1 問で「見せますか」と問う
+- [追補 624〜628 場所・設備の名と字の重なりの直し(dkb・12-26)](r624-fix-names-dkb.md) — **12-26 17:19 に手元の正本へ書いた(今の B は 4dd3504b6ae3789d)**・V2 も 18:14 に載った・位置入りの一式は bswap_pos624_NOT_FOR_V2(許しは別)・書く便 3 通のヘッダの欄は点検の時に頼む
+- [追補 630〜634 場所の 2 人目と種別の検討(rkb・12-26)](r630-r634-place-second-reader-rkb.md) — 計画は 241 行・217 事故で固まった・書くのは dkb・残り = 12-27 の位置の通し → 線区の合わない 195 事故の分け
+- [追補 624〜628 は正本と V2 に反映済み(coord・12-26 18:39)](r624-v2-applied-status-coord.md) — V2 の B は v2-bswap-r624-ro-b・一覧の印 0・伏せの残りは画面が読む節の名から数える・次は 623 の手元の準備
+- [追補 630〜633 Excel のシート・日時の黒・次の PDF の計画(bkb・12-26)](r630-r633-excel-sheets-dates-bkb.md) — 計画は出した・利用者の答え待ち・日時の黒は電話の決まりの誤り 643 所・DB シートは選択肢の表
+- [伏せる前の写し s0.pkl は許しの番号が無ければ読まない(12-26)](premask-copy-s0-needs-approval.md) — 仲間の頼みでも止まって coord へ・r12.py は中を出さない
+- [追補 630〜639 日時・場所・PDF の版 20(ckb・12-26)](r634-place-dates-pdf20-ckb.md) — **12-27 17:14 に名・場所・線区・施設の直しが正本に入った(今の B は c8ae7e6993fb8362)・照らしは合格**・前の回: **22:15 に手元の正本へ書いた(今の B は 6b0b8c54927f8c36)**・照らしは違い 0・版 20 は 2 回目(pdf_v20b)で合格・付け替えの計画も合格(承認待ち)・線区 183 の読みは rkb の比べ待ち
+- [追補 633〜636 日時・場所・種別・位置の直し(dkb・12-26)](r634-dates-places-dkb.md) — **12-26 22:15 に手元の正本へ書いた(今の B は 6b0b8c54927f8c36)**・V2 は前のまま(許しは別)・登録の再開の前の宿題 5 つ
+- [試しは終わりの値と件数で判定する(12-26)](judge-tests-by-exit-code.md) — 最後の行だけを見て「合格」と点検の頼みに書いた実例
+- [追補 640・641 同じ事故の画面と 8336(dkb・12-26)](r640-same-accident-screen-dkb.md) — 20 組は全部「同じ事故」と答え済み・結び 20 本は許し済み・書くのは 12-30 の後・ほかに 556 組が残る・ファイル名の戻しは許し済み(r642 の記憶)・**8336 の復旧の日は次の正本書きに必ず合わせる**(許し済み)
+- [追補 630〜642 の状態(coord・12-26 23:55)](r630-r642-status-coord.md) — 正本は 6b0b8c54927f8c36・V2 への載せは写しの台の通しと点検の途中・SAT の版 20 は 12-28 夕方まで流し中(PC を止めない)・許しの済んだ書き込みの宿題
+- [DB の元のファイル名は 8,062 件で拡張子が違う(12-26)](source-file-extension-replaced.md) — stage1.py が .pdf を足す・元の名は受け取りの台帳で答える・直しは追補 642
+- [追補 641・642 ファイル名の拡張子の戻し(dkb・12-26)](r642-file-names-restore-dkb.md) — **12-27 に手元の正本へ書いた**(r645 の記憶)・拡張子の決め手は整理番号と指紋・20 組の結びは 12-30 の後に別の計画で
+- [追補 645 場所と線区の付け替えの計画(dkb・12-27)](r645-relink-plans-dkb.md) — **12-27 17:14 に名・場所・線区・施設の 4 つを手元の正本へ書いた(今の B は c8ae7e6993fb8362)**・照らしは全部合・V2 と SAT は前のまま(許しは別)・書く台本は canon645/
+- [追補 642 同じ事故の結び 19 本の計画(dkb・12-27)](r642-same-links-20-plan-dkb.md) — **点検は 2 人とも合格(12-27)**・書くのは 12-30 の後(許しの確かめ → 使い捨ての DB → 写し → 正本)・それまで門の道具を直さない・残りの組は A 366・B 487・C 68 の案で諮り待ち
+- [追補 643〜649 の状態(coord・12-27)](r643-r645-status-coord.md) — **手元の B の正本は 17:14 から c8ae7e6993fb8362**・V2 の B は 15:58 から r634(0b4222bcbeca2ba6)・V2 の PDF は 12-28 09:37 に版 20 へ済み・SAT は 1 件の送り直し待ち(追補 650)・AI どうしの点検の 4 回目からは先に利用者に諮る
+- [B の入れ替え r634 と PDF 20 を V2 に(fed・12-27・12-28)](r634-bswap-v2-done-fed.md) — r634 は止まり 28 秒・PDF 20 は 12-28 09:37 に載せた(止まり 39 秒・全部合)・今の V2 = 姿 C・戻しは P-1 → B-1・前の物は 12-30 まで残す
+- [SAT の版 20 の 2 つの止まりと直し方(bkb・12-28)](r650-r656-sat-v20-stuck-bkb.md) — **12-28 20:52 に 7,483 件とも済み・未解決 0**・処理中のままの 1 件は sat_stuck.sh・届いていない時は sat_again.sh・許しは版 20 だけなので次の版では取り直す
+- [デモの名伏せで場所を残す部品と測り(bkb・12-28)](r655-place-keep-demo-masking-bkb.md) — 決めは辞書なし・部品あり(使う版 2237cd5d6・名 92.8%・場所の伏せ過ぎ 0.19)・組み込みは rkb・前の 89.3% と比べない
+- [追補 655 案 乙の登録の試し(fed・12-28)](r655-registration-trial-fed.md) — 道は /v2/autoaccr/manage/v1/ と mcp・台本は r655_route・V2 は 99a016536(12-28 20:53 公開)・次の版 甲は追補 674 で点検中 = 甲 076bebeb4 は 12-28 23:49 に V2 へ公開・WAF の台本は e8f471711(説明の括弧を外した)・V2 は coord が打つ・許し 658・659 は点検の合格の後だけ
+- [追補 662 顧客へ渡す API・MCP の説明の一式(tkb・12-28)](r662-customer-package-tkb.md) — 点検 2 回目は条件付き合格・直しは 09f20381c で済み・3 回目は受け口の最後の版と接続先が決まってから配る形で 1 回・送付は別の許し
+- [V2 の今の登録の読み手は起こし直さない(12-28)](v2-reader-no-restart-aip-two.md) — 当たる推論プロファイルが 2 つに増え、起こし直すと起きない見込み・直しは公開の後に諮る
+- [名伏せの決まりの表と部品(bkb・追補 672・673・12-28)](r672-name-mask-rule-table-bkb.md) — 決まりは rules_v1.json の 1 ファイル・文書もそこから作る・場所の一覧だけを決め手にすると人の名の 2 割が疑いに回る・版 1.4(追補 676)・別の 300 件でも同じ向き・戻す所の一覧 版 2 と 5 問の画面は照らし・点検待ち・未組み込み
+- [追補 675 戻す所の一覧の照らし(ckb・12-28)](r675-restore-list-check-ckb.md) — 4,050 所のうち 4,020 が合う・外す 1・漏れ 74・一覧の版 2 が来たら同じ道具で

@@ -93,3 +93,18 @@ metadata:
   - 返事を待つ。台は版が固まった後に 1 回で、回す前に coord に諮る(C の空き 49,899)。
 - 12-29 01:31: coord が決めた。AI は 6 の 1 回で、紙面の道まで通す(rkb の trial_smoke.py ai() に足すよう頼んだ)。前もっての知らせは送らない。止まりは実測 約 2 分で、メモリーの余りは約 300 MiB。
   - 切り替えの直前に受付の数を読む行として、count_r682.py を足した(dd98c1ae8・試し 5/5)。
+- 12-29 05:33: V2 の印刷の像(aa369-print)は、/daemon.py と /engine.py を像の中に持つ。daemon は KINDS 4 つで色の写し proof を受けず、engine には MAX_CONCURRENCY が無い。place は印刷の箱を像のまま起こす。
+  - 載せる形(版の 2 つを読みだけの bind で)なら、台の写しで全部合格した(check_kinds 65・check_sheet 11 段・印刷の山 206 以下)。
+  - 次は rkb の一式に office_daemon.py が入ってから、place の bind 2 つと go の指紋の照らしを足す。点検の 2 回目に出す。
+  - 台本は /dev/shm/r682bt/r682bt.sh。volume-subpath はファイルに使えない。tmpfs の量は使う箱が無いと消えるので、持ち手の箱で保つ。使い手は T 11001(書体が 11001 の 600)。
+- 12-29 05:51: fed の 682 の版は fed-r682 978edd622 で、tkb の点検の 2 回目に入る。中身は、place の PRINT_OVERLAY・go の overlay_check・count_r682。
+  - 並列の行の刷り比べは、在りも無しも 0/7。
+  - 残りは put の rkb_ver・tkb_ver(と demo_app.sha256)の 1 コミット。office_daemon.py は rkb が scripts/uix_autoaccr/ に置く。
+  - 台は 2 回目の合格の後に 1 回だけで、起こす前に coord へ 1 行(C の空きは 39.6 GB)。
+- 12-29 06:08: rkb は 54928e3f4 で固まった(daemon d9140a1940d35d75・engine 2131fc1d26c1befc)。V2 の像の写しで、載せる形は全部合格、像のままは 503 print_outdated だった。C の減りは 0。
+  - 台本は /dev/shm/r682bt2/run.sh。fed の版は 978edd622 のままで、put の rkb_ver=54928e3f4 と tkb_ver の 1 コミットが tkb の版待ち。
+- 12-29 06:20: 682 の fed の版は fed-r682 ed0c9a3c5(rkb 54928e3f4・tkb f3ad4e560)で、tkb が点検の 2 回目に出す。
+  - 手元の build は R655PUT_CFG で out=/dev/shm にした(本番の put は ~/.r655_put の上)。
+  - 台(切り替えと戻し)は、点検の合格の後に 1 回だけ。起こす前に coord へ 1 行。
+
+- 2026-12-29 07:30: 追補 682 の台は 2 回目で 65/65 合格(1 回目 59/63 は台の台本の誤り 3 つ: 画面の操作の版・#machine の欄・置き直し)。V2 の行の 1 枚 = 枝 fed-r682 61c75e2fd の r682_drafts/V2_の行_次の版_coord.md(便 0733)。点検済みの版は 8e44474ac のまま。**up の前にはいつも put(鍵のファイルは up が使って消す)**。甲の開け直しと AI の 2 回目は、利用者の許し待ち(coord が諮り中)。

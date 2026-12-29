@@ -6,63 +6,70 @@
    "sha256": "ce73fd2aea4585f65944db5914a12d27976c3c2c74e26e006a670f141d417b96"
   },
   "K": {
-   "latest": "20261229-0200_K_incr.tar.zst.gpg",
-   "sha256": "340d98b76037882373a307c24b7de82a2c94a1cb17beb3fecff990a8ab217988"
+   "latest": "20261230-0200_K_incr.tar.zst.gpg",
+   "sha256": "cf54e74e9070bf788535c0d8c02427ef2e42cc04625f223a0a835f2f060b537d"
   },
   "M": {
-   "latest": "20261229-0200_M.tar.zst",
-   "sha256": "d4b7a49ba4af533da7dcf5914068362469b4ebbeeae419cb06b73ccaac351ff3"
+   "latest": "20261230-0200_M.tar.zst",
+   "sha256": "c135820f85cb9ca85a047cbe8d78b961b7c7e839896ec283d11684395ba563f7"
   },
   "N": {
    "latest": "20261227-1717_neo4j-accident-b8410.dump.zst",
    "sha256": "48a6391f004f47d327bc185c04f97a25cc3f2e3eab067ffc1fddfd43c6c2a505"
   },
   "P": {
-   "latest": "20261228-0200_P.tar.zst.gpg",
-   "sha256": "3652b52d33bab5ba2d8773546b27e33d726138f07e4b64fe20baf541adae8199"
+   "latest": "20261230-0200_P.tar.zst.gpg",
+   "sha256": "fa2a4aecb56035dcfc503320f07f6af60c1e71dc4aa6104d406bdd308b08bbbc"
   },
   "S": {
-   "latest": "20261229-0200_S.tar.zst.gpg",
-   "sha256": "270d83180f815d4aed2d0c4e852331ea7a36287d8e3b92f84bec87005ec88a3b"
+   "latest": "20261230-0200_S.tar.zst.gpg",
+   "sha256": "e99fb524a7e05bdf62cbee998e3a89f437a4e5f3c69dfc5369ef91b4ab322f91"
   },
   "T": {
-   "latest": "20261229-0200_T.tar.zst.gpg",
-   "sha256": "c62b05891ce676fa939488dc92922a8d47103c4a73704b34613ce430e5c4ebc4"
+   "latest": "20261230-0200_T.tar.zst.gpg",
+   "sha256": "d6f98b0e7116624639e71af5b0f8272bb7cf66a5dca0f3007aac53f63f3de2ce"
   },
   "U": {
-   "latest": "20261229-0200_U.tar.zst.gpg",
-   "sha256": "b8658bc7a57703656061502baa5a4eb78b37ac9a1bf6793728da88d83e903a63"
+   "latest": "20261230-0200_U.tar.zst.gpg",
+   "sha256": "211f489e30d089e924ee24c1d8ce36fb5ebdfd6b590ebdfe14bcb6ae2b4fedd7"
   }
  },
  "by": "DESKTOP-OCT2024",
  "distro": "Ubuntu",
  "heads": {
-  "jrtokai-phase12": "main@2c7571521211",
+  "jrtokai-phase12": "main@93bf24135c1b",
   "jrtokai-phase12-agent": "agent-r371@a8cdaa2109f2",
   "jrtokai-phase12-agy": "agy@e981631ebb56",
-  "jrtokai-phase12-bkb": "bkb@621a49b6afe8",
+  "jrtokai-phase12-bkb": "bkb@ed24bac26812",
   "jrtokai-phase12-bkb-r455": "bkb-r455@74a01762b844",
-  "jrtokai-phase12-ckb": "ckb@7351a818aaf9",
-  "jrtokai-phase12-coord": "coord@2c7571521211",
+  "jrtokai-phase12-ckb": "ckb@d67a00206991",
+  "jrtokai-phase12-coord": "coord@93bf24135c1b",
   "jrtokai-phase12-coordx": "coordx@8f46cdd92c27",
-  "jrtokai-phase12-dkb": "dkb@c547c74e9c43",
+  "jrtokai-phase12-dkb": "dkb@df9dbdd307cb",
   "jrtokai-phase12-dkb-r630": "dkb-r642-main@7bbdcecf37a7",
-  "jrtokai-phase12-fed": "fed@05be3eb208f0",
+  "jrtokai-phase12-fed": "fed@fd405338f7ca",
   "jrtokai-phase12-fed-aa": "fed-aa@fe8cd842f921",
   "jrtokai-phase12-fed-llm": "fed-llmsub@a12aa9ea02bf",
   "jrtokai-phase12-fed-next": "fed-next@e8e85a20e44d",
   "jrtokai-phase12-fed-r662": "fed-r662@e8f471711e85",
   "jrtokai-phase12-fed-r669": "fed-r669@29f6cd58a7aa",
   "jrtokai-phase12-fed-r671": "fed-r671@f07305a69a77",
-  "jrtokai-phase12-fed-r682": "fed-r682@dd98c1ae8784",
+  "jrtokai-phase12-fed-r682": "fed-r682@283b752c545a",
+  "jrtokai-phase12-fed-r682b": "fed-r682b@e19e9ba72056",
   "jrtokai-phase12-pla": "pla@6595a99aff8f",
   "jrtokai-phase12-r370-c1": "@651504d0cc4b",
-  "jrtokai-phase12-rev": "rev@1d4ea8f1db17",
-  "jrtokai-phase12-rkb": "rkb@23aaa99a531e",
-  "jrtokai-phase12-tkb": "tkb@d8d50fe29757",
+  "jrtokai-phase12-rev": "rev@175306adaee1",
+  "jrtokai-phase12-rkb": "rkb@8cbfeceb62c1",
+  "jrtokai-phase12-rkb-r684": "rkb-r684@59e6686821e9",
+  "jrtokai-phase12-rkb-r689f": "rkb-r689f@b9b81e0ca7f5",
+  "jrtokai-phase12-rkb-r689w": "rkb-r689w@c7406931a658",
+  "jrtokai-phase12-rkb-r689y": "rkb-r689y@0e6a71aa00c2",
+  "jrtokai-phase12-tkb": "tkb@d36317940bad",
   "jrtokai-phase12-tkb-hole": "tkb-r571hole@c6453e94fd3a",
+  "jrtokai-phase12-tkb-r689": "tkb-r689@4b8688585dc0",
+  "jrtokai-phase12-tkb-r689y": "tkb-r689y@28f6dd85f626",
   "jrtokai-phase12-tkb-zip": "tkb-r555zip@b1c319f360bb",
-  "jrtokai-phase12-uix": "uix@7ddb1f59bb07"
+  "jrtokai-phase12-uix": "uix@572c5135fe81"
  },
- "updated": "2026-12-29 02:05"
+ "updated": "2026-12-30 02:06"
 }
