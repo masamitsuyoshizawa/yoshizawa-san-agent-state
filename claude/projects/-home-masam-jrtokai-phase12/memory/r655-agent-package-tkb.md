@@ -18,3 +18,5 @@ metadata:
 **How to apply:** 一式を社外・同僚へ送る事、V2 に載せる事、実の AI を呼ぶ事は、それぞれ別の許し。公開中の版 f794ce084 は替えない。関連 [[r655-trial-registration-rkb]]・[[r533-demo-webui-tkb]]。
 
 **デモを次に替える時の宿題(rkb 12-28 21:07)**: relay.py の by_tool は MCP の HTTP 413 を upstream_auth(鍵の不備)にする → `size` の文に。替える前に coord へ。公開中の MCP は約 3 MB を越えると断る(rkb f1eebebc6 で直す・点検はまだ)= MCP を見せる時は 3 MB より小さいファイルで。
+
+**第 6 版(追補 702・12-30)は 2 回目の点検で合格・固定**: 正本 tkb 531136e11・仕様は枝 rkb-r702-spec の e81c0c9bf・ZIP `~/.local/share/r655_agent_package_v6/登録管理_一式_第6版.zip`(sha16 fb5ffc69b94bd3ef = 531136e11 の版)。Z(画面 2e62b06c5・受け口 eaf71c276)に合わせた物。**渡すのは利用者・公開の版が決まった後(2027-01-04 以降に coord が諮る)。Z と違う版なら組み直す。** 開発者の手元は第 4 版と鍵(第 5 版は渡していない)。組み方に `--demo 2e62b06c5` が増えた。次に直す時の控え = `docs/控え_登録管理_一式_次の版_20261229/替わる所.md` の終わり。見本の画面の足りない所 2 つ(`fields` の知らせの文・確定の 503 `storage` の後の言い方)は、次の版の案 16・17(便 20261230-0641)。関連 [[r689-next-version-screen-tkb]]。

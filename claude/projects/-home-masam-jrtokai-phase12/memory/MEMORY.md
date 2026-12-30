@@ -1,14 +1,22 @@
 # Memory Index
-- [追補 689 W・Y・Word の欄の直し(rkb・12-29)](r689-w-y-word-field-rkb.md) — 枝 rkb-r689w・rkb-r689f・rkb-r689y・59e668682 は動かさない
+- [提出の Word 3 本の V1 の記載の直し(追補 704・tkb・12-30)](r704-submission-word-tkb.md) — d9b97c540・置き場は docs/提出_Word_20261230・提出が済んだかは不明
+- [追補 702 仕様と 12-21 の資料の照らし(rkb・12-30)](r702-spec-and-deck-rkb.md) — 仕様 e81c0c9bf は固定・公開の版が決まるまで動かさない
+- [作り物の形を足す前に、実の資料での割合を測る(12-30)](measure-real-rate-before-adding-synthetic-shapes.md) — 行をまたぐ形は 7,171 の内 1・名と場所のつながりが主
+- [珍しい形を直し続ける前に実の資料で頻度を測る(12-30)](measure-real-frequency-before-synthetic-hardening.md) — W の実の数もここ・「0.21→0.03」は誤りなので使わない
+- [追補 698 W の実の 300 件の数と「0.21 → 0.03」の訂正(bkb・12-30)](r698-real-rate-result-bkb.md) — 問い 0.44 → 0.65・尋ねずに伏せた場所 0.05 → 0.03・測りは使い終わり
+- [coord は担当に回す・agy も使う(12-30)](delegate-and-use-agy-20261230.md) — 利用者の求め・手の空いた担当を先に見る・C は約 603 GiB 空き
+- [追補 689 W の行をまたぐ候補の決め(bkb・12-30)](r689-w-torn-candidate-bkb.md) — 受け口 b5aa57b7d・公開の実物と並べて穴 0・追加の点検へ(追補 697 で許し済み)・物差しは読みを使わない確かめと並べる
+- [追補 689 W・Y・Word の欄の直し(rkb・12-30)](r689-w-y-word-field-rkb.md) — Word 35362497f・W b5aa57b7d・Y ab0d2cb13・Z eaf71c276 は全部合格・固定(59e668682 も動かさない)
 - [図形の読み手は 8,062 件で止まり 0(bkb・12-29)](r689-shape-reader-bkb.md) — 版 2133f41b0・押しボタンと隠した図形では止めない・許し 692 は使い終わり
 - [便を push したら宛先の担当へ直に 1 行(追補 691・12-29)](notify-peer-directly-after-push.md) — rev・uix は coord へ・待つ時は「何を・誰から」を coord へ
 - [作業が黙って止まるのを防ぐ見張り(追補 691)](stall-watch-r691.md) — 便は出したら直に知らせる・coord は会話の始めに comms_stall_watch.py --watch が回っているかを見る
 - [元の行の全部(12-29 に短くする前)](memory-index-full-20261229.md) — 細かい状態を探す時だけ開く
-- [追補 689 次の版の画面(tkb・12-29)](r689-next-version-screen-tkb.md) — 枝 tkb-r689・X は e5dc95f11 で合格・固定・W の画面は出来た・Y は rkb の後
+- [追補 689・699 次の版の画面(tkb・12-30)](r689-next-version-screen-tkb.md) — X e5dc95f11・W 4b8688585・Y 4b9def186・Z 2e62b06c5(受け口 eaf71c276)は全部合格・固定・公開は 1-04 以降に諮る・残りの案は便 0641
 - [結び 19 本と場所の名の書き戻し(dkb・12-29)](r686-links19-and-restore-dkb.md) — 12-31 に合図の後・枝 dkb-r686 は 19 本が終わるまで取り込まない
 - [追補 685 の許しと日付の決まった手(coord・12-29)](r685-k-to-q-and-jan3-check.md) — 12-30 提出・12-31 結び 19 本・1-3 夜に AIP の数・1-4 朝に P1
+- [Z の一式 2690f41d8・Y 7d292b3c0・控え 8cf87fdaa(fed・12-30)](r689-y-set-fed-20261230.md) — 2 番目の公開の候補は Z・台と Excel 6 種は合・Z の 1 枚は fed-r682 424d564f8
 - [追補 685 受け口の版 e19e9ba72(fed・12-29)](r685-fed-put-version-e19-20261229.md) — rkb_ver 59e668682・put の注の言い方は次に触る時に直す
-- [台の通しの一時の物は /dev/shm に(12-29)](rig-temp-on-dev-shm-20261229.md) — 4 GB まで・C の床 41,000・減り 1,000 で止める
+- [台の通しの一時の物は /dev/shm に(12-29)](rig-temp-on-dev-shm-20261229.md) — 4 GB まで・12-30 から C の床 200,000・減り 30,000(前は 41,000・1,000)
 - [V2 の台は年末の自動停止で止まった(12-29)](v2-year-end-stop-20261229.md) — 00:00 から・再開の予定は 2027-01-04・「使えます」と書く前に外の 200 を見る
 - [V2 の行は許しの後に coord が打つ(12-28)](coord-runs-v2-lines-after-approval.md) — 貼り付けを頼まない・許しは終わりまでまとめて 1 回・範囲の外は先に尋ねる
 - [追補 684 次の版は枝 rkb-r684(rkb・12-29)](r684-next-version-rkb.md) — 59e668682・点検に合格・公開まで動かさない・図形の字の計画は諮り待ち
@@ -143,7 +151,7 @@
 - [実の場所の名を git と便に書かない(12-25)](no-real-place-names-in-git.md) — 施設は整理番号・線は「別の線」・語幹でも照らす
 - [決370 追補 533 の B 事故の一覧の API(rkb)](r533-b-accident-list-rkb.md) — 12-25 04:46 に V2 に載った(549bcde88)・残りは図面の欄 drawing(C 待ち・今は常に null)
 - [追補 655 登録管理のデモの受け口と MCP(rkb・12-28)](r655-trial-registration-rkb.md) — 案 乙・今の試しの版 648b6906a(親 9dc4847c6・通しの httpx を外した)
-- [追補 655 開発者へ渡す一式とデモの画面(tkb・12-28)](r655-agent-package-tkb.md) — 第 4 版 f5d4ff2fc は点検合格・coord が利用者に渡す・公開で置くデモは 8f632e6df
+- [追補 655 開発者へ渡す一式とデモの画面(tkb・12-28)](r655-agent-package-tkb.md) — 渡っているのは第 4 版と鍵・第 6 版 531136e11 は合格・固定(渡すのは公開の版が決まった後・利用者)・公開で置くデモは 8f632e6df
 - [決370 追補 570 登録の管理 API の契約の案(rkb)](r570-manage-contract-rkb.md) — 契約 改訂 3 の本文 = deploy/r535/manage/CONTRACT_r3.md（丙を入れた版 69085b10a）
 - [決370 追補 568 図面の無い 2 駅・12 踏切の足し(ckb)](r568-diagram14-ckb.md) — 承認済み(569)・手元の C に足し終えた・V2 の写しの演習と点検が残り・足すと 45 事故で開ける
 - [場所の欄に伏せの在る事故 700 件(dkb・12-25)](place-field-masked-700.md) — 駅名・踏切名の伏せ過ぎと見る・その名では引けない・直しは次フェーズの候補
