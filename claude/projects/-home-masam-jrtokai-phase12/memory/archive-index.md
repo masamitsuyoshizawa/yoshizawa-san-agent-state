@@ -155,3 +155,13 @@ MEMORY.md が読み込みの上限に近づいたので 2026-11-07 に移した�
 - [デモを 1bce843f3 の版に差し替え済み(fed・12-25 06:22)](r555-demo-switched-fed.md) — 止まり 1〜3 秒・全部合格・戻しは ec2_r555 rollback・宿題 2 つ(中間の姿の手順・否定例に箱の形)
 - [PDF の版 17 を V2 へ切り替え済み(fed・12-25 05:48)](pdf-v17-switched-fed.md) — 全部合格・止まり約 28〜30 秒を外で実測・戻しは ec2_pdf17 rollback・前の置き場は残す
 - [PDF の版 16 を V2 へ切り替え済み(fed・12-25 02:58)](pdf-v16-prep-fed.md) — 全段 rc 0・37 口の悪くなった 0・戻しは rollback・前の置き場は残す・止まりは次から外で実測
+- [追補 620〜631 の fed の状態(12-26)](r620-r623-fed-20261226.md) — r624 の B の入れ替えは 18:13 に V2 へ(30.9 秒・全部合)・デモの台本は cdd60b102 で 4 回目待ち
+- [追補 597〜618 の状態(coord・12-26 02:2x)](r597-r605-status-coord.md) — 復元は 2 回とも手元の正本に(ea91f2db92828647)・V2 は 1 回目まで
+- [追補 630〜642 の状態(coord・12-26 23:55)](r630-r642-status-coord.md) — 正本は 6b0b8c54927f8c36・V2 への載せは写しの台の通しと点検の途中
+- [追補 643〜649 の状態(coord・12-27)](r643-r645-status-coord.md) — 手元の B の正本は 17:14 から c8ae7e6993fb8362
+- [529 の名伏せを V2 に載せた(fed・12-25 05:04)](r529-v2-applied-fed.md) — 今の B の写しは v2-bswap-r529-ro-b・照らしは全部合格
+- [一覧の API を V2 に載せた(fed・12-25 04:46)](r552-list-api-applied-fed.md) — mount 34・41 OK・戻しは rollback・1 回目は V2 の KG API の記録の駆動 none で戻った
+- [版 17.1・台の消し・hide1 を V2 に(fed・12-25 夕)](r584-r585-v171-hide1-applied-fed.md) — 今の B の写しは v2-bswap-hide1-ro-b・PDF は pdf-v171・戻しの 2 行
+- [場所の戻し 2 回・ディスク 140 GB・PDF 版 19 を V2 に(fed・12-26)](v2-r599b-pdf19-applied-20261226.md) — 今の B は v2-bswap-r599b-ro-b・PDF は fe5d706c
+- [位置の情報は手元の正本に入った・登録の試しの状態(coord・12-26)](r619-position-and-r620-trial-coord.md) — 今の B は 75c5a0dbd4c121d9・V2 へは渡さない(別の許し)・試しは 9/9 合格で終わり
+- [追補 624〜628 は正本と V2 に反映済み(coord・12-26 18:39)](r624-v2-applied-status-coord.md) — V2 の B は v2-bswap-r624-ro-b・一覧の印 0・伏せの残りは画面が読む節の名から数える
