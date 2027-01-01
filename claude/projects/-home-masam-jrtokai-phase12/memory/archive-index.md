@@ -165,3 +165,4 @@ MEMORY.md が読み込みの上限に近づいたので 2026-11-07 に移した�
 - [場所の戻し 2 回・ディスク 140 GB・PDF 版 19 を V2 に(fed・12-26)](v2-r599b-pdf19-applied-20261226.md) — 今の B は v2-bswap-r599b-ro-b・PDF は fe5d706c
 - [位置の情報は手元の正本に入った・登録の試しの状態(coord・12-26)](r619-position-and-r620-trial-coord.md) — 今の B は 75c5a0dbd4c121d9・V2 へは渡さない(別の許し)・試しは 9/9 合格で終わり
 - [追補 624〜628 は正本と V2 に反映済み(coord・12-26 18:39)](r624-v2-applied-status-coord.md) — V2 の B は v2-bswap-r624-ro-b・一覧の印 0・伏せの残りは画面が読む節の名から数える
+- [追補 712 経過の行の計画(dkb)](r712-rows-plan-dkb.md)・[確かめ(rkb)](r712-timeline-check-rkb.md) — 書き込みは 2027-01-01 に済み

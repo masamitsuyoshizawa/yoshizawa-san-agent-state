@@ -1,7 +1,9 @@
 # Memory Index
-- [DB の経過の行は 0349 より後は AI の記録から(ckb・2027-01-01)](r709-ai-drop-and-log-rows-ckb.md) — 経過が半分未満の事故 380 件・本文は全部在る・直しの案は bkb
-- [追補 709 23 事故の直し(dkb・2027-01-01)](r709-23-accident-replace-dkb.md) — 計画 v7・演習・台本 canon709 は合格・rev と uix の点検と coord の合図を待つ・正本へは 1 回だけ
-- [23 事故の確認の画面と中身の一覧(rkb・12-31)](r700-e2-screen-rkb.md) — 全部「はい」で済み・一覧 content_v1 は出来た・coord の決め 3 つは済み(1758)・使うのは content_v4(位置入り)・rkb の材料は全部渡した・dkb の書き込み待ち・画面の字は別の取り出しと照らしてから配る
+- [878 事故の経過の行は正本に済み(coord・2027-01-01 18:31)](r715-878-timeline-written.md) — 今の手元の B は eccf245cf4242449・83 事故は残す・V2 は未反映
+- [経過の行の入れ替えは手元の正本に書き済み(ckb・2027-01-01 18:31)](r709-ai-drop-and-log-rows-ckb.md) — 502 + 376 事故・後の照らしも合格・今の手元の B は eccf245cf4242449・V2 はまだ
+- [追補 711・712 経過の行の作り直し(bkb・2027-01-01)](r711-timeline-and-sheets-bkb.md) — 878 事故は正本に済み・索引は index_r712_bkb/v1(610f9fee6da852f1)・V2 は未・83 は今の行のまま
+- [追補 709 23 事故の直しは正本に済み(dkb・2027-01-01 05:31)](r709-23-accident-replace-dkb.md) — V2 の一式と索引の作り直しが次・V2 への載せは別の許し
+- [23 事故の確認の画面と一覧(rkb・12-31)](r700-e2-screen-rkb.md) — 正本に済み(01-01 05:31)・画面の字は別の取り出しと照らしてから配る
 - [手引の一式 第 7 版(tkb・12-31)](r700-e6-guide-v7-tkb.md) — tkb-r700e6 ffcdd267b・合格・固定・登録は登録管理の一式へ案内・渡すのは公開の版が決まった後
 - [追補 700 古い写しの片付け(ckb・12-31)](r700-old-copies-cleanup-ckb.md) — 追補 708: V2 への反映を確かめるまで消さない・その時に coord が尋ね直す・uix の木の release/layout など版 21 の下地は消さない
 - [PDF の版 21 と索引の作り直しに要る物(bkb・12-31)](r700-pdf-v21-and-index-prereqs-bkb.md) — draft_r572q・inv18・uix の layout は消さない・替わる PDF 535〜645 件・索引 r705 と並べ直しの部品は 12-31 に出来た・V2 は未送付
@@ -17,11 +19,12 @@
 - [図形の読み手は 8,062 件で止まり 0(bkb・12-29)](r689-shape-reader-bkb.md) — 版 2133f41b0・押しボタンと隠した図形では止めない・許し 692 は使い終わり
 - [便を push したら宛先の担当へ直に 1 行(追補 691・12-29)](notify-peer-directly-after-push.md) — rev・uix は coord へ・待つ時は「何を・誰から」を coord へ
 - [作業が黙って止まるのを防ぐ見張り(追補 691)](stall-watch-r691.md) — 便は出したら直に知らせる・coord は会話の始めに comms_stall_watch.py --watch が回っているかを見る
-- [追補 700・705・707 B の 1 回の載せの台本 r700(fed・12-31)](r700-e5-cert-and-v2-reflection-fed.md) — 034fd8a44・部品入り(B)・点検の直しは返した・2 回目の点検は 23 事故の作り直しの版で・41 口は B の版も必須
+- [追補 700・705・707・715 B の 1 回の載せの台本 r700(fed)](r700-e5-cert-and-v2-reflection-fed.md) — 台本 9d00cfbcd は固定・紙は 2a65d9027 で固めた(打つ行は当日の紙 DAY_SHEET_r700.md にだけ在る)・2227 へ返し 0011 済み・V2 反映まで b_swap・probe_all・部品・私有の一式を動かさない(main で替わるなら先に coord へ)・ckb 2357 は main に来たら閉じる・外の部品は動かさない・V2 は未
+- [追補 713-B 切れた印の直し(fed・1-1)](r713-truncated-flag-fed.md) — f1cb1e5fc は点検に合格・716 の F 60e2693a8 は点検に合格・固定・r700 は 9d00cfbcd で固め 3 回目の点検へ(便 2218・ckb 外れ 0・台 60/60)・作業ツリーと外の部品は動かさない・V2 は未
 - [元の行の全部(12-29 に短くする前)](memory-index-full-20261229.md) — 細かい状態を探す時だけ開く
 - [追補 689・699 次の版の画面(tkb・12-30)](r689-next-version-screen-tkb.md) — X e5dc95f11・W 4b8688585・Y 4b9def186・Z 2e62b06c5(受け口 eaf71c276)は全部合格・固定・公開は 1-04 以降に諮る・残りの案は便 0641
 - [片付けで消してはいけない PDF の版 21 の下地(12-31)](keep-v21-base-files.md) — uix の作業ツリーの release/layout にだけ在る物が 2,543 件
-- [V2 に載せる B の一式は手元で出来た(dkb・12-31)](r705-v2-set-dkb.md) — bswap_r700_NOT_FOR_V2・ckb も合格・V2 への載せは別の許し・main への取り込みは答え待ち
+- [V2 に載せる B の一式は r715 で作り直した(dkb・2027-01-01)](r705-v2-set-dkb.md) — bswap_r715_NOT_FOR_V2・ckb の照らしも合格・V2 への載せは別の許し
 - [結び 19 本と場所の名の書き戻しは済み(12-31)](r686-links19-and-restore-dkb.md) — 今の手元の B は c2d0ed15fc9f278b・V2・PDF・SAT・索引はまだ
 - [追補 685 の許しと日付の決まった手(coord・12-29)](r685-k-to-q-and-jan3-check.md) — 結び 19 本は済み・残りは 1-3 夜に AIP の数・1-4 朝に P1・V1 はつなぎ直さない(追補 703)
 - [Z の一式 2690f41d8・Y 7d292b3c0・控え 8cf87fdaa(fed・12-30)](r689-y-set-fed-20261230.md) — 2 番目の公開の候補は Z・台と Excel 6 種は合・Z の 1 枚は fed-r682 424d564f8
